@@ -123,3 +123,20 @@ $('#evac')?.addEventListener('click', e => { if (e.target.closest('button')) bur
   deck.addEventListener('click', e => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
   lay();
 }
+
+/* الأندية: الشعار ينقلك لبطاقته، والموجة تستجيب للمسك */
+{
+  const box = $('.clubs'), cards = $$('.club', box), gap = () => parseFloat(getComputedStyle(box).rowGap) || 0;
+  const cols = { ksu: ['#fff', '#7FD1F2'], marsam: ['#ED1449', '#F5E749', '#5AE8FC', '#A8C81B', '#DD589A', '#F9B428'], spp: ['#fff', '#7FB0FF'], econ: ['#fff', '#4FD1B5'], risalah: ['#fff', '#1789BA'], mutanffas: ['#fff', '#FFC2AE'] };
+  const top = c => { let y = box.getBoundingClientRect().top + scrollY; for (const k of cards) { if (k === c) break; y += k.offsetHeight + gap(); } return y - (parseFloat(getComputedStyle(c).top) || 80); };
+  const fit = () => { box.classList.remove('flat'); box.classList.toggle('flat', cards.slice(0, 5).some(c => c.offsetHeight + parseFloat(getComputedStyle(c).top) > innerHeight - 6)); }; fit(); addEventListener('resize', fit); document.fonts?.ready.then(fit);
+  $$('.cl-n a').forEach(a => a.addEventListener('click', e => { e.preventDefault(); const c = document.getElementById('club-' + a.dataset.club), [x, y] = at(e, a); burst(x, y, cols[a.dataset.club], 24); scrollTo({ top: top(c), behavior: calm ? 'auto' : 'smooth' }); }));
+  cards.forEach(c => $('.cl-l', c).addEventListener('click', e => { const [x, y] = at(e, e.currentTarget); burst(x, y, cols[c.id.slice(5)], 44, 1.2); }));
+  const wv = $('.wv'), bars = $$('i', wv), n = bars.length, h = new Float32Array(n).fill(.08); let on = false, raf = 0, px = -1, amp = 0;
+  const voice = (i, t) => { const s = 1.05 + .45 * Math.sin(t * .9) * Math.sin(t * 2.3 + 1); return .1 + s * Math.abs(Math.sin(i * .55 + t * 3.1) * .5 + Math.sin(i * .21 - t * 2.2) * .5) * (1 - Math.abs(i / (n - 1) - .5) * .9); };
+  const draw = ms => { const t = ms / 1000; amp *= .985; for (let i = 0; i < n; i++) { const near = px < 0 ? 0 : Math.exp(-((i / (n - 1) - px) ** 2) / .012) * amp; h[i] += (Math.min(1, voice(i, t) + near) - h[i]) * .18; bars[i].style.transform = `scaleY(${h[i].toFixed(3)})`; } raf = on && !calm ? requestAnimationFrame(draw) : 0; };
+  const touch = e => { const b = wv.getBoundingClientRect(), k = (e.clientX - b.left) / b.width; px = rtl ? 1 - k : k; amp = 1; };
+  wv.addEventListener('pointermove', touch); wv.addEventListener('pointerdown', touch);
+  draw(1400); if (calm) for (let i = 0; i < 20; i++) draw(1400);
+  new IntersectionObserver(([e]) => { on = e.isIntersecting; if (on && !raf && !calm) raf = requestAnimationFrame(draw); }).observe(wv);
+}
