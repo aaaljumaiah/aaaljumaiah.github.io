@@ -127,9 +127,9 @@ $('#evac')?.addEventListener('click', e => { if (e.target.closest('button')) bur
 /* الأندية: الشعار ينقلك لبطاقته، والموجة تستجيب للمسك */
 {
   const box = $('.clubs'), cards = $$('.club', box), gap = () => parseFloat(getComputedStyle(box).rowGap) || 0;
-  const cols = { ksu: ['#fff', '#7FD1F2'], marsam: ['#ED1449', '#F5E749', '#5AE8FC', '#A8C81B', '#DD589A', '#F9B428'], spp: ['#fff', '#7FB0FF'], econ: ['#fff', '#4FD1B5'], risalah: ['#fff', '#1789BA'], mutanffas: ['#fff', '#FFC2AE'] };
+  const cols = { ksu: ['#fff', '#7FD1F2'], marsam: ['#ED1449', '#F5E749', '#5AE8FC', '#A8C81B', '#DD589A', '#F9B428'], dsa: ['#0084BD', '#F0536B', '#5BD08A', '#fff'], spp: ['#fff', '#7FB0FF'], econ: ['#fff', '#4FD1B5'], risalah: ['#fff', '#1789BA'], mutanffas: ['#fff', '#FFC2AE'] };
   const top = c => { let y = box.getBoundingClientRect().top + scrollY; for (const k of cards) { if (k === c) break; y += k.offsetHeight + gap(); } return y - (parseFloat(getComputedStyle(c).top) || 80); };
-  const fit = () => { box.classList.remove('flat'); box.classList.toggle('flat', cards.slice(0, 5).some(c => c.offsetHeight + parseFloat(getComputedStyle(c).top) > innerHeight - 6)); }; fit(); addEventListener('resize', fit); document.fonts?.ready.then(fit);
+  const fit = () => { box.classList.remove('flat'); box.classList.toggle('flat', cards.slice(0, -1).some(c => c.offsetHeight + parseFloat(getComputedStyle(c).top) > innerHeight - 6)); }; fit(); addEventListener('resize', fit); document.fonts?.ready.then(fit);
   $$('.cl-n a').forEach(a => a.addEventListener('click', e => { e.preventDefault(); const c = document.getElementById('club-' + a.dataset.club), [x, y] = at(e, a); burst(x, y, cols[a.dataset.club], 24); scrollTo({ top: top(c), behavior: calm ? 'auto' : 'smooth' }); }));
   cards.forEach(c => $('.cl-l', c).addEventListener('click', e => { const [x, y] = at(e, e.currentTarget); burst(x, y, cols[c.id.slice(5)], 44, 1.2); }));
   const wv = $('.wv'), bars = $$('i', wv), n = bars.length, h = new Float32Array(n).fill(.08); let on = false, raf = 0, px = -1, amp = 0;
@@ -139,4 +139,28 @@ $('#evac')?.addEventListener('click', e => { if (e.target.closest('button')) bur
   wv.addEventListener('pointermove', touch); wv.addEventListener('pointerdown', touch);
   draw(1400); if (calm) for (let i = 0; i < 20; i++) draw(1400);
   new IntersectionObserver(([e]) => { on = e.isIntersecting; if (on && !raf && !calm) raf = requestAnimationFrame(draw); }).observe(wv);
+}
+
+/* العدسة: لقطة وفلاش. والمقاطع: تتقلب وحدها أو باللمس */
+{
+  const ir = $('.iris'), card = ir.closest('.club'), rl = $('.reel'), rc = rl.closest('.club');
+  ir.addEventListener('click', e => { ir.classList.add('shut'); setTimeout(() => { ir.classList.remove('shut'); if (!calm) { card.classList.remove('flash'); void card.offsetWidth; card.classList.add('flash'); } const [x, y] = mid(ir); burst(x, y, ['#0084BD', '#F0536B', '#5BD08A', '#fff'], 34, 1.1); }, 130); });
+  card.addEventListener('animationend', e => { if (e.animationName === 'fla') card.classList.remove('flash'); });
+  let k = 0, p = 0, on = false, last = 0, raf = 0; const LEN = 2600;
+  const to = n => { k = n % 3; p = 0; rl.style.setProperty('--k', k); };
+  const run = t => { const dt = Math.min(60, t - (last || t)); last = t; p += dt / LEN; if (p >= 1) to(k + 1); rl.style.setProperty('--p', p.toFixed(3)); raf = on ? requestAnimationFrame(run) : 0; };
+  rl.addEventListener('click', e => { to(k + 1); rl.classList.remove('like'); void rl.offsetWidth; rl.classList.add('like'); const [x, y] = mid(rl); burst(x, y, ['#fff', '#1789BA', '#F0536B', '#F2B632'], 26); });
+  if (!calm) new IntersectionObserver(([e]) => { on = e.isIntersecting; last = 0; if (on && !raf) raf = requestAnimationFrame(run); }, { threshold: .3 }).observe(rl); else rl.style.setProperty('--p', .6);
+}
+
+/* قائمة الجوال */
+{
+  const m = $('#menu'), btn = $('#menuBtn'), as = $$('li a', m), nav = $('#nav');
+  btn.addEventListener('click', () => {
+    let cur = null; for (const a of as) { const s = document.getElementById(a.hash.slice(1)); if (s.getBoundingClientRect().top <= 90) cur = a; }
+    as.forEach(a => a === cur ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); m.showModal(); m.scrollTop = 0;
+  });
+  as.forEach(a => a.addEventListener('click', e => { e.preventDefault(); m.close(); const t = document.getElementById(a.hash.slice(1)); history.replaceState(null, '', a.hash); t.scrollIntoView({ behavior: 'instant', block: 'start' }); if (!calm) burst(innerWidth / 2, 90, [getComputedStyle(a).backgroundColor, '#fff', '#F2B632'], 26); }));
+  $('#menuLang').addEventListener('click', () => { m.close(); $('#langBtn').click(); });
+  matchMedia('(min-width:961px)').addEventListener('change', e => { if (e.matches && m.open) m.close(); });
 }
