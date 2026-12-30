@@ -1472,5 +1472,8 @@
    "ar": "مختبر RAG بـ LangChain من أكاديمية سدايا",
    "en": "LangChain RAG lab from SDAIA Academy"
   }
+ },
+ "voices": {
+  "api": "https://script.google.com/macros/s/AKfycbw5SV_dx9vJz5cild0pwA65MZQLO5h_I-ZWvmhli6fmte2PhDZXJfmgDYcGEOSzYMSV/exec"
  }
 }
