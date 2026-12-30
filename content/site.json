@@ -48,7 +48,9 @@
         "en": "Mirsah, out of 27 teams"
       },
       "date": "2026-11",
-      "project": "mirsah"
+      "project": "mirsah",
+      "color": "#F2B632",
+      "ink": "#1B1404"
     },
     {
       "n": 2,
@@ -65,7 +67,9 @@
         "en": "KSU Entrepreneurship Institute and Riyadh Valley Company"
       },
       "date": "2026-11",
-      "project": "tibyan"
+      "project": "tibyan",
+      "color": "#D5DAE0",
+      "ink": "#15181C"
     },
     {
       "n": 3,
@@ -82,7 +86,10 @@
         "en": "Najat, Smart Systems for Security and Safety track"
       },
       "date": "2026-09",
-      "project": "najat"
+      "project": "najat",
+      "color": "#D58A55",
+      "ink": "#1C0F05",
+      "image": "guard-3rd.webp"
     },
     {
       "n": 4,
@@ -99,7 +106,9 @@
         "en": "Tuwaiq Academy, Riyadh"
       },
       "date": "2026-12",
-      "project": null
+      "project": null,
+      "color": "#F0536B",
+      "ink": "#24040B"
     }
   ],
   "projects": [
@@ -666,6 +675,11 @@
           "Leading the team and taking the product from idea to working MVP.",
           "Preparing the project for the Saudi Gulf Inventions Exhibition, April 2027."
         ]
+      },
+      "strength": 3,
+      "short": {
+        "ar": "تبيان",
+        "en": "Tibyan"
       }
     },
     {
@@ -693,6 +707,11 @@
           "Administer and monitor tournament systems and keep on-site services running.",
           "Work with SQL databases and support operational teams on the ground."
         ]
+      },
+      "strength": 1,
+      "short": {
+        "ar": "كأس آسيا السعودية 2027",
+        "en": "AFC Asian Cup Saudi Arabia 2027"
       }
     },
     {
@@ -721,6 +740,11 @@
           "Built new Windows servers and managed Active Directory and Group Policy.",
           "Installed, moved and repaired PCs, set up network connections and maintained phones."
         ]
+      },
+      "strength": 2,
+      "short": {
+        "ar": "جهة حكومية",
+        "en": "Government entity"
       }
     },
     {
@@ -745,6 +769,11 @@
         "en": [
           "Ran the full help desk for the CompTIA Network+ bootcamp: network, devices and lab tools."
         ]
+      },
+      "strength": 6,
+      "short": {
+        "ar": "برنامج تمكين",
+        "en": "Tamkeen program"
       }
     },
     {
@@ -769,6 +798,11 @@
         "en": [
           "Projects in cloud computing, virtual worlds, digital twins and business analysis."
         ]
+      },
+      "strength": 5,
+      "short": {
+        "ar": "شركة علم",
+        "en": "Elm"
       }
     },
     {
@@ -793,6 +827,11 @@
         "en": [
           "Systems monitoring, enterprise IT operations and infrastructure management."
         ]
+      },
+      "strength": 4,
+      "short": {
+        "ar": "سايت SITE",
+        "en": "SITE"
       }
     }
   ],
@@ -831,6 +870,11 @@
       "org": {
         "ar": "جامعة الملك سعود، المعدل 4.50 من 5",
         "en": "King Saud University, GPA 4.50/5"
+      },
+      "gpa": 4.5,
+      "place": {
+        "ar": "جامعة الملك سعود",
+        "en": "King Saud University"
       }
     },
     {
