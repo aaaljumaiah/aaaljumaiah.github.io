@@ -164,3 +164,5 @@ $('#evac')?.addEventListener('click', e => { if (e.target.closest('button')) bur
   $('#menuLang').addEventListener('click', () => { m.close(); $('#langBtn').click(); });
   matchMedia('(min-width:961px)').addEventListener('change', e => { if (e.matches && m.open) m.close(); });
 }
+
+addEventListener('burst', e => { const [x, y] = mid(e.detail.el); burst(x, y, e.detail.cols, e.detail.n); });
