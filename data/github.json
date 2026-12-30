@@ -1,9 +1,37 @@
 {
-  "fetchedAt": "2026-12-30T13:00:00Z",
+  "fetchedAt": "2026-12-30T13:39:24.118Z",
   "repos": [
-    { "name": "darb-fares-assistant", "language": "Python", "pushed": "2026-12-23T07:36:50Z", "stars": 0, "description": null, "page": null },
-    { "name": "SDAIA-GenAl-Project", "language": "Jupyter Notebook", "pushed": "2026-12-22T20:20:16Z", "stars": 0, "description": null, "page": null },
-    { "name": "miras", "language": "JavaScript", "pushed": "2026-12-11T16:54:07Z", "stars": 0, "description": null, "page": "https://aaaljumaiah.github.io/miras/" },
-    { "name": "misnad", "language": "HTML", "pushed": "2026-12-05T06:56:33Z", "stars": 0, "description": null, "page": "https://aaaljumaiah.github.io/misnad/" }
+    {
+      "name": "darb-fares-assistant",
+      "language": "Python",
+      "pushed": "2026-12-23T07:36:50Z",
+      "stars": 0,
+      "description": null,
+      "page": null
+    },
+    {
+      "name": "SDAIA-GenAl-Project",
+      "language": "Jupyter Notebook",
+      "pushed": "2026-12-22T20:20:16Z",
+      "stars": 0,
+      "description": null,
+      "page": null
+    },
+    {
+      "name": "miras",
+      "language": "JavaScript",
+      "pushed": "2026-12-11T16:54:07Z",
+      "stars": 0,
+      "description": null,
+      "page": "https://aaaljumaiah.github.io/miras/"
+    },
+    {
+      "name": "misnad",
+      "language": "HTML",
+      "pushed": "2026-12-05T06:56:33Z",
+      "stars": 0,
+      "description": "مِسناد — النموذج الأولي | برمجان التأمين 2026 · فريق مقياس (بيانات وأسعار افتراضية)",
+      "page": "https://aaaljumaiah.github.io/misnad/"
+    }
   ]
 }
