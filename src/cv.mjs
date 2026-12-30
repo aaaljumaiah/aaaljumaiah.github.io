@@ -22,7 +22,7 @@ export function cv(d, l, o = {}) {
   const certs = (f ? d.certs.filter(c => f.cert.includes(c.cat)) : d.certs).slice(0, 7);
   const sec = (id, title, body) => off.has(id) ? '' : `<section data-s="${id}"><h2>${title}</h2>${body}</section>`;
   const contact = [d.email, o.phone, d.linkedin.replace('https://www.', ''), d.url.replace('https://', '')].filter(Boolean);
-  return `<header>${o.photo ? `<img src="${o.base || ''}assets/avatar.jpg" alt="" width="84" height="84">` : ''}<div><h1>${x(d.fullName)}</h1><p class="r">${x(d.role)}</p><p class="c">${x(d.location)}${contact.map(c => ` <i>|</i> <bdi dir="ltr">${esc(c)}</bdi>`).join('')}</p></div></header>
+  return `<header>${o.photo ? `<img src="${o.base || ''}assets/avatar.jpg" alt="" width="84" height="84">` : ''}<div><h1 class="notranslate" translate="no">${x(d.fullName)}</h1><p class="r">${x(d.role)}</p><p class="c">${x(d.location)}${contact.map(c => ` <i>|</i> <bdi dir="ltr">${esc(c)}</bdi>`).join('')}</p></div></header>
 ${sec('summary', t.summary, `<p>${x(d.lead)}</p>`)}
 ${sec('results', t.results, `<ul>${d.ranks.map(r => `<li><b>${x(r.title)}</b>${l === 'ar' ? '،' : ','} ${x(r.event)}. ${x(r.note)} <span>${month(r.date, l)}</span></li>`).join('')}</ul>`)}
 ${sec('exp', t.exp, exp.map(e => `<div class="e"><h3>${x(e.title)} <span>${span(e)}</span></h3><p class="o">${x(e.org)}</p><ul>${e.points[l].map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>`).join(''))}
