@@ -11,7 +11,7 @@ const root = document.documentElement, L = document.body.dataset.l;
     if (cur === last) return; last = cur;
     root.style.setProperty('--nb', cur.dataset.bg); root.style.setProperty('--ni', cur.dataset.ink); meta.content = cur.dataset.bg;
   };
-  let q = false; addEventListener('scroll', () => { if (!q) { q = true; requestAnimationFrame(() => { q = false; paint(); }); } }, { passive: true }); paint();
+  let q = false; addEventListener('repaint', () => { last = null; paint(); }); addEventListener('scroll', () => { if (!q) { q = true; requestAnimationFrame(() => { q = false; paint(); }); } }, { passive: true }); paint();
 }
 
 /* قماش الشماغ: نسيج مبروم يُحسب خيطًا خيطًا في كرت الشاشة */
@@ -74,7 +74,6 @@ vec3 col=mix(red,mix(deep,white,near*.82),k)*th*li;col+=vec3(.22,.05,.07)*pow(ma
   const rail = $('#rail'), step = k => { const w = $('li', rail).offsetWidth + 18; rail.scrollBy({ left: k * w * (root.dir === 'rtl' ? -1 : 1), behavior: calm ? 'auto' : 'smooth' }); };
   $$('[data-go]').forEach(b => b.addEventListener('click', () => step(+b.dataset.go)));
   rail.addEventListener('keydown', e => { const k = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (k && e.target === rail) { e.preventDefault(); step(root.dir === 'rtl' ? -k : k); } });
-  $$('.chips a').forEach(a => a.addEventListener('click', e => { const t = $(a.getAttribute('href')); if (t?.parentElement === rail) { e.preventDefault(); t.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'center', inline: 'center' }); } }));
 }
 
 /* النوافذ */
@@ -104,6 +103,3 @@ $('#share').addEventListener('click', async e => { const b = e.currentTarget, u 
   };
   const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { io.disconnect(); go(); } }, { rootMargin: '300px' }); io.observe(list);
 }
-
-/* عنوان اللاعب المخفي في رسمة ظِلّ */
-if (!calm) { const ip = $('.ip'); let k = 0; if (ip) setInterval(() => { ip.textContent = ['203.0.113.7', '2•3.0.•13.7', '•••.•••.•.••', '•••.•••.•.••'][k++ % 4]; }, 900); }
