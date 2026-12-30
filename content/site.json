@@ -1275,6 +1275,39 @@
     }
    },
    {
+    "id": "dsa",
+    "bg": "#FFC83D",
+    "bg2": "#FFDC85",
+    "ink": "#0B2A3C",
+    "year": "⁦2023 – 2024⁩",
+    "name": {
+     "ar": "الأنشطة الطلابية",
+     "en": "Student Activities"
+    },
+    "before": {
+     "ar": "عضو تنظيم في 2023",
+     "en": "Organising team, 2023"
+    },
+    "role": {
+     "ar": "مصور في 2024",
+     "en": "Photographer, 2024"
+    },
+    "text": {
+     "ar": "بدأت معهم في التنظيم، ثم انتقلت خلف الكاميرا أصور برامجهم.",
+     "en": "I started on the organising team, then moved behind the camera to photograph their programs."
+    },
+    "shot": {
+     "title": {
+      "ar": "اليوم العالمي للطلبة الدوليين",
+      "en": "International Students’ Day"
+     },
+     "text": {
+      "ar": "من أهم البرامج التي صورتها.",
+      "en": "One of the main programs I photographed."
+     }
+    }
+   },
+   {
     "id": "spp",
     "bg": "#0A2A66",
     "bg2": "#0D4187",
@@ -1336,6 +1369,16 @@
     "award": {
      "ar": "وسام العضو المميز، سبتمبر 2025",
      "en": "Distinguished Member award, September 2025"
+    },
+    "tk": {
+     "title": {
+      "ar": "حساب رسالة الجامعة في تيك توك",
+      "en": "Risalat Al-Jameah on TikTok"
+     },
+     "text": {
+      "ar": "صورت محتوى الحساب، وتوليت إدارته بالكامل.",
+      "en": "I filmed the content and ran the account end to end."
+     }
     }
    },
    {
