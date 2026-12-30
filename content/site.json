@@ -1213,7 +1213,7 @@
   ],
   "clubs": [
    {
-    "id": "ksu",
+    "id": "unit",
     "bg": "#0077AC",
     "bg2": "#0088C2",
     "ink": "#FFFFFF",
@@ -1475,5 +1475,111 @@
  },
  "voices": {
   "api": "https://script.google.com/macros/s/AKfycbw5SV_dx9vJz5cild0pwA65MZQLO5h_I-ZWvmhli6fmte2PhDZXJfmgDYcGEOSzYMSV/exec"
- }
+ },
+ "awards": [
+  {
+   "big": {
+    "ar": "أفضل 125",
+    "en": "Top 125"
+   },
+   "line": {
+    "ar": "من أكثر من 80,000 متقدم، بمشروع نَدى",
+    "en": "of 80,000+ applicants, with Nada"
+   },
+   "org": {
+    "ar": "الهاكاثون الهندسي IECE 2026، الهيئة السعودية للمهندسين",
+    "en": "IECE 2026 Engineering Hackathon, Saudi Council of Engineers"
+   },
+   "date": "2026-10",
+   "project": "nada",
+   "bg": "#F2B632",
+   "ink": "#1B1404"
+  },
+  {
+   "big": {
+    "ar": "متأهل للنهائيات",
+    "en": "Finalist"
+   },
+   "line": {
+    "ar": "معرض ومسابقة «سيف» للأمن والابتكار، بمشروع ظِلّ",
+    "en": "SAIF, the Security and Innovation Fair, with Zill"
+   },
+   "org": {
+    "ar": "الرياض",
+    "en": "Riyadh"
+   },
+   "date": "2026-11",
+   "project": "zill",
+   "bg": "#FFFFFF",
+   "ink": "#151013"
+  },
+  {
+   "big": {
+    "ar": "شكر وتقدير",
+    "en": "Certificate of Appreciation"
+   },
+   "line": {
+    "ar": "عن الإسهام في حلول هاكاثون الابتكار الرقمي",
+    "en": "For contributing solutions at the Digital Innovation Hackathon"
+   },
+   "org": {
+    "ar": "وزارة الحرس الوطني",
+    "en": "Ministry of National Guard"
+   },
+   "date": "2026-09",
+   "image": "guard-thanks.webp",
+   "bg": "#0077AC",
+   "ink": "#FFFFFF"
+  },
+  {
+   "big": {
+    "ar": "وسام العضو المميز",
+    "en": "Distinguished Member medal"
+   },
+   "line": {
+    "ar": "عن شهر سبتمبر",
+    "en": "For the month of September"
+   },
+   "org": {
+    "ar": "فريق رسالة الجامعة",
+    "en": "Risalat Al-Jameah team"
+   },
+   "date": "2025-09",
+   "bg": "#F0536B",
+   "ink": "#24040B"
+  },
+  {
+   "big": {
+    "ar": "العضو المتميز",
+    "en": "Outstanding Member"
+   },
+   "line": {
+    "ar": "عن شهر يناير",
+    "en": "For the month of January"
+   },
+   "org": {
+    "ar": "وحدة العمل التطوعي، جامعة الملك سعود",
+    "en": "Volunteer Work Unit, King Saud University"
+   },
+   "bg": "#F0E2C8",
+   "ink": "#151013"
+  },
+  {
+   "big": {
+    "ar": "تقدير العميد",
+    "en": "Dean’s appreciation"
+   },
+   "line": {
+    "ar": "شهادتا شكر وتقدير عن الفصلين الأول والثاني 1447هـ",
+    "en": "Two certificates of appreciation, for both terms of 1447 AH"
+   },
+   "org": {
+    "ar": "عمادة شؤون الطلاب، جامعة الملك سعود",
+    "en": "Deanship of Student Affairs, King Saud University"
+   },
+   "image": "dean-s1.webp",
+   "bg": "#8E0F27",
+   "ink": "#FFFFFF"
+  }
+ ]
 }
