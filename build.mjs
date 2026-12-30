@@ -11,13 +11,13 @@ const U = {
   ar: { dir: 'rtl', other: 'en', otherName: 'English', projects: 'المشاريع', work: 'الخبرات', vol: 'التطوع', certs: 'الشهادات', contact: 'تواصل', cv: 'السيرة الذاتية', menu: 'القائمة', lang: 'ترجمة', skip: 'تخطَّ إلى المحتوى',
     see: 'شاهد مشاريعي', ptitle: 'عشرة مشاريع، لكل منها عالمه', psub: 'اضغط أي مشروع ليملأ المكان بلونه.', enter: 'ادخل المشروع', rankSee: 'شاهد المشروع', skTitle: 'المهارات', yrs: 'السنة', drag: 'اسحب الشهادة أو استخدم الأسهم', problem: 'المشكلة', solution: 'الحل', role: 'دوري', details: 'التفاصيل', close: 'إغلاق', more: 'بقية المشاريع', prev: 'السابق', next: 'التالي',
     wtitle: 'الخبرات', now: 'الآن', skills: 'المهارات', edu: 'التعليم', ctitle: 'الشهادات والبرامج', cpro: 'شهادات مهنية', all: 'الكل', ai: 'ذكاء وبيانات', cyber: 'أمن سيبراني', cloud: 'سحابة ومنصات', other: 'مهني', cmore: 'كل الشهادات على LinkedIn', view: 'اعرض الشهادة', cred: 'رقم الاعتماد',
-    hours: 'ساعة تطوعية موثقة', roles: 'مشاركات أخرى', clubs: 'الأندية والجهات', snap: 'التقط صورة', nextv: 'المقطع التالي', ranksM: 'المراكز', here: 'أنت هنا', logo: 'شعار', live: 'من GitHub مباشرة', livesub: 'يتحدّث هذا القسم تلقائيًا مع كل عمل جديد على مشاريعي.', updated: 'آخر تحديث', code: 'الكود', open: 'فتح', news: 'آخر الأخبار',
+    hours: 'ساعة تطوعية موثقة', roles: 'مشاركات أخرى', clubs: 'الأندية والجهات', snap: 'التقط صورة', nextv: 'المقطع التالي', ranksM: 'المراكز', here: 'أنت هنا', voices: 'التوصيات', logo: 'شعار', live: 'من GitHub مباشرة', livesub: 'يتحدّث هذا القسم تلقائيًا مع كل عمل جديد على مشاريعي.', updated: 'آخر تحديث', code: 'الكود', open: 'فتح', news: 'آخر الأخبار',
     say: 'لنعمل معًا', copy: 'انسخ البريد', copied: 'تم النسخ', share: 'شارك الموقع', shared: 'تم نسخ الرابط', vcard: 'احفظ جهة الاتصال', scan: 'امسح الرمز لفتح الموقع', foot: 'البيانات محدثة بتاريخ', ltitle: 'اختر لغتك', lsearch: 'ابحث عن لغة', lhand: 'نسخة أصلية', lnote: 'بقية اللغات ترجمة آلية من Google.', lwait: 'جاري الترجمة', lback: 'رجوع للأصل',
     evac: 'اضغط أي مكان في المبنى لإشعال حريق، وشاهد كيف تتغير المسارات.', evacReset: 'إعادة', evacSafe: 'كل المسارات سالكة', evacTrap: 'مناطق محاصرة', evacFire: 'حريق نشط، المسار يتغيّر', demo: 'محاكاة مبسطة لفكرة المشروع' },
   en: { dir: 'ltr', other: 'ar', otherName: 'العربية', projects: 'Projects', work: 'Experience', vol: 'Volunteering', certs: 'Certificates', contact: 'Contact', cv: 'Résumé', menu: 'Menu', lang: 'Translate', skip: 'Skip to content',
     see: 'See my projects', ptitle: 'Ten projects, each with its own world', psub: 'Tap any project and let its colour take over.', enter: 'Open the project', rankSee: 'See the project', drag: 'Drag the certificate or use the arrows', problem: 'Problem', solution: 'Solution', role: 'My role', details: 'Details', close: 'Close', more: 'More projects', prev: 'Previous', next: 'Next',
     wtitle: 'Experience', now: 'Present', skills: 'What I can do', edu: 'Education', ctitle: 'Certificates and programs', cpro: 'Professional certifications', all: 'All', ai: 'AI and data', cyber: 'Cybersecurity', cloud: 'Cloud and platforms', other: 'Career', cmore: 'All certificates on LinkedIn', view: 'View certificate', cred: 'Credential ID',
-    hours: 'certified volunteer hours', roles: 'Also volunteered with', clubs: 'Clubs and teams', snap: 'Take a photo', nextv: 'Next clip', ranksM: 'Awards', here: 'You are here', logo: 'Logo of', live: 'Live from GitHub', livesub: 'This section updates itself whenever I work on a project.', updated: 'Last updated', code: 'Code', open: 'Open it', news: 'Latest news',
+    hours: 'certified volunteer hours', roles: 'Also volunteered with', clubs: 'Clubs and teams', snap: 'Take a photo', nextv: 'Next clip', ranksM: 'Awards', here: 'You are here', voices: 'Recommendations', logo: 'Logo of', live: 'Live from GitHub', livesub: 'This section updates itself whenever I work on a project.', updated: 'Last updated', code: 'Code', open: 'Open it', news: 'Latest news',
     say: "Let's work together", copy: 'Copy email', copied: 'Copied', share: 'Share this site', shared: 'Link copied', vcard: 'Save contact', scan: 'Scan to open this site', foot: 'Data updated on', ltitle: 'Choose your language', lsearch: 'Search for a language', lhand: 'Original', lnote: 'Other languages are machine translated by Google.', lwait: 'Translating', lback: 'Back to original',
     evac: 'Tap anywhere in the building to start a fire and watch the routes change.', evacReset: 'Reset', evacSafe: 'All routes are clear', evacTrap: 'Areas cut off', evacFire: 'Active fire, rerouting', demo: 'Simplified simulation of the idea' }
 };
@@ -52,11 +52,11 @@ function head(l, { title, desc, path, extra = '' }) {
 // عدسة الكاميرا وشاشة المقاطع في بطاقات التطوع
 const iris = t => `<button type="button" class="iris" aria-label="${t}"><svg viewBox="-60 -60 120 120" aria-hidden="true"><defs><clipPath id="ir"><circle r="47"/></clipPath></defs><circle r="56" class="ir-r"/><g clip-path="url(#ir)"><circle r="47" fill="#0084BD"/><g class="ir-g"><ellipse rx="15" ry="38"/><ellipse rx="38" ry="38"/><path d="M-38 0H38M-33-19H33M-33 19H33"/></g><circle cx="-14" cy="-16" r="7" fill="#F0536B"/><circle cx="17" cy="-4" r="8" fill="#FFC83D"/><circle cx="-7" cy="18" r="8" fill="#5BD08A"/><g class="ir-b">${[0, 1, 2, 3, 4, 5].map(i => `<path style="--r:${i * 60}deg" fill="${i % 2 ? '#0B2A3C' : '#12405A'}" d="M-90 0H90V90H-90Z"/>`).join('')}</g></g></svg></button>`;
 const reel = t => `<button type="button" class="reel" aria-label="${t}"><span class="rl-s"><i><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3ZM6 11a6 6 0 0 0 12 0M12 17v4M9 21h6"/></svg></i><i><svg viewBox="0 0 24 24"><path d="M4 8h4l1.5-2.5h5L16 8h4v11H4ZM12 16.5a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4Z"/></svg></i><i><svg viewBox="0 0 24 24"><path d="M4 10v4h3l6 4V6L7 10ZM16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg></i></span><b class="rl-p"></b><svg class="rl-h" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9.2A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 8 2.2C20 15 12 20 12 20Z"/></svg></button>`;
-const SECT = u => [['ranks', u.ranksM, '#F2B632', '#1B1404'], ['projects', u.projects, '#FFFFFF', '#151013'], ['work', u.work, '#B5162F', '#FFFFFF'], ['study', u.edu, '#F0536B', '#24040B'], ['volunteer', u.vol, '#0077AC', '#FFFFFF'], ['certs', u.certs, '#F0E2C8', '#151013'], ['contact', u.contact, '#151013', '#FFFFFF']];
+const SECT = u => [['ranks', u.ranksM, '#F2B632', '#1B1404'], ['projects', u.projects, '#FFFFFF', '#151013'], ['work', u.work, '#B5162F', '#FFFFFF'], ['study', u.edu, '#F0536B', '#24040B'], ['volunteer', u.vol, '#0077AC', '#FFFFFF'], ['certs', u.certs, '#F0E2C8', '#151013'], ['contact', u.contact, '#151013', '#FFFFFF'], ['voices', u.voices, '#F2B632', '#1B1404']];
 
 const nav = l => { const u = U[l], h = l === 'en' ? '/en/' : '/'; return `<a class="skip" href="#main">${u.skip}</a>
 <header class="nav" id="nav"><a class="brand" href="${h}" aria-label="${esc(d.name[l])}"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#mono"/></svg><span class="notranslate" translate="no">${esc(d.name[l])}</span></a>
-<nav aria-label="${u.menu}">${[['projects', u.projects], ['work', u.work], ['volunteer', u.vol], ['certs', u.certs], ['contact', u.contact]].map(([i, t]) => `<a href="#${i}">${t}</a>`).join('')}</nav>
+<nav aria-label="${u.menu}">${[['projects', u.projects], ['work', u.work], ['volunteer', u.vol], ['certs', u.certs], ['contact', u.contact], ['voices', u.voices]].map(([i, t]) => `<a href="#${i}">${t}</a>`).join('')}</nav>
 <div class="tools"><button type="button" class="lang" id="langBtn" aria-haspopup="dialog" aria-label="${u.lang}">${icon.globe}<span>${u.lang}</span></button><a class="cvb" href="${h}cv/">${u.cv}</a><button type="button" class="burger" id="menuBtn" aria-haspopup="dialog" aria-controls="menu" aria-label="${u.menu}"><i></i><i></i><i></i></button></div></header>
 <dialog class="menu" id="menu" aria-label="${u.menu}"><div class="m-top"><strong>${u.menu}</strong><button type="button" class="m-x" data-close aria-label="${u.close}">${icon.close}</button></div>
 <ul>${SECT(u).map(([i, t, bg, ink], n) => `<li style="--n:${n};--b:${bg};--i:${ink}"><a href="#${i}"><span>${t}</span><small>${u.here}</small></a></li>`).join('')}</ul>
@@ -65,6 +65,33 @@ const nav = l => { const u = U[l], h = l === 'en' ? '/en/' : '/'; return `<a cla
 const links = (p, l) => p.links.map((k, i) => `<a class="btn ${i ? 'ghost' : ''}" href="${esc(k.href)}" target="_blank" rel="noopener">${esc(k.label[l])}${icon.out}</a>`).join('');
 const facts = (p, l) => `<dl class="facts"><div><dt>${U[l].problem}</dt><dd>${esc(p.problem[l])}</dd></div><div><dt>${U[l].solution}</dt><dd>${esc(p.solution[l])}</dd></div><div><dt>${U[l].role}</dt><dd>${esc(p.role[l])}</dd></div></dl>`;
 const stack = p => `<ul class="stack" dir="ltr">${p.stack.map(s => `<li>${esc(s)}</li>`).join('')}</ul>`;
+
+// التوصيات والتقييم
+const V = {
+  ar: { title: 'توصيات', all: 'كل التوصيات', write: 'اكتب شيئًا لعبدالرحمن', ph: 'رأيك في عمله، موقف جمعكما، أو كلمة تشجيع', name: 'اسمك', role: 'صفتك (اختياري)', rolePh: 'زميل، أستاذ، مدير', send: 'انشر التوصية', sending: 'لحظة', note: 'تظهر توصيتك باسمك في الموقع مباشرة.', left: 'حرف متبقٍ',
+    empty: 'أول توصية هنا بقلمك', emptyBtn: 'اكتبها الآن', thanks: 'وصلت توصيتك، شكرًا', held: 'وصلت. فيها رابط، فتظهر بعد مراجعة عبدالرحمن.', again: 'اكتب توصية أخرى', read: 'اقرأها كاملة', fail: 'ما وصلت، تأكد من اتصالك وجرّب مرة ثانية.', many: 'وصلت للحد اليومي، جرّب غدًا.', needName: 'اكتب اسمك أولًا.', needText: 'اكتب التوصية أولًا.', loadFail: 'تعذّر تحميل التوصيات الآن.', retry: 'حاول مرة ثانية',
+    rate: 'قيّم الموقع', words: ['يحتاج شغل', 'ماشي الحال', 'حلو', 'متعوب عليه', 'فنان'], star: ['نجمة واحدة', 'نجمتان', 'ثلاث نجوم', 'أربع نجوم', 'خمس نجوم'], of: 'من 5', saved: 'وصل تقييمك، شكرًا. تقدر تغيّره متى ما حبيت.', first: 'كن أول من يقيّم', n: { one: 'مقيّم واحد', two: 'مقيّمان', few: '# مقيّمين', many: '# مقيّمًا', other: '# مقيّم' },
+    live: 'ظاهرة في موقعك', hidden: 'مخفية عن موقعك', hide: 'أخفها', show: 'أظهرها', bad: 'الرابط غير صحيح.' },
+  en: { title: 'Recommendations', all: 'All recommendations', write: 'Write something for Abdulrahman', ph: 'What you think of his work, a moment you shared, or a kind word', name: 'Your name', role: 'Who you are (optional)', rolePh: 'Colleague, professor, manager', send: 'Post recommendation', sending: 'One moment', note: 'Your words appear on the site right away, with your name.', left: 'characters left',
+    empty: 'The first one here is yours', emptyBtn: 'Write it now', thanks: 'It arrived, thank you', held: 'It arrived. It contains a link, so it appears after Abdulrahman reviews it.', again: 'Write another', read: 'Read it all', fail: 'It did not go through. Check your connection and try again.', many: 'You have reached today’s limit. Try again tomorrow.', needName: 'Add your name first.', needText: 'Write your recommendation first.', loadFail: 'Recommendations could not load right now.', retry: 'Try again',
+    rate: 'Rate this site', words: ['Needs work', 'Getting there', 'Nice', 'Real effort', 'Masterpiece'], star: ['One star', 'Two stars', 'Three stars', 'Four stars', 'Five stars'], of: 'out of 5', saved: 'Your rating is in, thank you. You can change it any time.', first: 'Be the first to rate', n: { one: '1 rating', other: '# ratings' },
+    live: 'Visible on your site', hidden: 'Hidden from your site', hide: 'Hide it', show: 'Show it', bad: 'This link is not valid.' }
+};
+const FACE = ['<path d="M36 43l9 3M64 43l-9 3"/><circle cx="42" cy="51" r="3.2"/><circle cx="58" cy="51" r="3.2"/><path d="M42 66q8-8 16 0"/>', '<circle cx="42" cy="49" r="3.2"/><circle cx="58" cy="49" r="3.2"/><path d="M42 63h16"/>', '<circle cx="42" cy="48" r="3.2"/><circle cx="58" cy="48" r="3.2"/><path d="M42 60q8 6 16 0"/>', '<circle cx="42" cy="47" r="3.4"/><circle cx="58" cy="47" r="3.4"/><path d="M39 57q11 14 22 0"/>', '<path d="M37 49q5-7 10 0M53 49q5-7 10 0"/><path class="mo" d="M38 57h24q-1 15-12 15t-12-15Z"/>'];
+const STAR = 'M50.0 13.0L62.3 35.0L87.1 39.9L70.0 58.5L72.9 83.6L50.0 73.0L27.1 83.6L30.0 58.5L12.9 39.9L37.7 35.0Z', TINT = [['#F0536B', '#24040B'], ['#D58A55', '#1C0F05'], ['#8FD0EE', '#06293B'], ['#6FD39B', '#062417'], ['#F2B632', '#1B1404']];
+const voices = (d, l) => { const v = V[l], e = esc; return !d.voices?.api ? '' : `
+<section class="voices" id="voices" data-bg="#FFFFFF" data-ink="#151013" data-api="${e(d.voices.api)}" aria-labelledby="vch"><div class="wrap"><div class="vc-h"><h2 id="vch">${v.title}</h2><button type="button" class="btn ghost" id="vcAll" hidden>${v.all} <bdi></bdi></button></div>
+<div class="vc-g" id="vcList" aria-live="polite" aria-busy="true"><i class="sk1"></i><i class="sk1"></i><i class="sk1"></i></div>
+<form class="vc-f" id="vcForm" novalidate><h3 id="vcw">${v.write}</h3><textarea id="vcx" maxlength="500" rows="4" aria-labelledby="vcw" placeholder="${v.ph}"></textarea>
+<div class="vc-i"><label>${v.name}<input id="vcn" maxlength="60" autocomplete="name"></label><label>${v.role}<input id="vcr" maxlength="60" placeholder="${v.rolePh}"></label><label class="hp" aria-hidden="true">Website<input id="vcz" tabindex="-1" autocomplete="off"></label><button class="btn" type="submit">${v.send}</button></div>
+<p class="vc-n"><span>${v.note}</span><span id="vcc"><bdi>500</bdi> ${v.left}</span></p><p class="vc-e" id="vce" role="alert"></p></form></div></section>
+
+<section class="rate" id="rate" data-bg="#8E0F27" data-ink="#FFFFFF" style="--c:#8E0F27;--k:#FFFFFF" aria-labelledby="rth"><div class="wrap"><h2 class="rt-w" id="rth" aria-live="polite">${v.rate}</h2>
+<div class="rt-s" role="radiogroup" aria-labelledby="rth">${v.words.map((w, i) => `<button type="button" role="radio" aria-checked="false" tabindex="${i ? -1 : 0}" data-s="${i + 1}" data-c="${TINT[i][0]}" data-k="${TINT[i][1]}" style="--t:${TINT[i][0]};--f:${TINT[i][1]}" aria-label="${v.star[i]}: ${w}"><svg viewBox="0 0 100 100" aria-hidden="true"><path class="st" d="${STAR}"/><g class="fc">${FACE[i]}</g></svg><span>${w}</span></button>`).join('')}</div>
+<p class="rt-a"><b id="rtv" dir="ltr" hidden></b><span id="rtn"></span></p><p class="rt-m" id="rtm" role="status"></p></div></section>
+<dialog class="vc-d" id="vcD" aria-labelledby="vcdh"><div class="vc-dh"><h2 id="vcdh">${v.title}</h2><button type="button" class="m-x" data-close aria-label="${U[l].close}">${icon.close}</button></div><div class="vc-dl"></div></dialog>
+<dialog class="vc-rv" id="vcRv"><button type="button" class="x" data-close aria-label="${U[l].close}">${icon.close}</button><blockquote></blockquote><p class="who"></p><p class="stt" role="status"></p><p class="acts"><button type="button" class="btn"></button></p></dialog>
+<script type="application/json" id="vcT">${JSON.stringify(v).replace(/</g, '\\u003c')}</script>`; };
 
 function page(l) {
   const u = U[l], x = v => esc(v[l]), sep = l === 'ar' ? '، ' : ', ';
@@ -134,11 +161,13 @@ ${cards.map(p => `<dialog class="sheet" id="dlg-${p.id}" style="${style(p.theme)
 <p class="acts"><button type="button" class="btn" id="copy" data-v="${d.email}" data-ok="${u.copied}">${u.copy}</button><a class="btn ghost" href="${d.linkedin}" target="_blank" rel="noopener">LinkedIn${icon.out}</a><a class="btn ghost" href="https://github.com/${d.github}" target="_blank" rel="noopener">GitHub${icon.out}</a></p>
 <p class="acts"><button type="button" class="btn ghost" id="share" data-ok="${u.shared}">${u.share}</button><a class="btn ghost" href="/abdulrahman-aljumaiah.vcf" download>${u.vcard}</a></p></div>
 <figure class="qr"><img src="/assets/qr.svg" width="180" height="180" alt="${u.scan}" loading="lazy"><figcaption>${u.scan}</figcaption></figure></div></section>
+${voices(d, l)}
 </main>
 <footer><p>${x(d.fullName)} · ${x(d.location)}</p><p>${u.foot} <time datetime="${d.updated}">${esc(new Intl.DateTimeFormat(l === 'ar' ? 'ar-u-ca-gregory-nu-latn' : 'en', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(d.updated)))}</time></p></footer>
 ${tail(l)}
 <script type="module" src="/main.js?${ver}"></script>
-<script type="module" src="/play.js?${ver}"></script>
+<script type="module" src="/play.js?${ver}"></script>${d.voices?.api ? `
+<script type="module" src="/voices.js?${ver}"></script>` : ''}
 </body></html>`;
 }
 
@@ -172,7 +201,7 @@ ${tail(l)}
 rmSync('dist', { recursive: true, force: true });
 for (const p of ['dist/cv', 'dist/en/cv']) mkdirSync(p, { recursive: true });
 cpSync('assets', 'dist/assets', { recursive: true });
-for (const f of ['style.css', 'cv.css', 'main.js', 'play.js', 'lang.js', 'cv-page.js']) cpSync(`src/${f}`, `dist/${f}`);
+for (const f of ['style.css', 'cv.css', 'main.js', 'play.js', 'voices.js', 'lang.js', 'cv-page.js']) cpSync(`src/${f}`, `dist/${f}`);
 cpSync('src/cv.mjs', 'dist/cv-core.js');
 for (const l of ['ar', 'en']) {
   const b = l === 'en' ? 'dist/en/' : 'dist/';
