@@ -48,7 +48,7 @@ function head(l, { title, desc, path, extra = '' }) {
 }
 
 const nav = l => { const u = U[l], h = l === 'en' ? '/en/' : '/'; return `<a class="skip" href="#main">${u.skip}</a>
-<header class="nav" id="nav"><a class="brand" href="${h}" aria-label="${esc(d.name[l])}"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#mono"/></svg><span>${esc(d.name[l])}</span></a>
+<header class="nav" id="nav"><a class="brand" href="${h}" aria-label="${esc(d.name[l])}"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#mono"/></svg><span class="notranslate" translate="no">${esc(d.name[l])}</span></a>
 <nav aria-label="${u.menu}">${[['projects', u.projects], ['work', u.work], ['volunteer', u.vol], ['certs', u.certs], ['contact', u.contact]].map(([i, t]) => `<a href="#${i}">${t}</a>`).join('')}</nav>
 <div class="tools"><button type="button" class="lang" id="langBtn" aria-haspopup="dialog">${icon.globe}<span>${u.lang}</span></button><a class="cvb" href="${h}cv/">${u.cv}</a></div></header>`; };
 
@@ -71,7 +71,7 @@ ${nav(l)}
 <section class="hero" id="top" data-bg="#8E0F27" data-ink="#FFFFFF">
 <canvas id="cloth" aria-hidden="true"></canvas>
 <div class="hero-in">
-<div class="hero-t"><h1>${x(d.name)}</h1><p class="hrole">${x(d.role)}</p><p class="hlead">${x(d.lead)}</p>
+<div class="hero-t"><h1 class="notranslate" translate="no">${x(d.name)}</h1><p class="hrole">${x(d.role)}</p><p class="hlead">${x(d.lead)}</p>
 <p class="acts"><a class="btn" href="#projects">${u.see}${icon.arrow}</a><a class="btn ghost" href="${l === 'en' ? '/en/' : '/'}cv/">${u.cv}</a></p></div>
 <img class="me" src="/assets/portrait.webp" width="802" height="891" alt="${x(d.fullName)}" fetchpriority="high">
 </div>
@@ -80,19 +80,19 @@ ${nav(l)}
 <ul class="ranks">${d.ranks.map(r => `<li>${r.project ? `<a href="#${r.project}">` : '<div>'}<b aria-hidden="true">${r.n}</b><span><strong>${x(r.title)}</strong><em>${x(r.event)}</em><small>${x(r.note)}</small><time datetime="${r.date}">${month(r.date, l)}</time></span>${r.project ? '</a>' : '</div>'}</li>`).join('')}</ul></div></section>
 
 <section class="pintro" id="projects" data-bg="#FFFFFF" data-ink="#151013"><div class="wrap"><h2>${u.ptitle}</h2><p>${u.psub}</p>
-<ul class="chips">${d.projects.map(p => `<li><a href="#${p.id}" style="${style(p.theme)}">${x(p.name)}</a></li>`).join('')}</ul></div></section>
+<ul class="chips">${d.projects.map(p => `<li><a href="#${p.id}" class="notranslate" translate="no" style="${style(p.theme)}">${x(p.name)}</a></li>`).join('')}</ul></div></section>
 
 ${full.map(p => `<article class="world" id="${p.id}" data-bg="${p.theme.bg}" data-ink="${p.theme.ink}" style="${style(p.theme)}"><div class="wrap">
-<div class="w-t"><p class="badge">${x(p.badge)}</p><h3>${x(p.name)}</h3><p class="tag">${x(p.tag)}</p><p class="line">${x(p.line)}</p>${facts(p, l)}${p.extra ? `<p class="extra">${x(p.extra)}</p>` : ''}${stack(p)}${p.links.length ? `<p class="acts">${links(p, l)}</p>` : ''}</div>
+<div class="w-t"><p class="badge">${x(p.badge)}</p><h3 class="notranslate" translate="no">${x(p.name)}</h3><p class="tag">${x(p.tag)}</p><p class="line">${x(p.line)}</p>${facts(p, l)}${p.extra ? `<p class="extra">${x(p.extra)}</p>` : ''}${stack(p)}${p.links.length ? `<p class="acts">${links(p, l)}</p>` : ''}</div>
 <div class="w-a">${art(p, l, u)}</div></div></article>`).join('\n')}
 
 <section class="shelf" data-bg="#FFFFFF" data-ink="#151013" aria-labelledby="mr"><div class="wrap sh"><h2 id="mr">${u.more}</h2><p class="arrows"><button type="button" data-go="-1" aria-label="${u.prev}">${icon.arrow}</button><button type="button" data-go="1" aria-label="${u.next}">${icon.arrow}</button></p></div>
-<ul class="rail" id="rail" tabindex="0" aria-label="${u.more}">${cards.map(p => `<li id="${p.id}" style="${style(p.theme)}"><div class="c-a">${art(p, l, u)}</div><div class="c-t"><p class="tag">${x(p.tag)}</p><h3>${x(p.name)}</h3><p class="line">${x(p.line)}</p><p class="acts"><button type="button" class="btn" data-open="dlg-${p.id}">${u.details}</button>${links({ links: p.links.slice(0, 1).map(k => k) }, l).replace('class="btn "', 'class="btn ghost"')}</p></div></li>`).join('')}</ul></section>
-${cards.map(p => `<dialog class="sheet" id="dlg-${p.id}" style="${style(p.theme)}" aria-labelledby="t-${p.id}"><button type="button" class="x" data-close aria-label="${u.close}">${icon.close}</button><p class="badge">${x(p.badge)}</p><h3 id="t-${p.id}">${x(p.name)}</h3><p class="line">${x(p.line)}</p>${facts(p, l)}${p.event ? `<p class="extra">${x(p.event)}</p>` : ''}${stack(p)}${p.links.length ? `<p class="acts">${links(p, l)}</p>` : ''}</dialog>`).join('\n')}
+<ul class="rail" id="rail" tabindex="0" aria-label="${u.more}">${cards.map(p => `<li id="${p.id}" style="${style(p.theme)}"><div class="c-a">${art(p, l, u)}</div><div class="c-t"><p class="tag">${x(p.tag)}</p><h3 class="notranslate" translate="no">${x(p.name)}</h3><p class="line">${x(p.line)}</p><p class="acts"><button type="button" class="btn" data-open="dlg-${p.id}">${u.details}</button>${links({ links: p.links.slice(0, 1).map(k => k) }, l).replace('class="btn "', 'class="btn ghost"')}</p></div></li>`).join('')}</ul></section>
+${cards.map(p => `<dialog class="sheet" id="dlg-${p.id}" style="${style(p.theme)}" aria-labelledby="t-${p.id}"><button type="button" class="x" data-close aria-label="${u.close}">${icon.close}</button><p class="badge">${x(p.badge)}</p><h3 id="t-${p.id}" class="notranslate" translate="no">${x(p.name)}</h3><p class="line">${x(p.line)}</p>${facts(p, l)}${p.event ? `<p class="extra">${x(p.event)}</p>` : ''}${stack(p)}${p.links.length ? `<p class="acts">${links(p, l)}</p>` : ''}</dialog>`).join('\n')}
 
 <section class="work" id="work" data-bg="#FFFFFF" data-ink="#151013"><div class="wrap"><h2>${u.wtitle}</h2>
 <ol class="tl">${d.experience.map(e => `<li${e.to ? '' : ' class="on"'}><p class="when"><time>${month(e.from, l)}</time> – ${e.to ? `<time>${month(e.to, l)}</time>` : `<b>${u.now}</b>`}</p><div><h3>${x(e.title)}</h3><p class="org">${x(e.org)}</p><ul>${e.points[l].map(p => `<li>${esc(p)}</li>`).join('')}</ul></div></li>`).join('')}</ol>
-<div class="two"><div><h2>${u.skills}</h2><dl class="sk">${d.skills.map(s => `<div><dt>${x(s.name)}</dt><dd dir="ltr">${s.items.map(i => `<span>${esc(i)}</span>`).join('')}</dd></div>`).join('')}</dl></div>
+<div class="two"><div><h2>${u.skills}</h2><dl class="sk">${d.skills.map(s => `<div><dt>${x(s.name)}</dt><dd dir="ltr" class="notranslate" translate="no">${s.items.map(i => `<span>${esc(i)}</span>`).join('')}</dd></div>`).join('')}</dl></div>
 <div><h2>${u.edu}</h2><ul class="edu">${d.education.map(e => `<li><p class="when">${month(e.from, l)} – ${e.to ? month(e.to, l) : u.now}</p><h3>${x(e.title)}</h3><p>${x(e.org)}</p></li>`).join('')}</ul></div></div></div></section>
 
 <section class="vol" id="volunteer" data-bg="#8E0F27" data-ink="#FFFFFF"><div class="wrap"><div class="v-h"><h2>${x(d.volunteer.title)}</h2><p class="hrs"><b><bdi dir="ltr">${d.volunteer.hours}+</bdi></b> ${u.hours}</p></div>
@@ -107,7 +107,7 @@ ${cards.map(p => `<dialog class="sheet" id="dlg-${p.id}" style="${style(p.theme)
 <li data-c="ai"><time datetime="2026-09">${month('2026-09', l)}</time><div><strong>${x(d.ranks[2].event)}</strong><span>${x(d.ranks[2].title)}${l === 'ar' ? '،' : ','} ${x(d.ranks[2].note)}</span></div><button type="button" class="mini" data-zoom="/assets/guard-3rd.webp" data-cap="${x(d.ranks[2].title)}" aria-label="${u.view}: ${x(d.ranks[2].event)}"><img src="/assets/guard-3rd.webp" width="112" height="78" loading="lazy" alt=""></button></li></ul>
 <p class="acts"><a class="btn" href="${d.linkedin}/details/certifications/" target="_blank" rel="noopener">${u.cmore} (${d.certsTotal})${icon.out}</a></p></div></section>
 
-<section class="live" id="live" data-bg="#151013" data-ink="#FFFFFF"><div class="wrap two"><div><h2>${u.live}</h2><p class="ls">${u.livesub}</p><ul class="repos" id="repos">${gh.repos.map(r => `<li data-r="${esc(r.name)}"><h3 dir="ltr">${esc(r.name)}</h3><p>${esc(d.repoNotes[r.name]?.[l] || r.description || '')}</p><p class="meta"><span class="lng">${esc(r.language || '')}</span><span>${u.updated}: <time datetime="${esc(r.pushed)}">${esc(new Intl.DateTimeFormat(l === 'ar' ? 'ar-u-ca-gregory-nu-latn' : 'en', { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(r.pushed)))}</time></span></p><p class="rl"><a href="https://github.com/${d.github}/${esc(r.name)}" target="_blank" rel="noopener">${u.code}</a>${r.page ? `<a href="${esc(r.page)}" target="_blank" rel="noopener">${u.open}</a>` : ''}</p></li>`).join('')}</ul></div>
+<section class="live" id="live" data-bg="#151013" data-ink="#FFFFFF"><div class="wrap two"><div><h2>${u.live}</h2><p class="ls">${u.livesub}</p><ul class="repos" id="repos">${gh.repos.map(r => `<li data-r="${esc(r.name)}"><h3 dir="ltr" class="notranslate" translate="no">${esc(r.name)}</h3><p>${esc(d.repoNotes[r.name]?.[l] || r.description || '')}</p><p class="meta"><span class="lng">${esc(r.language || '')}</span><span>${u.updated}: <time datetime="${esc(r.pushed)}">${esc(new Intl.DateTimeFormat(l === 'ar' ? 'ar-u-ca-gregory-nu-latn' : 'en', { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(r.pushed)))}</time></span></p><p class="rl"><a href="https://github.com/${d.github}/${esc(r.name)}" target="_blank" rel="noopener">${u.code}</a>${r.page ? `<a href="${esc(r.page)}" target="_blank" rel="noopener">${u.open}</a>` : ''}</p></li>`).join('')}</ul></div>
 <div><h2>${u.news}</h2><ul class="news">${d.news.map(n => `<li><time datetime="${n.date}">${day(n.date, l)}</time><p>${x(n.text)}</p></li>`).join('')}</ul></div></div></section>
 
 <section class="contact" id="contact" data-bg="#8E0F27" data-ink="#FFFFFF"><div class="wrap"><div><h2>${u.say}</h2><p class="open">${x(d.openTo)}</p>
