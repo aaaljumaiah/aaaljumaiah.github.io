@@ -50,7 +50,8 @@ const say = (box, i) => $$('[data-s]', box).forEach(p => { const on = +p.dataset
   const sec = $('#ranks'), tabs = $$('[role=tab]', sec), go = (t, ev, focus) => {
     if (t.getAttribute('aria-selected') === 'true') { const [x, y] = at(ev, t); burst(x, y, [t.dataset.k, '#fff', '#8E0F27'], 30); return; }
     tabs.forEach(b => { const on = b === t; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; document.getElementById(b.getAttribute('aria-controls')).hidden = !on; });
-    const [x, y] = at(ev, t); flood(sec, x, y, t.dataset.c, t.dataset.k); burst(x, y, [t.dataset.c, t.dataset.k, '#fff', '#8E0F27'], 40); if (focus) t.focus();
+    const [fx, fy] = at(ev, t); sec.classList.toggle('more', t.id === 'rtm');
+    flood(sec, fx, fy, t.dataset.c, t.dataset.k); burst(fx, fy, t.id === 'rtm' ? ['#F2B632', '#F0536B', '#0077AC', '#fff'] : [t.dataset.c, t.dataset.k, '#fff', '#8E0F27'], t.id === 'rtm' ? 60 : 40); if (focus) t.focus();
   };
   tabs.forEach((t, i) => {
     t.addEventListener('click', e => go(t, e));
@@ -127,7 +128,7 @@ $('#evac')?.addEventListener('click', e => { if (e.target.closest('button')) bur
 /* الأندية: الشعار ينقلك لبطاقته، والموجة تستجيب للمسك */
 {
   const box = $('.clubs'), cards = $$('.club', box), gap = () => parseFloat(getComputedStyle(box).rowGap) || 0;
-  const cols = { ksu: ['#fff', '#7FD1F2'], marsam: ['#ED1449', '#F5E749', '#5AE8FC', '#A8C81B', '#DD589A', '#F9B428'], dsa: ['#0084BD', '#F0536B', '#5BD08A', '#fff'], spp: ['#fff', '#7FB0FF'], econ: ['#fff', '#4FD1B5'], risalah: ['#fff', '#1789BA'], mutanffas: ['#fff', '#FFC2AE'] };
+  const cols = { unit: ['#fff', '#7FD1F2'], marsam: ['#ED1449', '#F5E749', '#5AE8FC', '#A8C81B', '#DD589A', '#F9B428'], dsa: ['#0084BD', '#F0536B', '#5BD08A', '#fff'], spp: ['#fff', '#7FB0FF'], econ: ['#fff', '#4FD1B5'], risalah: ['#fff', '#1789BA'], mutanffas: ['#fff', '#FFC2AE'] };
   const top = c => { let y = box.getBoundingClientRect().top + scrollY; for (const k of cards) { if (k === c) break; y += k.offsetHeight + gap(); } return y - (parseFloat(getComputedStyle(c).top) || 80); };
   const fit = () => { box.classList.remove('flat'); box.classList.toggle('flat', cards.slice(0, -1).some(c => c.offsetHeight + parseFloat(getComputedStyle(c).top) > innerHeight - 6)); }; fit(); addEventListener('resize', fit); document.fonts?.ready.then(fit);
   $$('.cl-n a').forEach(a => a.addEventListener('click', e => { e.preventDefault(); const c = document.getElementById('club-' + a.dataset.club), [x, y] = at(e, a); burst(x, y, cols[a.dataset.club], 24); scrollTo({ top: top(c), behavior: calm ? 'auto' : 'smooth' }); }));
@@ -162,7 +163,7 @@ $('#evac')?.addEventListener('click', e => { if (e.target.closest('button')) bur
   });
   as.forEach(a => a.addEventListener('click', e => { e.preventDefault(); m.close(); const t = document.getElementById(a.hash.slice(1)); history.replaceState(null, '', a.hash); t.scrollIntoView({ behavior: 'instant', block: 'start' }); if (!calm) burst(innerWidth / 2, 90, [getComputedStyle(a).backgroundColor, '#fff', '#F2B632'], 26); }));
   $('#menuLang').addEventListener('click', () => { m.close(); $('#langBtn').click(); });
-  matchMedia('(min-width:961px)').addEventListener('change', e => { if (e.matches && m.open) m.close(); });
+  matchMedia('(min-width:1161px)').addEventListener('change', e => { if (e.matches && m.open) m.close(); });
 }
 
 addEventListener('burst', e => { const [x, y] = mid(e.detail.el); burst(x, y, e.detail.cols, e.detail.n); });

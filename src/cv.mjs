@@ -24,7 +24,7 @@ export function cv(d, l, o = {}) {
   const contact = [d.email, o.phone, d.linkedin.replace('https://www.', ''), d.url.replace('https://', '')].filter(Boolean);
   return `<header>${o.photo ? `<img src="${o.base || ''}assets/avatar.jpg" alt="" width="84" height="84">` : ''}<div><h1 class="notranslate" translate="no">${x(d.fullName)}</h1><p class="r">${x(d.role)}</p><p class="c">${x(d.location)}${contact.map(c => ` <i>|</i> <bdi dir="ltr">${esc(c)}</bdi>`).join('')}</p></div></header>
 ${sec('summary', t.summary, `<p>${x(d.lead)}</p>`)}
-${sec('results', t.results, `<ul>${d.ranks.map(r => `<li><b>${x(r.title)}</b>${l === 'ar' ? '،' : ','} ${x(r.event)}. ${x(r.note)} <span>${month(r.date, l)}</span></li>`).join('')}</ul>`)}
+${sec('results', t.results, `<ul>${d.ranks.map(r => `<li><b>${x(r.title)}</b>${l === 'ar' ? '،' : ','} ${x(r.event)}. ${x(r.note)} <span>${month(r.date, l)}</span></li>`).join('')}${d.awards.slice(0, 3).map(a => `<li><b>${x(a.big)}</b>${l === 'ar' ? '،' : ','} ${x(a.line)}. ${x(a.org)} <span>${month(a.date, l)}</span></li>`).join('')}</ul>`)}
 ${sec('exp', t.exp, exp.map(e => `<div class="e"><h3>${x(e.title)} <span>${span(e)}</span></h3><p class="o">${x(e.org)}</p><ul>${e.points[l].map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>`).join(''))}
 ${sec('proj', t.proj, `<ul>${top.map(p => `<li><b>${x(p.name)}</b> (${x(p.tag)}): ${x(p.line)} <em>${x(p.badge)}</em></li>`).join('')}</ul>`)}
 ${sec('edu', t.edu, d.education.map(e => `<div class="e"><h3>${x(e.title)} <span>${span(e)}</span></h3><p class="o">${x(e.org)}</p></div>`).join(''))}
