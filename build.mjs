@@ -9,13 +9,13 @@ const d = JSON.parse(readFileSync('content/site.json', 'utf8'));
 const gh = JSON.parse(readFileSync('data/github.json', 'utf8'));
 const U = {
   ar: { dir: 'rtl', other: 'en', otherName: 'English', projects: 'المشاريع', work: 'الخبرات', vol: 'التطوع', certs: 'الشهادات', contact: 'تواصل', cv: 'السيرة الذاتية', menu: 'القائمة', lang: 'ترجمة', skip: 'تخطَّ إلى المحتوى',
-    see: 'شاهد مشاريعي', ptitle: 'عشرة مشاريع، لكل منها عالمه', psub: 'اضغط أي مشروع ليملأ المكان بلونه.', enter: 'ادخل المشروع', rankSee: 'شاهد المشروع', skTitle: 'المهارات', yrs: 'السنة', drag: 'اسحب الشهادة أو استخدم الأسهم', problem: 'المشكلة', solution: 'الحل', role: 'دوري', details: 'التفاصيل', close: 'إغلاق', more: 'بقية المشاريع', prev: 'السابق', next: 'التالي',
+    see: 'شاهد مشاريعي', ptitle: 'أحد عشر مشروعًا، لكل منها عالمه', fresh: 'جديد', psub: 'اضغط أي مشروع ليملأ المكان بلونه.', enter: 'ادخل المشروع', rankSee: 'شاهد المشروع', skTitle: 'المهارات', yrs: 'السنة', drag: 'اسحب الشهادة أو استخدم الأسهم', problem: 'المشكلة', solution: 'الحل', role: 'دوري', details: 'التفاصيل', close: 'إغلاق', more: 'بقية المشاريع', prev: 'السابق', next: 'التالي',
     wtitle: 'الخبرات', now: 'الآن', skills: 'المهارات', edu: 'التعليم', ctitle: 'الشهادات والبرامج', cpro: 'شهادات مهنية', all: 'الكل', ai: 'ذكاء وبيانات', cyber: 'أمن سيبراني', cloud: 'سحابة ومنصات', other: 'مهني', cmore: 'كل الشهادات على LinkedIn', view: 'اعرض الشهادة', cred: 'رقم الاعتماد',
     hours: 'ساعة تطوعية موثقة', roles: 'مشاركات أخرى', clubs: 'الأندية والجهات', snap: 'التقط صورة', nextv: 'المقطع التالي', ranksM: 'الجوائز', more: 'المزيد', moreA: 'جوائز وتكريمات أخرى', here: 'أنت هنا', voices: 'التوصيات', logo: 'شعار', hack: 'الهاكاثونات', hackS: 'الشعار، والمشروع الذي شاركت به، وصور من المكان.', mom: 'توثيق اللحظات', momS: 'صور من فعاليات وبرامج حضرتها أو عملت فيها.', live: 'من GitHub مباشرة', livesub: 'يتحدّث هذا القسم تلقائيًا مع كل عمل جديد على مشاريعي.', updated: 'آخر تحديث', code: 'الكود', open: 'فتح', news: 'آخر الأخبار',
     say: 'لنعمل معًا', copy: 'انسخ البريد', copied: 'تم النسخ', share: 'شارك الموقع', shared: 'تم نسخ الرابط', vcard: 'احفظ جهة الاتصال', scan: 'امسح الرمز لفتح الموقع', foot: 'البيانات محدثة بتاريخ', ltitle: 'اختر لغتك', lsearch: 'ابحث عن لغة', lhand: 'نسخة أصلية', lnote: 'بقية اللغات ترجمة آلية من Google.', lwait: 'جاري الترجمة', lback: 'رجوع للأصل',
     evac: 'اضغط أي مكان في المبنى لإشعال حريق، وشاهد كيف تتغير المسارات.', evacReset: 'إعادة', evacSafe: 'كل المسارات سالكة', evacTrap: 'مناطق محاصرة', evacFire: 'حريق نشط، المسار يتغيّر', demo: 'محاكاة مبسطة لفكرة المشروع' },
   en: { dir: 'ltr', other: 'ar', otherName: 'العربية', projects: 'Projects', work: 'Experience', vol: 'Volunteering', certs: 'Certificates', contact: 'Contact', cv: 'Résumé', menu: 'Menu', lang: 'Translate', skip: 'Skip to content',
-    see: 'See my projects', ptitle: 'Ten projects, each with its own world', psub: 'Tap any project and let its colour take over.', enter: 'Open the project', rankSee: 'See the project', drag: 'Drag the certificate or use the arrows', problem: 'Problem', solution: 'Solution', role: 'My role', details: 'Details', close: 'Close', more: 'More projects', prev: 'Previous', next: 'Next',
+    see: 'See my projects', ptitle: 'Eleven projects, each with its own world', fresh: 'New', psub: 'Tap any project and let its colour take over.', enter: 'Open the project', rankSee: 'See the project', drag: 'Drag the certificate or use the arrows', problem: 'Problem', solution: 'Solution', role: 'My role', details: 'Details', close: 'Close', more: 'More projects', prev: 'Previous', next: 'Next',
     wtitle: 'Experience', now: 'Present', skills: 'What I can do', edu: 'Education', ctitle: 'Certificates and programs', cpro: 'Professional certifications', all: 'All', ai: 'AI and data', cyber: 'Cybersecurity', cloud: 'Cloud and platforms', other: 'Career', cmore: 'All certificates on LinkedIn', view: 'View certificate', cred: 'Credential ID',
     hours: 'certified volunteer hours', roles: 'Also volunteered with', clubs: 'Clubs and teams', snap: 'Take a photo', nextv: 'Next clip', ranksM: 'Awards', more: 'More', moreA: 'More awards and recognition', here: 'You are here', voices: 'Reviews', logo: 'Logo of', hack: 'Hackathons', hackS: 'The logo, the project I entered with, and photos from the day.', mom: 'Moments', momS: 'Photos from events and programs I attended or worked on.', live: 'Live from GitHub', livesub: 'This section updates itself whenever I work on a project.', updated: 'Last updated', code: 'Code', open: 'Open it', news: 'Latest news',
     say: "Let's work together", copy: 'Copy email', copied: 'Copied', share: 'Share this site', shared: 'Link copied', vcard: 'Save contact', scan: 'Scan to open this site', foot: 'Data updated on', ltitle: 'Choose your language', lsearch: 'Search for a language', lhand: 'Original', lnote: 'Other languages are machine translated by Google.', lwait: 'Translating', lback: 'Back to original',
@@ -80,6 +80,15 @@ const links = (p, l) => p.links.map((k, i) => `<a class="btn ${i ? 'ghost' : ''}
 const facts = (p, l) => `<dl class="facts"><div><dt>${U[l].problem}</dt><dd>${esc(p.problem[l])}</dd></div><div><dt>${U[l].solution}</dt><dd>${esc(p.solution[l])}</dd></div><div><dt>${U[l].role}</dt><dd>${esc(p.role[l])}</dd></div></dl>`;
 const stack = p => `<ul class="stack" dir="ltr">${p.stack.map(s => `<li>${esc(s)}</li>`).join('')}</ul>`;
 
+// مشروع التخرج داخل التعليم: الشعاران، والمجسم، والمرحلتان
+const G = {
+  ar: { hi: 'اضغط نقطة صفراء واحجز موقفك.', near: 'احجز لي موقفًا', booked: 'الموقف # محجوز لك. وصلت؟ امسح الرمز.', scan: 'امسح رمز الدخول', going: 'البوابة تفتح، اتجه إلى الموقف #.', parked: 'أنت في الموقف #. 5 ساعات × 20 ريالًا = 100 ريال.', pay: 'ادفع وامسح للخروج', bye: 'طريق السلامة، الموقف # متاح من جديد.', aria: 'مجسم ثلاثي الأبعاد لساحة مواقف. اسحب لتدويره، واضغط نقطة صفراء لحجز موقف.', wait: 'نجهز الساحة', no: 'متصفحك لا يدعم العرض ثلاثي الأبعاد.' },
+  en: { hi: 'Tap a yellow dot to reserve a spot.', near: 'Reserve one for me', booked: 'Spot # is yours. Arrived? Scan the code.', scan: 'Scan to enter', going: 'The gate is opening. Head to spot #.', parked: 'You are in spot #. 5 hours × SAR 20 = SAR 100.', pay: 'Pay and scan to exit', bye: 'Safe travels. Spot # is free again.', aria: '3D model of a parking lot. Drag to rotate it, tap a yellow dot to reserve a spot.', wait: 'Setting up the lot', no: 'Your browser does not support 3D.' }
+};
+const grad = l => { const g = d.gradProject, t = G[l], x = v => esc(v[l]); return !g ? '' : `<div class="gp" id="mawqifi"><div class="gp-h"><p class="gp-l"><img src="/assets/logo-mawqifi.svg" width="64" height="64" alt="${U[l].logo} ${x(g.name)}" loading="lazy"><b class="notranslate" translate="no">${x(g.name)}</b><img class="ks" src="/assets/ksu.webp" width="420" height="163" alt="${U[l].logo} ${l === 'ar' ? 'جامعة الملك سعود' : 'King Saud University'}" loading="lazy"></p><p class="gp-s">${x(g.line)}<small>${x(g.org)}</small></p></div>
+<div class="gp-c" id="park" role="group" aria-label="${t.aria}" data-t="${esc(JSON.stringify(t))}"><p class="gp-w">${t.wait}</p><div class="gp-b"><p aria-live="polite">${t.hi}</p><button type="button" class="btn">${t.near}</button></div></div><p class="gp-m">${U[l].demo}</p>
+<div class="gp-p">${g.parts.map(p => `<section><h3>${x(p.title)}</h3><p>${x(p.sub)}</p><ul>${p.points[l].map(q => `<li>${esc(q)}</li>`).join('')}</ul>${stack(p)}</section>`).join('')}</div></div>`; };
+
 // التوصيات والتقييم
 const V = {
   ar: { title: 'توصيات', all: 'كل التوصيات', write: 'اكتب شيئًا لعبدالرحمن', ph: 'رأيك في عمله، موقف جمعكما، أو كلمة تشجيع', name: 'اسمك', role: 'صفتك (اختياري)', rolePh: 'زميل، أستاذ، مدير', send: 'انشر التوصية', sending: 'لحظة', note: 'تظهر توصيتك باسمك في الموقع مباشرة.', left: 'حرف متبقٍ',
@@ -125,7 +134,7 @@ ${nav(l)}
 <canvas id="cloth" aria-hidden="true"></canvas>
 <div class="hero-in">
 <div class="hero-t"><h1 class="notranslate" translate="no">${x(d.name)}</h1><p class="hrole">${x(d.role)}</p><p class="hlead">${x(d.lead)}</p>
-<p class="acts"><a class="btn" href="#projects">${u.see}${icon.arrow}</a><a class="btn ghost" href="${l === 'en' ? '/en/' : '/'}cv/">${u.cv}</a></p></div>
+<p class="acts"><a class="btn" href="#projects">${u.see}${icon.arrow}</a><a class="btn ghost" href="${l === 'en' ? '/en/' : '/'}cv/">${u.cv}</a></p>${d.projects.filter(p => p.isNew).map(p => `<a class="newp" href="#${p.id}" style="--ac:${p.theme.accent};--on:${p.theme.onAccent};--bg:${p.theme.bg}"><img src="/assets/${p.logo}" width="64" height="64" alt="${u.logo} ${x(p.name)}"><span><b>${u.fresh}</b><strong class="notranslate" translate="no">${x(p.name)}</strong></span>${icon.arrow}</a>`).join('')}</div>
 <img class="me" src="/assets/portrait.webp" width="1100" height="1305" alt="${x(d.fullName)}" fetchpriority="high">
 </div>
 </section>
@@ -138,8 +147,8 @@ ${nav(l)}
 <div class="launch"><ul class="lz">${d.projects.map(p => `<li><a href="#${p.id}" class="notranslate${p === first ? ' on' : ''}" translate="no" data-id="${p.id}" style="${style(p.theme)}">${x(p.name)}</a></li>`).join('')}</ul>
 <div class="lps">${d.projects.map(p => `<div class="lp" data-for="${p.id}"${p === first ? '' : ' hidden'} style="--ac:${p.theme.accent};--on:${p.theme.onAccent}"><p class="tag">${x(p.tag)}</p><strong class="notranslate${p.name[l].length > 12 ? ' lg' : ''}" translate="no">${x(p.name)}</strong><p class="line">${x(p.line)}</p><a class="btn" href="#${p.id}">${u.enter}${icon.arrow}</a></div>`).join('')}</div></div></div></section>
 
-${full.map((p, i) => `<article class="world" id="${p.id}" data-bg="${p.theme.bg}" data-ink="${p.theme.ink}" style="${style(p.theme)};--pv:${i ? full[i - 1].theme.bg : first.theme.bg}"><div class="wrap">
-<div class="w-t"><p class="badge">${x(p.badge)}</p><h3 class="notranslate" translate="no">${x(p.name)}</h3><p class="tag">${x(p.tag)}</p><p class="line">${x(p.line)}</p>${facts(p, l)}${p.extra ? `<p class="extra">${x(p.extra)}</p>` : ''}${stack(p)}${p.links.length ? `<p class="acts">${links(p, l)}</p>` : ''}${mom(p.moments, l)}</div>
+${full.map((p, i) => `<article class="world${p.art === 'turn' ? ' wt' : ''}" id="${p.id}" data-bg="${p.theme.bg}" data-ink="${p.theme.ink}" style="${style(p.theme)};--pv:${i ? full[i - 1].theme.bg : first.theme.bg}"><div class="wrap">
+<div class="w-t">${p.logo ? `<p class="w-l"><img src="/assets/${p.logo}" width="64" height="64" alt="" loading="lazy"><span class="badge">${x(p.badge)}</span></p>` : `<p class="badge">${x(p.badge)}</p>`}<h3 class="notranslate" translate="no">${x(p.name)}</h3><p class="tag">${x(p.tag)}</p><p class="line">${x(p.line)}</p>${p.art === 'turn' ? `</div><div class="w-f">` : ''}${facts(p, l)}${p.extra ? `<p class="extra">${x(p.extra)}</p>` : ''}${stack(p)}${p.links.length ? `<p class="acts">${links(p, l)}</p>` : ''}${mom(p.moments, l)}</div>
 <div class="w-a">${art(p, l, u)}${demo(p, l, u)}</div></div></article>`).join('\n')}
 
 <section class="shelf" data-bg="#FFFFFF" data-ink="#151013" aria-labelledby="mr"><div class="wrap sh"><h2 id="mr">${u.more}</h2><p class="arrows"><button type="button" data-go="-1" aria-label="${u.prev}">${icon.arrow}</button><button type="button" data-go="1" aria-label="${u.next}">${icon.arrow}</button></p></div>
@@ -153,6 +162,7 @@ ${hacks(l)}
 
 <section class="study" id="study" data-bg="#151013" data-ink="#FFFFFF"><div class="wrap"><h2>${u.edu}</h2>
 <ol class="steps">${[...d.education].reverse().map((e, i) => `<li class="s${i + 1}${e.to ? '' : ' on'}"><p class="yr" dir="ltr">${e.to ? `${e.from.slice(0, 4)} – ${e.to.slice(0, 4)}` : e.from.slice(0, 4)}</p><h3>${x(e.title)}</h3><p>${x(e.org)}</p>${e.to ? '' : `<b class="nowb">${u.now}</b>`}</li>`).join('')}</ol>
+${grad(l)}
 <h2 class="skh">${u.skills}</h2><dl class="sk">${d.skills.map(s => `<div><dt>${x(s.name)}</dt><dd dir="ltr" class="notranslate" translate="no">${s.items.map(i => `<span>${esc(i)}</span>`).join('')}</dd></div>`).join('')}</dl></div></section>
 
 <section class="vol" id="volunteer" data-bg="#8E0F27" data-ink="#FFFFFF"><div class="wrap"><div class="v-h"><h2>${x(d.volunteer.title)}</h2><p class="hrs"><b><bdi dir="ltr">${d.volunteer.hours}+</bdi></b> ${u.hours}</p></div>
@@ -185,6 +195,7 @@ ${album(l)}
 ${tail(l)}
 <script type="module" src="/main.js?${ver}"></script>
 <script type="module" src="/play.js?${ver}"></script>
+<script type="module" src="/turn.js?${ver}"></script>
 <script type="module" src="/moments.js?${ver}"></script>${d.voices?.api ? `
 <script type="module" src="/voices.js?${ver}"></script>` : ''}
 </body></html>`;
@@ -220,7 +231,7 @@ ${tail(l)}
 rmSync('dist', { recursive: true, force: true });
 for (const p of ['dist/cv', 'dist/en/cv']) mkdirSync(p, { recursive: true });
 cpSync('assets', 'dist/assets', { recursive: true });
-for (const f of ['style.css', 'cv.css', 'main.js', 'play.js', 'moments.js', 'voices.js', 'lang.js', 'cv-page.js']) cpSync(`src/${f}`, `dist/${f}`);
+for (const f of ['style.css', 'cv.css', 'main.js', 'play.js', 'turn.js', 'moments.js', 'voices.js', 'lang.js', 'cv-page.js']) cpSync(`src/${f}`, `dist/${f}`);
 cpSync('src/cv.mjs', 'dist/cv-core.js');
 for (const l of ['ar', 'en']) {
   const b = l === 'en' ? 'dist/en/' : 'dist/';
