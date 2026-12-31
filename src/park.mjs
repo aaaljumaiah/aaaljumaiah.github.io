@@ -82,7 +82,7 @@ export function park({ host, foot, onReady, onPick, onState }) {
   let st = 'pick', cur = null, curve = null, t = 0, az = .42, azT = .42, sway = 0, w = 1, h = 1, on = false, raf = 0, last = 0, dirty = 2; const open = [0, 0];
   const ez = x => x < .5 ? 2 * x * x : 1 - (-2 * x + 2) ** 2 / 2, set = s => { st = s; t = 0; onState(s, cur && cur.no); wake(); };
   const reserve = b => { if (st !== 'pick' || !b || !b.free) return; cur = b; curve = path(b); me.visible = true; me.position.set(-15, top, lane); me.rotation.y = 0; set('booked'); };
-  const api = { next() { if (st === 'pick') reserve(bays.find(b => b.free && b.i === 9) || bays.find(b => b.free)); else if (st === 'booked') set('in'); else if (st === 'parked') set('out'); }, resize, run(v) { on = v; if (v) wake(); }, get state() { return st; }, canvas: cv };
+  const api = { next() { if (st === 'pick') reserve(bays.find(b => b.free && b.i === 9) || bays.find(b => b.free)); else if (st === 'booked') set('in'); else if (st === 'parked') set('out'); }, resize, run(v) { on = v; if (v) wake(); }, get state() { return st; }, get size() { return me.visible ? me.scale.x : 0; }, canvas: cv };
   function resize() { w = host.clientWidth; h = host.clientHeight; if (!w || !h) return; R.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); R.setSize(w, h, false); cam.aspect = w / h; place(); wake(); }
   const pt = V(0, 0, 0), corners = [[-13.3, 0, 9.2], [13.3, 0, 9.2], [-13.3, 0, -9.2], [13.3, 0, -9.2], [-17.2, 0, 2.6], [17.2, 0, 2.6], [-17.2, 0, -2.6], [17.2, 0, -2.6], [-11.2, 4.9, -6.2], [11.3, 3.4, -6.4], [11.3, 3.4, 6.6], [-11.2, 3.4, 6.4]].map(p => V(...p));
   function place() { // نبعد الكاميرا حتى تدخل الساحة كلها في الإطار، ونوسّطها
@@ -93,7 +93,7 @@ export function park({ host, foot, onReady, onPick, onState }) {
   let clock = 0;
   function step(dt) {
     clock += dt; t += dt;
-    if (st === 'in') { open[0] += ((t > .5 && t < 3.4 ? 1 : 0) - open[0]) * Math.min(1, dt * 6); const u = calm ? 1 : ez(Math.min(1, Math.max(0, (t - .9) / 3.6))); put(curve, u); if (t > 4.7 || calm) { put(curve, 1); set('parked'); } }
+    if (st === 'in') { me.scale.setScalar(Math.min(1, me.scale.x + dt * 3)); open[0] += ((t > .5 && t < 3.4 ? 1 : 0) - open[0]) * Math.min(1, dt * 6); const u = calm ? 1 : ez(Math.min(1, Math.max(0, (t - .9) / 3.6))); put(curve, u); if (t > 4.7 || calm) { put(curve, 1); me.scale.setScalar(1); set('parked'); } }
     else if (st === 'out') { const L = 3.2 / 1; const uB = Math.max(0, (cur.x - L + 15) / curve.getLength()); if (t < 1.9) put(curve, 1 - (1 - uB) * ez(Math.min(1, t / 1.8))); else { const k = ez(Math.min(1, (t - 1.9) / 3)), x0 = cur.x - L; me.position.set(x0 + (15 - x0) * k, top, lane); me.rotation.y = 0; me.scale.setScalar(Math.max(.001, 1 - ez(Math.min(1, Math.max(0, (t - 4.6) / .5))))); } open[1] += ((t > 1.7 && t < 4.5 ? 1 : 0) - open[1]) * Math.min(1, dt * 6); if (t > 5.2 || calm) { me.visible = false; const b = cur; cur = null; set('pick'); } }
     else { open[0] += (0 - open[0]) * Math.min(1, dt * 5); open[1] += (0 - open[1]) * Math.min(1, dt * 5); if (st === 'booked' && !calm) me.scale.setScalar(.001 + .999 * ez(Math.min(1, t / .5))); else if (st === 'booked') me.scale.setScalar(1); }
     arms.forEach(([p, d], i) => { p.rotation.x = d * -1.32 * open[i] * -1 * -1; });
