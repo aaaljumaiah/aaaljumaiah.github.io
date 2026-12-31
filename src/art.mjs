@@ -20,12 +20,22 @@ const loop = () => {
 <g fill="none" stroke="#2E7A53" stroke-width="5" stroke-linecap="round"><path id="lp1" d="M112 82C150 28 250 28 292 80" stroke-dasharray="2 13" class="flow"/><path d="M292 212c-42 38-138 38-180 0" stroke="#152B47" stroke-dasharray="2 13" class="flow"/></g>
 <g class="crate"><rect class="cb" x="180" y="26" width="34" height="30" rx="4" fill="#B98A4A"/><path d="M180 41h34M197 26v30" stroke="#8A6330" stroke-width="3"/></g><g class="crate b"><rect x="186" y="226" width="30" height="28" rx="14" fill="#5DAE7E"/></g></svg>`;
 };
+// محطة جديل: صور المجسم من كل زاوية وفي كل مرحلة بناء، والحركة في turn.js
+const PIN = {
+  machine: { ar: ['مكينة الإسبريسو', 'مجموعتان، يعني كوبين مع بعض.'], en: ['Espresso machine', 'Two groups, so two cups at once.'] },
+  grinder: { ar: ['المطحنة', 'تطحن الحبوب لحظة الطلب.'], en: ['Grinder', 'Grinds the beans to order.'] },
+  barista: { ar: ['الباريستا', 'يحضّر كل كوب أمام الضيف.'], en: ['Barista', 'Makes every cup in front of the guest.'] },
+  cups: { ar: ['الأكواب', 'ينطبع عليها اسم المناسبة.'], en: ['Cups', 'Printed with the name of the event.'] },
+  box: { ar: ['بوكس الضيافة', 'ست حبات حلا مشكّلة.'], en: ['Treat box', 'Six assorted sweets.'] }
+};
+const turn = (p, l) => `<div class="tt" id="turn"><canvas width="840" height="724" role="img" aria-label="${l === 'ar' ? 'مجسم ثلاثي الأبعاد لمحطة جديل. اسحب لتدويره.' : '3D model of the Jadeel station. Drag to rotate it.'}"></canvas><img class="tt-p" src="/assets/jd-day.webp" width="840" height="724" loading="lazy" alt=""><div class="tt-n" hidden>${Object.entries(PIN).map(([k, v]) => `<button type="button" data-pin="${k}" aria-label="${v[l][0]}: ${v[l][1]}"><i></i><span><b>${v[l][0]}</b>${v[l][1]}</span></button>`).join('')}</div></div>`;
 const evac = (l, u) => `<div class="evac" data-safe="${u.evacSafe}" data-fire="${u.evacFire}" data-trap="${u.evacTrap}"><div class="ev-h"><span class="ev-s" role="status">${u.evacSafe}</span><button type="button" data-reset>${u.evacReset}</button></div><div class="grid" id="evac" dir="ltr"></div><p>${u.evac}</p><small>${u.demo}</small></div>`;
 
 export function art(p, l, u) {
   const alt = p.name[l];
   switch (p.art) {
     case 'phone': return p.size === 'full' ? phone(p, alt) : '';
+    case 'turn': return turn(p, l);
     case 'evac': return evac(l, u);
     case 'nada': return nada();
     case 'zill': return zill();
