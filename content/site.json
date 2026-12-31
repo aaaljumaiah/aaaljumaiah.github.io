@@ -1,6 +1,6 @@
 {
  "url": "https://aaaljumaiah.github.io",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "name": {
   "ar": "عبدالرحمن الجميعة",
   "en": "Abdulrahman Aljumaiah"
@@ -167,6 +167,9 @@
      },
      "href": "https://mirsah-sa.web.app/"
     }
+   ],
+   "moments": [
+    "athar"
    ]
   },
   {
@@ -220,7 +223,11 @@
     "RAG"
    ],
    "date": "2026-10",
-   "links": []
+   "links": [],
+   "moments": [
+    "ksuai",
+    "healthon"
+   ]
   },
   {
    "id": "najat",
@@ -269,7 +276,10 @@
     "Pathfinding"
    ],
    "date": "2026-09",
-   "links": []
+   "links": [],
+   "moments": [
+    "guard"
+   ]
   },
   {
    "id": "nada",
@@ -600,7 +610,10 @@
     "MVP"
    ],
    "date": "2026-11",
-   "links": []
+   "links": [],
+   "moments": [
+    "elm"
+   ]
   },
   {
    "id": "momen",
@@ -774,7 +787,10 @@
    "short": {
     "ar": "برنامج تمكين",
     "en": "Tamkeen program"
-   }
+   },
+   "moments": [
+    "tamkeen"
+   ]
   },
   {
    "from": "2026-09",
@@ -1000,7 +1016,10 @@
    "org": {
     "ar": "جامعة الملك سعود",
     "en": "King Saud University"
-   }
+   },
+   "moments": [
+    "khutwa"
+   ]
   },
   {
    "date": "2026-10",
@@ -1040,7 +1059,10 @@
     "ar": "أكاديمية طويق",
     "en": "Tuwaiq Academy"
    },
-   "id": "lM1EkQV"
+   "id": "lM1EkQV",
+   "moments": [
+    "gcloud"
+   ]
   },
   {
    "date": "2026-10",
@@ -1088,7 +1110,10 @@
    "org": {
     "ar": "أكاديمية طويق",
     "en": "Tuwaiq Academy"
-   }
+   },
+   "moments": [
+    "exabeam"
+   ]
   },
   {
    "date": "2025-10",
@@ -1581,5 +1606,590 @@
    "bg": "#8E0F27",
    "ink": "#FFFFFF"
   }
+ ],
+ "hackathons": [
+  {
+   "id": "tuwaiq",
+   "name": {
+    "ar": "تحدي طويق السيبراني",
+    "en": "Tuwaiq Cyber Challenge"
+   },
+   "date": "2026-12",
+   "bg": "#FFFFFF",
+   "ink": "#151013"
+  },
+  {
+   "id": "ia",
+   "name": {
+    "ar": "برمجان التأمين 2026",
+    "en": "Insurance Hackathon 2026"
+   },
+   "date": "2026-12",
+   "project": "misnad",
+   "bg": "#FFFFFF",
+   "ink": "#151013"
+  },
+  {
+   "id": "athar",
+   "name": {
+    "ar": "مختبر الأثر",
+    "en": "Athar Lab"
+   },
+   "date": "2026-11",
+   "project": "mirsah",
+   "albums": [
+    "athar"
+   ],
+   "bg": "#01463A",
+   "ink": "#FFFFFF"
+  },
+  {
+   "id": "saif",
+   "name": {
+    "ar": "سيف، معرض الأمن والابتكار",
+    "en": "SAIF, Security and Innovation Fair"
+   },
+   "date": "2026-11",
+   "project": "zill",
+   "bg": "#1D4036",
+   "ink": "#FFFFFF"
+  },
+  {
+   "id": "ei",
+   "name": {
+    "ar": "هاكاثون بناء أنظمة الذكاء الاصطناعي",
+    "en": "AI Systems Building Hackathon"
+   },
+   "date": "2026-11",
+   "project": "tibyan",
+   "albums": [
+    "ksuai"
+   ],
+   "bg": "#FFFFFF",
+   "ink": "#151013"
+  },
+  {
+   "id": "elm",
+   "name": {
+    "ar": "نادي علم الطلابي",
+    "en": "Elm Student Club"
+   },
+   "date": "2026-11",
+   "project": "mawrid",
+   "albums": [
+    "elm"
+   ],
+   "bg": "#FFFFFF",
+   "ink": "#151013"
+  },
+  {
+   "id": "iece",
+   "name": {
+    "ar": "الهاكاثون الهندسي IECE 2026",
+    "en": "IECE 2026 Engineering Hackathon"
+   },
+   "date": "2026-10",
+   "project": "nada",
+   "bg": "#14122B",
+   "ink": "#FFFFFF"
+  },
+  {
+   "id": "healthon",
+   "name": {
+    "ar": "هيلثون 2026",
+    "en": "Healthon 2026"
+   },
+   "date": "2026-10",
+   "project": "tibyan",
+   "albums": [
+    "healthon"
+   ],
+   "bg": "#FFFFFF",
+   "ink": "#151013"
+  },
+  {
+   "id": "guard",
+   "name": {
+    "ar": "هاكاثون الحرس الوطني",
+    "en": "National Guard Hackathon"
+   },
+   "date": "2026-09",
+   "project": "najat",
+   "albums": [
+    "guard"
+   ],
+   "bg": "#FFFFFF",
+   "ink": "#151013"
+  },
+  {
+   "id": "absher",
+   "name": {
+    "ar": "تحدي أبشر",
+    "en": "Absherthon"
+   },
+   "date": "2023-03",
+   "project": "momen",
+   "bg": "#FFFFFF",
+   "ink": "#151013"
+  }
+ ],
+ "albums": {
+  "athar": {
+   "title": {
+    "ar": "مرساة في مختبر الأثر",
+    "en": "Mirsah at Athar Lab"
+   },
+   "photos": [
+    [
+     "m-athar-1",
+     684,
+     911,
+     "عرض مرساة على المسرح",
+     "Pitching Mirsah on stage"
+    ],
+    [
+     "m-athar-2",
+     1323,
+     744,
+     "الفريق يوم العرض الختامي",
+     "The team on final pitch day"
+    ],
+    [
+     "m-athar-3",
+     480,
+     853,
+     "واجهة مختبر الأثر",
+     "The Athar Lab welcome wall"
+    ],
+    [
+     "m-athar-4",
+     513,
+     911,
+     "القاعة في اليوم الأول",
+     "The hall on day one"
+    ]
+   ]
+  },
+  "ksuai": {
+   "title": {
+    "ar": "المركز الثاني، هاكاثون البناء",
+    "en": "Second place, AI Systems Building Hackathon"
+   },
+   "photos": [
+    [
+     "m-ksuai-1",
+     1280,
+     720,
+     "لحظة التتويج بالمركز الثاني",
+     "Receiving second place"
+    ],
+    [
+     "m-ksuai-2",
+     1280,
+     720,
+     "فريق تبيان مع الجائزة",
+     "The Tibyan team with the prize"
+    ],
+    [
+     "m-ksuai-3",
+     513,
+     911,
+     "بعد التتويج",
+     "Right after the ceremony"
+    ],
+    [
+     "m-ksuai-4",
+     487,
+     866,
+     "من مقر الهاكاثون",
+     "Inside the venue"
+    ]
+   ]
+  },
+  "healthon": {
+   "title": {
+    "ar": "تبيان في هيلثون 2026",
+    "en": "Tibyan at Healthon 2026"
+   },
+   "photos": [
+    [
+     "m-healthon-1",
+     480,
+     640,
+     "فريق تبيان في ختام هيلثون",
+     "The Tibyan team at the Healthon finale"
+    ],
+    [
+     "m-healthon-2",
+     480,
+     853,
+     "أمام شعار هيلثون",
+     "By the Healthon sign"
+    ],
+    [
+     "m-healthon-3",
+     480,
+     853,
+     "بهو جامعة الملك سعود",
+     "The main hall at King Saud University"
+    ],
+    [
+     "m-healthon-4",
+     480,
+     853,
+     "في مقر الهاكاثون",
+     "At the venue"
+    ]
+   ]
+  },
+  "guard": {
+   "title": {
+    "ar": "نجاة في هاكاثون الحرس الوطني",
+    "en": "Najat at the National Guard Hackathon"
+   },
+   "photos": [
+    [
+     "m-guard-1",
+     1280,
+     720,
+     "التتويج بالمركز الثالث",
+     "Third place on stage"
+    ],
+    [
+     "m-guard-2",
+     1280,
+     720,
+     "فريق نجاة مع الجائزة",
+     "The Najat team with the award"
+    ],
+    [
+     "m-guard-3",
+     480,
+     853,
+     "المركز الثالث في مسار الأنظمة الذكية",
+     "Third place, smart systems track"
+    ],
+    [
+     "m-guard-4",
+     480,
+     853,
+     "الحفل الختامي",
+     "The closing ceremony"
+    ],
+    [
+     "m-guard-5",
+     684,
+     911,
+     "على مسرح الحفل",
+     "On the ceremony stage"
+    ]
+   ]
+  },
+  "elm": {
+   "title": {
+    "ar": "مَورد مع نادي علم",
+    "en": "Mawrid with the Elm student club"
+   },
+   "photos": [
+    [
+     "m-elm-1",
+     927,
+     744,
+     "لقاء تحليل الأعمال في علم",
+     "Business analysis session at Elm"
+    ],
+    [
+     "m-elm-2",
+     384,
+     744,
+     "مقر شركة علم",
+     "Elm headquarters"
+    ]
+   ]
+  },
+  "tamkeen": {
+   "title": {
+    "ar": "برنامج تمكين",
+    "en": "Tamkeen program"
+   },
+   "photos": [
+    [
+     "m-tamkeen-1",
+     1280,
+     720,
+     "فريق العمل في ختام البرنامج",
+     "The crew at the closing"
+    ],
+    [
+     "m-tamkeen-2",
+     1280,
+     718,
+     "تعريف البرنامج",
+     "Program introduction"
+    ],
+    [
+     "m-tamkeen-3",
+     1280,
+     718,
+     "من جلسات المعسكر",
+     "A bootcamp session"
+    ],
+    [
+     "m-tamkeen-4",
+     455,
+     810,
+     "شاشة تمكين",
+     "The Tamkeen screen"
+    ],
+    [
+     "m-tamkeen-5",
+     455,
+     810,
+     "قاعة البرنامج",
+     "The program space"
+    ],
+    [
+     "m-tamkeen-6",
+     1280,
+     720,
+     "مقر «شارك»",
+     "The Sharik venue"
+    ]
+   ]
+  },
+  "khutwa": {
+   "title": {
+    "ar": "برنامج خطوة",
+    "en": "Khutwa program"
+   },
+   "photos": [
+    [
+     "m-khutwa-1",
+     392,
+     697,
+     "الحفل الختامي",
+     "The closing ceremony"
+    ],
+    [
+     "m-khutwa-2",
+     1280,
+     720,
+     "شاشة الحفل الختامي",
+     "On screen at the closing"
+    ],
+    [
+     "m-khutwa-3",
+     392,
+     697,
+     "محطات البرنامج",
+     "The program stops"
+    ],
+    [
+     "m-khutwa-4",
+     480,
+     640,
+     "كتيّب البرنامج",
+     "The program booklet"
+    ],
+    [
+     "m-khutwa-5",
+     1280,
+     720,
+     "من مقر البرنامج",
+     "At the venue"
+    ]
+   ]
+  },
+  "leap": {
+   "title": {
+    "ar": "LEAP 2026",
+    "en": "LEAP 2026"
+   },
+   "photos": [
+    [
+     "m-leap-1",
+     800,
+     450,
+     "مدخل المؤتمر",
+     "The conference entrance"
+    ],
+    [
+     "m-leap-2",
+     480,
+     640,
+     "جناح stc",
+     "The stc booth"
+    ],
+    [
+     "m-leap-3",
+     480,
+     853,
+     "من أروقة المعرض",
+     "On the exhibition floor"
+    ]
+   ]
+  },
+  "history": {
+   "title": {
+    "ar": "مؤتمر حوار الأمن والتاريخ",
+    "en": "Security and History Dialogue Conference"
+   },
+   "photos": [
+    [
+     "m-history-1",
+     480,
+     853,
+     "في المؤتمر",
+     "At the conference"
+    ],
+    [
+     "m-history-2",
+     480,
+     853,
+     "مسار الأمن والتاريخ",
+     "The security and history wall"
+    ],
+    [
+     "m-history-3",
+     480,
+     853,
+     "مدخل المؤتمر",
+     "The entrance"
+    ]
+   ]
+  },
+  "icdr": {
+   "title": {
+    "ar": "المؤتمر الدولي للإعاقة والتأهيل",
+    "en": "International Conference on Disability and Rehabilitation"
+   },
+   "photos": [
+    [
+     "m-icdr-1",
+     480,
+     853,
+     "مع المدرب ياسر الحزيمي",
+     "With trainer Yasser Al-Huzaimi"
+    ],
+    [
+     "m-icdr-2",
+     480,
+     853,
+     "البهو خلال المؤتمر",
+     "The hall during the conference"
+    ],
+    [
+     "m-icdr-3",
+     1280,
+     720,
+     "المنصة الرئيسية",
+     "The main stage"
+    ],
+    [
+     "m-icdr-4",
+     480,
+     853,
+     "من أجنحة المؤتمر",
+     "One of the exhibits"
+    ]
+   ]
+  },
+  "gcloud": {
+   "title": {
+    "ar": "معسكر Google Cloud في طويق",
+    "en": "Google Cloud bootcamp at Tuwaiq"
+   },
+   "photos": [
+    [
+     "m-gcloud-1",
+     480,
+     844,
+     "أكاديمية طويق",
+     "Tuwaiq Academy"
+    ],
+    [
+     "m-gcloud-2",
+     480,
+     853,
+     "أثناء التطبيق العملي",
+     "Hands-on session"
+    ],
+    [
+     "m-gcloud-3",
+     480,
+     853,
+     "مبنى الأكاديمية",
+     "The academy building"
+    ]
+   ]
+  },
+  "exabeam": {
+   "title": {
+    "ar": "جولة التوعية بالأمن السيبراني",
+    "en": "Cybersecurity Awareness Roadshow"
+   },
+   "photos": [
+    [
+     "m-exabeam-1",
+     1280,
+     720,
+     "مسار دخول سوق العمل",
+     "The path to getting hired"
+    ],
+    [
+     "m-exabeam-2",
+     780,
+     440,
+     "تحديات مراكز العمليات الأمنية",
+     "Top SOC challenges"
+    ],
+    [
+     "m-exabeam-3",
+     480,
+     853,
+     "افتتاح الورشة",
+     "The opening slide"
+    ]
+   ]
+  },
+  "law": {
+   "title": {
+    "ar": "يوم القانون بجامعة الملك سعود",
+    "en": "Law Day at King Saud University"
+   },
+   "photos": [
+    [
+     "m-law-1",
+     780,
+     440,
+     "البهو الرئيسي",
+     "The main hall"
+    ],
+    [
+     "m-law-2",
+     780,
+     440,
+     "مدخل الجامعة",
+     "The university entrance"
+    ],
+    [
+     "m-law-3",
+     392,
+     697,
+     "شاشة الفعالية",
+     "The event screen"
+    ]
+   ]
+  }
+ },
+ "events": [
+  "leap",
+  "history",
+  "icdr",
+  "tamkeen",
+  "khutwa",
+  "gcloud",
+  "exabeam",
+  "law"
  ]
 }
