@@ -1,2195 +1,2325 @@
 {
- "url": "https://aaaljumaiah.github.io",
- "updated": "2026-12-31",
- "name": {
-  "ar": "عبدالرحمن الجميعة",
-  "en": "Abdulrahman Aljumaiah"
- },
- "fullName": {
-  "ar": "عبدالرحمن صالح الجميعة",
-  "en": "Abdulrahman Saleh Aljumaiah"
- },
- "role": {
-  "ar": "طالب هندسة برمجيات، وشريك مؤسس في تبيان",
-  "en": "Software engineering student and co-founder of Tibyan"
- },
- "lead": {
-  "ar": "أعمل حيث تلتقي البرمجيات والذكاء الاصطناعي والأمن السيبراني، وأقود فرقًا تأخذ مشكلة حقيقية وتحوّلها إلى منتج يعمل أمام لجنة التحكيم.",
-  "en": "I work where software, AI and cybersecurity meet, and I lead teams that take a real problem and turn it into a product that runs in front of the judges."
- },
- "location": {
-  "ar": "الرياض، السعودية",
-  "en": "Riyadh, Saudi Arabia"
- },
- "email": "aaaljumaiah1@gmail.com",
- "linkedin": "https://www.linkedin.com/in/aljumaiah1",
- "github": "aaaljumaiah",
- "openTo": {
-  "ar": "متاح لفرص الذكاء الاصطناعي والأمن السيبراني وعمليات تقنية المعلومات",
-  "en": "Open to roles in AI, cybersecurity and IT operations"
- },
- "ranksTitle": {
-  "ar": "أربعة مراكز في أربعة أشهر",
-  "en": "Ranked in four competitions in four months"
- },
- "ranks": [
-  {
-   "n": 1,
-   "title": {
-    "ar": "المركز الأول",
-    "en": "First place"
-   },
-   "event": {
-    "ar": "مختبر الأثر، مسار «تعليم متميز»",
-    "en": "Athar Lab, Distinguished Education track"
-   },
-   "note": {
-    "ar": "مشروع مرساة، من بين 27 فريقًا",
-    "en": "Mirsah, out of 27 teams"
-   },
-   "date": "2026-11",
-   "project": "mirsah",
-   "color": "#F2B632",
-   "ink": "#1B1404"
+  "url": "https://aaaljumaiah.github.io",
+  "updated": "2027-01-01",
+  "name": {
+    "ar": "عبدالرحمن الجميعة",
+    "en": "Abdulrahman Aljumaiah"
   },
-  {
-   "n": 2,
-   "title": {
-    "ar": "المركز الثاني",
-    "en": "Second place"
-   },
-   "event": {
-    "ar": "هاكاثون بناء أنظمة الذكاء الاصطناعي",
-    "en": "AI Systems Building Hackathon"
-   },
-   "note": {
-    "ar": "معهد ريادة الأعمال بجامعة الملك سعود وشركة وادي الرياض",
-    "en": "KSU Entrepreneurship Institute and Riyadh Valley Company"
-   },
-   "date": "2026-11",
-   "project": "tibyan",
-   "color": "#D5DAE0",
-   "ink": "#15181C"
+  "fullName": {
+    "ar": "عبدالرحمن صالح الجميعة",
+    "en": "Abdulrahman Saleh Aljumaiah"
   },
-  {
-   "n": 3,
-   "title": {
-    "ar": "المركز الثالث",
-    "en": "Third place"
-   },
-   "event": {
-    "ar": "هاكاثون الابتكار الرقمي، وزارة الحرس الوطني",
-    "en": "Digital Innovation Hackathon, Ministry of National Guard"
-   },
-   "note": {
-    "ar": "مشروع نجاة، مسار الأنظمة الذكية للأمن والسلامة",
-    "en": "Najat, Smart Systems for Security and Safety track"
-   },
-   "date": "2026-09",
-   "project": "najat",
-   "color": "#D58A55",
-   "ink": "#1C0F05",
-   "image": "guard-3rd.webp"
+  "role": {
+    "ar": "طالب هندسة برمجيات، وشريك مؤسس في تبيان",
+    "en": "Software engineering student and co-founder of Tibyan"
   },
-  {
-   "n": 4,
-   "title": {
-    "ar": "المركز الرابع",
-    "en": "Fourth place"
-   },
-   "event": {
-    "ar": "تحدي طويق السيبراني",
-    "en": "Tuwaiq Cyber Challenge"
-   },
-   "note": {
-    "ar": "أكاديمية طويق، الرياض",
-    "en": "Tuwaiq Academy, Riyadh"
-   },
-   "date": "2026-12",
-   "project": null,
-   "color": "#F0536B",
-   "ink": "#24040B"
-  }
- ],
- "projects": [
-  {
-   "id": "mirsah",
-   "size": "full",
-   "art": "phone",
-   "image": "ui-mirsah.webp",
-   "theme": {
-    "bg": "#132B45",
-    "ink": "#F3EBDC",
-    "sub": "#B9C4CF",
-    "accent": "#69B5A6",
-    "onAccent": "#0E2A28",
-    "panel": "#1C3A5B"
-   },
-   "name": {
-    "ar": "مرساة",
-    "en": "Mirsah"
-   },
-   "tag": {
-    "ar": "تعليم وتطوّع",
-    "en": "Education and volunteering"
-   },
-   "badge": {
-    "ar": "المركز الأول · مختبر الأثر 2026",
-    "en": "First place · Athar Lab 2026"
-   },
-   "line": {
-    "ar": "قاعة افتراضية تجمع الطالب بعضو هيئة تدريس متطوع، يشرح له ما لم يفهمه تحديدًا.",
-    "en": "Students step into a virtual room with a volunteer professor who explains exactly what they missed."
-   },
-   "problem": {
-    "ar": "يدفع الطالب المتعثر مبالغ عالية لدروس خصوصية من أشخاص لا يعرف خلفيتهم.",
-    "en": "Struggling students pay high fees for private lessons from strangers behind a phone number."
-   },
-   "solution": {
-    "ar": "منصة مجانية تربطه بعضو هيئة تدريس في جلسة من 20 إلى 40 دقيقة، ومعها مكتبة دروس مبسطة لأصعب المقررات. تُوثَّق الساعات لعضو هيئة التدريس ضمن خدمة الجامعة والمجتمع.",
-    "en": "A free platform that pairs them with a faculty member for a 20 to 40 minute session, plus a library of simplified lessons for the hardest courses. Faculty hours are recorded as university and community service."
-   },
-   "role": {
-    "ar": "قائد الفريق: الفكرة، وبناء النموذج، والعرض أمام لجنة التحكيم.",
-    "en": "Team lead: concept, building the prototype and pitching to the panel."
-   },
-   "stack": [
-    "Firebase",
-    "JavaScript",
-    "HTML/CSS"
-   ],
-   "date": "2026-11",
-   "links": [
+  "lead": {
+    "ar": "أعمل حيث تلتقي البرمجيات والذكاء الاصطناعي والأمن السيبراني، وأقود فرقًا تأخذ مشكلة حقيقية وتحوّلها إلى منتج يعمل أمام لجنة التحكيم.",
+    "en": "I work where software, AI and cybersecurity meet, and I lead teams that take a real problem and turn it into a product that runs in front of the judges."
+  },
+  "location": {
+    "ar": "الرياض، السعودية",
+    "en": "Riyadh, Saudi Arabia"
+  },
+  "email": "aaaljumaiah1@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/aljumaiah1",
+  "github": "aaaljumaiah",
+  "openTo": {
+    "ar": "متاح لفرص الذكاء الاصطناعي والأمن السيبراني وعمليات تقنية المعلومات",
+    "en": "Open to roles in AI, cybersecurity and IT operations"
+  },
+  "ranksTitle": {
+    "ar": "أربعة مراكز في أربعة أشهر",
+    "en": "Ranked in four competitions in four months"
+  },
+  "ranks": [
     {
-     "label": {
-      "ar": "افتح المنصة",
-      "en": "Open the platform"
-     },
-     "href": "https://mirsah-sa.web.app/"
-    }
-   ],
-   "moments": [
-    "athar"
-   ]
-  },
-  {
-   "id": "tibyan",
-   "size": "full",
-   "art": "phone",
-   "image": "ui-tibyan.webp",
-   "theme": {
-    "bg": "#1F5246",
-    "ink": "#F8F3ED",
-    "sub": "#C3D8CD",
-    "accent": "#F2D9A8",
-    "onAccent": "#173F37",
-    "panel": "#2E6E60"
-   },
-   "name": {
-    "ar": "تبيان",
-    "en": "Tibyan"
-   },
-   "tag": {
-    "ar": "ذكاء اصطناعي في الصحة",
-    "en": "AI in healthcare"
-   },
-   "badge": {
-    "ar": "المركز الثاني · هاكاثون بناء أنظمة الذكاء الاصطناعي",
-    "en": "Second place · AI Systems Building Hackathon"
-   },
-   "line": {
-    "ar": "نصف كلام الطبيب يُنسى بعد باب العيادة. يرسل تبيان للمريض شرح تشخيصه بلغة يفهمها، بعد اعتماد طبيبه.",
-    "en": "Forgot half of what the doctor said? Tibyan sends your diagnosis in plain language, approved by your doctor."
-   },
-   "problem": {
-    "ar": "يخرج المريض من العيادة دون أن يستوعب تشخيصه أو خطوات علاجه.",
-    "en": "Patients leave the clinic without really understanding their diagnosis or treatment steps."
-   },
-   "solution": {
-    "ar": "وكيل ذكاء اصطناعي يسحب التقرير، ويبسّطه من محتوى طبي موثوق، ويعرضه على الطبيب للاعتماد قبل أن يصل إلى المريض في رسالة.",
-    "en": "An AI agent pulls the report, simplifies it from trusted medical content, and shows it to the doctor for approval before it reaches the patient as a message."
-   },
-   "role": {
-    "ar": "شريك مؤسس وقائد الفريق، ومسؤول المنتج.",
-    "en": "Co-founder and team lead, responsible for product."
-   },
-   "extra": {
-    "ar": "مقبول في المعرض السعودي الخليجي للاختراعات (أثر مبتكر 2027) من بين أكثر من 1,100 مشروع.",
-    "en": "Accepted into the Saudi Gulf Inventions Exhibition 2027 from more than 1,100 projects."
-   },
-   "stack": [
-    "AI Agents",
-    "LLMs",
-    "RAG"
-   ],
-   "date": "2026-10",
-   "links": [],
-   "moments": [
-    "ksuai",
-    "healthon"
-   ]
-  },
-  {
-   "id": "najat",
-   "size": "full",
-   "art": "evac",
-   "image": null,
-   "theme": {
-    "bg": "#1C1310",
-    "ink": "#FFF1E6",
-    "sub": "#D3B9A8",
-    "accent": "#FF7A33",
-    "onAccent": "#1C1310",
-    "panel": "#2B1D17"
-   },
-   "name": {
-    "ar": "نجاة",
-    "en": "Najat"
-   },
-   "tag": {
-    "ar": "ذكاء اصطناعي وإنترنت الأشياء",
-    "en": "AI and IoT"
-   },
-   "badge": {
-    "ar": "المركز الثالث · وزارة الحرس الوطني",
-    "en": "Third place · Ministry of National Guard"
-   },
-   "line": {
-    "ar": "نظام يكتشف الحريق مبكرًا، ويوجّه الناس إلى أقرب مخرج آمن فعلًا، لا إلى أقرب مخرج فقط.",
-    "en": "Detects fire early and guides people to the nearest exit that is actually safe, not just the nearest one."
-   },
-   "problem": {
-    "ar": "لوحات الإخلاء ثابتة، وقد توجّه الناس نحو النار نفسها.",
-    "en": "Evacuation signs are fixed, and can point people straight at the fire."
-   },
-   "solution": {
-    "ar": "حساسات في الأسقف ترصد الحريق لحظيًا، ويحلل النظام المبنى ويغيّر مسار الإخلاء حسب موقع الخطر.",
-    "en": "Ceiling sensors track the fire in real time while the system analyses the building and changes the evacuation route around the danger."
-   },
-   "role": {
-    "ar": "تصميم الفكرة وتطويرها مع الفريق.",
-    "en": "Designed and developed the concept with the team."
-   },
-   "stack": [
-    "AI",
-    "IoT",
-    "Pathfinding"
-   ],
-   "date": "2026-09",
-   "links": [],
-   "moments": [
-    "guard"
-   ]
-  },
-  {
-   "id": "nada",
-   "size": "card",
-   "art": "nada",
-   "theme": {
-    "bg": "#C9694A",
-    "ink": "#FFF6EF",
-    "sub": "#FFE0D1",
-    "accent": "#BFE9F2",
-    "onAccent": "#0E3A45",
-    "panel": "#B2573A"
-   },
-   "name": {
-    "ar": "نَدى",
-    "en": "Nada"
-   },
-   "tag": {
-    "ar": "هندسة بيئية",
-    "en": "Environmental engineering"
-   },
-   "badge": {
-    "ar": "ضمن أفضل 125 من أكثر من 80,000 متقدم",
-    "en": "Top 125 of 80,000+ applicants"
-   },
-   "line": {
-    "ar": "ألواح طينية مسامية على جدران الحي، تُبرَّد بماء المكيفات المهدور.",
-    "en": "Porous clay panels on neighbourhood walls, cooled by wasted air-conditioner water."
-   },
-   "problem": {
-    "ar": "ترتفع حرارة الأحياء السكنية، بينما يُهدر ماء تكثيف المكيفات.",
-    "en": "Residential streets are hot, while air-conditioner condensate runs to waste."
-   },
-   "solution": {
-    "ar": "يمر الماء داخل ألواح فخارية ويتبخر منها فيبرّد الهواء حولها، وترفع المراوح كفاءة التبخير.",
-    "en": "The water moves through clay panels and evaporates, cooling the air around them, with fans to raise efficiency."
-   },
-   "role": {
-    "ar": "العرض الفني والتصوير ثلاثي الأبعاد مع الفريق.",
-    "en": "Technical presentation and 3D visualisation with the team."
-   },
-   "event": {
-    "ar": "الهاكاثون الهندسي IECE 2026، الهيئة السعودية للمهندسين",
-    "en": "IECE 2026 Engineering Hackathon, Saudi Council of Engineers"
-   },
-   "stack": [
-    "Blender",
-    "Evaporative cooling"
-   ],
-   "date": "2026-10",
-   "links": []
-  },
-  {
-   "id": "zill",
-   "size": "card",
-   "art": "zill",
-   "theme": {
-    "bg": "#0D0E11",
-    "ink": "#F4F1EA",
-    "sub": "#B9B5AC",
-    "accent": "#4FD1E8",
-    "onAccent": "#0D0E11",
-    "panel": "#15171C"
-   },
-   "name": {
-    "ar": "ظِلّ",
-    "en": "Zill"
-   },
-   "tag": {
-    "ar": "أمن سيبراني",
-    "en": "Cybersecurity"
-   },
-   "badge": {
-    "ar": "متأهل لنهائيات «سيف» SAIF 2026",
-    "en": "Finalist at SAIF 2026"
-   },
-   "line": {
-    "ar": "يحمي اللاعبين من كشف عناوين IP الخاصة بهم، ومن هجمات DDoS أثناء اللعب.",
-    "en": "Keeps gamers' IP addresses hidden and shields them from DDoS attacks mid-match."
-   },
-   "problem": {
-    "ar": "يُسحب عنوان اللاعب من داخل اللعبة، ثم ينقطع اتصاله بهجمة حجب خدمة.",
-    "en": "Players get their IP pulled from a game, then knocked offline by an attack."
-   },
-   "solution": {
-    "ar": "طبقة حماية تخفي العنوان الحقيقي وتمتص الهجمة قبل أن تصل إلى اللاعب.",
-    "en": "A protective layer that masks the real address and absorbs the attack before it reaches the player."
-   },
-   "role": {
-    "ar": "صاحب الفكرة وقائد الفريق.",
-    "en": "Idea owner and team lead."
-   },
-   "stack": [
-    "Network security",
-    "DDoS protection"
-   ],
-   "date": "2026-10",
-   "links": []
-  },
-  {
-   "id": "misnad",
-   "size": "card",
-   "art": "browser",
-   "image": "ui-misnad.webp",
-   "theme": {
-    "bg": "#2A1748",
-    "ink": "#F7F5FA",
-    "sub": "#CFC3E0",
-    "accent": "#F09A56",
-    "onAccent": "#1A0E2B",
-    "panel": "#3A2460"
-   },
-   "name": {
-    "ar": "مِسناد",
-    "en": "Misnad"
-   },
-   "tag": {
-    "ar": "تقنية تأمين",
-    "en": "Insurtech"
-   },
-   "badge": {
-    "ar": "برمجان التأمين 2026 · هيئة التأمين",
-    "en": "Insurance Hackathon 2026 · Insurance Authority"
-   },
-   "line": {
-    "ar": "محرك اكتتاب يقيس الخطر ويسعّره ويصدر القرار في أجزاء من الثانية.",
-    "en": "An underwriting engine that measures risk, prices it and decides in a fraction of a second."
-   },
-   "problem": {
-    "ar": "فجوة في تمويل بعض الأسهم لا يغطيها منتج تأميني محلي.",
-    "en": "Financing for some stocks has a gap that no local insurance product covers."
-   },
-   "solution": {
-    "ar": "نموذج أولي يعمل: يختار العميل السهم ومبلغ التمويل، فيسعّر المحرك التغطية مباشرة. جميع البيانات افتراضية.",
-    "en": "A working prototype: the customer picks a stock and amount, and the engine prices the cover on the spot. All data is simulated."
-   },
-   "role": {
-    "ar": "قيادة فريق «مقياس» وبناء المحرك والنموذج.",
-    "en": "Led team Miqyas and built the engine and prototype."
-   },
-   "stack": [
-    "JavaScript",
-    "Risk pricing"
-   ],
-   "date": "2026-12",
-   "links": [
-    {
-     "label": {
-      "ar": "جرّب النموذج",
-      "en": "Try the prototype"
-     },
-     "href": "https://aaaljumaiah.github.io/misnad/"
+      "n": 1,
+      "title": {
+        "ar": "المركز الأول",
+        "en": "First place"
+      },
+      "event": {
+        "ar": "مختبر الأثر، مسار «تعليم متميز»",
+        "en": "Athar Lab, Distinguished Education track"
+      },
+      "note": {
+        "ar": "مشروع مرساة، من بين 27 فريقًا",
+        "en": "Mirsah, out of 27 teams"
+      },
+      "date": "2026-11",
+      "project": "mirsah",
+      "color": "#F2B632",
+      "ink": "#1B1404"
     },
     {
-     "label": {
-      "ar": "الكود",
-      "en": "Code"
-     },
-     "href": "https://github.com/aaaljumaiah/misnad"
-    }
-   ]
-  },
-  {
-   "id": "miras",
-   "size": "card",
-   "art": "phone",
-   "image": "ui-miras.webp",
-   "theme": {
-    "bg": "#E3EDE8",
-    "ink": "#1E4145",
-    "sub": "#47666A",
-    "accent": "#3B6B6B",
-    "onAccent": "#FFFFFF",
-    "panel": "#CFDFD8"
-   },
-   "name": {
-    "ar": "مِراس",
-    "en": "Miras"
-   },
-   "tag": {
-    "ar": "تحوّل رقمي",
-    "en": "Digital transformation"
-   },
-   "badge": {
-    "ar": "برنامج المعايشة المهنية · هيئة الاتصالات والفضاء والتقنية",
-    "en": "Job Shadowing · CST"
-   },
-   "line": {
-    "ar": "لكل شكوى مسار واضح ومسؤول ومهلة، من التقديم إلى الإغلاق.",
-    "en": "Every complaint gets a clear path, an owner and a deadline, from filing to closing."
-   },
-   "problem": {
-    "ar": "يقدّم المستفيد شكواه ثم لا يعرف أين وصلت ولا من يدرسها.",
-    "en": "People file a complaint and never know where it is or who is handling it."
-   },
-   "solution": {
-    "ar": "نظام من ست محطات يحسب المهل بأيام العمل، ومعه مساعد ذكي ولوحات لكل دور. النسخة تجريبية ببيانات افتراضية.",
-    "en": "A six-stage system that counts deadlines in working days, with an assistant and dashboards per role. The demo uses fictional data."
-   },
-   "role": {
-    "ar": "التحليل والتصميم وبناء النظام.",
-    "en": "Analysis, design and build."
-   },
-   "stack": [
-    "Python",
-    "JavaScript",
-    "SQL"
-   ],
-   "date": "2026-12",
-   "links": [
-    {
-     "label": {
-      "ar": "جرّب النظام",
-      "en": "Try the system"
-     },
-     "href": "https://aaaljumaiah.github.io/miras/"
+      "n": 2,
+      "title": {
+        "ar": "المركز الثاني",
+        "en": "Second place"
+      },
+      "event": {
+        "ar": "هاكاثون بناء أنظمة الذكاء الاصطناعي",
+        "en": "AI Systems Building Hackathon"
+      },
+      "note": {
+        "ar": "معهد ريادة الأعمال بجامعة الملك سعود وشركة وادي الرياض",
+        "en": "KSU Entrepreneurship Institute and Riyadh Valley Company"
+      },
+      "date": "2026-11",
+      "project": "tibyan",
+      "color": "#D5DAE0",
+      "ink": "#15181C"
     },
     {
-     "label": {
-      "ar": "الكود",
-      "en": "Code"
-     },
-     "href": "https://github.com/aaaljumaiah/miras"
-    }
-   ]
-  },
-  {
-   "id": "darb",
-   "size": "card",
-   "art": "chat",
-   "theme": {
-    "bg": "#0B4F8A",
-    "ink": "#F2F8FF",
-    "sub": "#BFD9F0",
-    "accent": "#FFC93C",
-    "onAccent": "#0A2A47",
-    "panel": "#0E62AB"
-   },
-   "name": {
-    "ar": "مساعد الأجرة والاسترداد",
-    "en": "Fares and refunds assistant"
-   },
-   "tag": {
-    "ar": "RAG ووكلاء",
-    "en": "RAG and agents"
-   },
-   "badge": {
-    "ar": "مشروع التخرج · أكاديمية سدايا",
-    "en": "Capstone · SDAIA Academy"
-   },
-   "line": {
-    "ar": "يجيب ركاب النقل العام من نص السياسة نفسه، ويمتنع عن الإجابة إذا لم يجد دليلًا.",
-    "en": "Answers transit riders straight from the policy text, and abstains when it has no evidence."
-   },
-   "problem": {
-    "ar": "النماذج اللغوية تخمّن، والتخمين في استرداد الأموال مشكلة.",
-    "en": "Language models guess, and guessing about refunds is a problem."
-   },
-   "solution": {
-    "ar": "استرجاع هجين (BM25 ومتجهي) يذكر مصدر الإجابة، ويتخذ الكود قرار الاسترداد وفق السياسة لا النموذج. يخفي البيانات الشخصية، ويرصد محاولات التلاعب، ويُقيَّم آليًا على 60 حالة.",
-    "en": "Hybrid retrieval (BM25 + vectors) cites its source, and code decides refunds by policy, never the model. It masks personal data, flags prompt injection and is evaluated on 60 cases."
-   },
-   "role": {
-    "ar": "تنفيذ المشروع كاملًا.",
-    "en": "Built end to end."
-   },
-   "stack": [
-    "Python",
-    "FastAPI",
-    "Pydantic",
-    "Groq",
-    "pytest"
-   ],
-   "date": "2026-12",
-   "links": [
+      "n": 3,
+      "title": {
+        "ar": "المركز الثالث",
+        "en": "Third place"
+      },
+      "event": {
+        "ar": "هاكاثون الابتكار الرقمي، وزارة الحرس الوطني",
+        "en": "Digital Innovation Hackathon, Ministry of National Guard"
+      },
+      "note": {
+        "ar": "مشروع نجاة، مسار الأنظمة الذكية للأمن والسلامة",
+        "en": "Najat, Smart Systems for Security and Safety track"
+      },
+      "date": "2026-09",
+      "project": "najat",
+      "color": "#D58A55",
+      "ink": "#1C0F05",
+      "image": "guard-3rd.webp"
+    },
     {
-     "label": {
-      "ar": "الكود",
-      "en": "Code"
-     },
-     "href": "https://github.com/aaaljumaiah/darb-fares-assistant"
+      "n": 4,
+      "title": {
+        "ar": "المركز الرابع",
+        "en": "Fourth place"
+      },
+      "event": {
+        "ar": "تحدي طويق السيبراني",
+        "en": "Tuwaiq Cyber Challenge"
+      },
+      "note": {
+        "ar": "أكاديمية طويق، الرياض",
+        "en": "Tuwaiq Academy, Riyadh"
+      },
+      "date": "2026-12",
+      "project": null,
+      "color": "#F0536B",
+      "ink": "#24040B"
     }
-   ]
-  },
-  {
-   "id": "mawrid",
-   "size": "card",
-   "art": "loop",
-   "theme": {
-    "bg": "#EADFC8",
-    "ink": "#152B47",
-    "sub": "#4C5A6B",
-    "accent": "#2E7A53",
-    "onAccent": "#FFFFFF",
-    "panel": "#DCCFB2"
-   },
-   "name": {
-    "ar": "مَورد",
-    "en": "Mawrid"
-   },
-   "tag": {
-    "ar": "اقتصاد دائري",
-    "en": "Circular economy"
-   },
-   "badge": {
-    "ar": "قُدّم لمشرفي شركة علم",
-    "en": "Presented to Elm supervisors"
-   },
-   "line": {
-    "ar": "مخلفات مصنع هي مادة خام لمصنع آخر، ومَورد يصل بينهما.",
-    "en": "One factory's waste is another's raw material. Mawrid connects the two."
-   },
-   "problem": {
-    "ar": "تتخلص المصانع من مواد ذات قيمة لأنها لا تعرف من يحتاج إليها.",
-    "en": "Factories throw away valuable material because they don't know who needs it."
-   },
-   "solution": {
-    "ar": "منصة تعرض المخلفات الصناعية وتطابقها بالذكاء الاصطناعي مع المصانع المستفيدة منها.",
-    "en": "A marketplace that lists industrial waste and uses AI to match it with factories that can use it."
-   },
-   "role": {
-    "ar": "قائد فريق من خمسة أعضاء: دراسة السوق، وتجربة المستخدم، والنموذج الأولي.",
-    "en": "Led a team of five: market study, user experience and the MVP."
-   },
-   "stack": [
-    "AI matching",
-    "UX",
-    "MVP"
-   ],
-   "date": "2026-11",
-   "links": [],
-   "moments": [
-    "elm"
-   ]
-  },
-  {
-   "id": "momen",
-   "size": "card",
-   "art": "momen",
-   "theme": {
-    "bg": "#0F6B4A",
-    "ink": "#F0FFF8",
-    "sub": "#BFE6D5",
-    "accent": "#FFD9D2",
-    "onAccent": "#7A1F14",
-    "panel": "#138259"
-   },
-   "name": {
-    "ar": "مؤمن",
-    "en": "Momen"
-   },
-   "tag": {
-    "ar": "مكافحة الاحتيال",
-    "en": "Fraud prevention"
-   },
-   "badge": {
-    "ar": "فكرة طلابية، غير تابعة لأي جهة رسمية",
-    "en": "Student concept, not affiliated with any authority"
-   },
-   "line": {
-    "ar": "ينبّهك قبل أن تدخل رقمك أو توثّق في متجر عليه بلاغات احتيال.",
-    "en": "Warns you before you enter your number or verify on a store with fraud reports."
-   },
-   "problem": {
-    "ar": "يكتشف المتسوق أن المتجر وهمي بعد أن يدفع.",
-    "en": "Shoppers find out a store is fake only after they pay."
-   },
-   "solution": {
-    "ar": "تنبيه يظهر لحظة اتخاذ القرار، مصمم ليتكامل مع خدمات الهوية الرقمية مثل أبشر ونفاذ.",
-    "en": "An alert at the moment of decision, designed to work with digital identity services such as Absher and Nafath."
-   },
-   "role": {
-    "ar": "صاحب الفكرة ومصممها.",
-    "en": "Idea owner and designer."
-   },
-   "stack": [
-    "Threat intelligence",
-    "Digital identity"
-   ],
-   "date": "2023-02",
-   "links": []
-  }
- ],
- "experience": [
-  {
-   "from": "2026-12",
-   "to": null,
-   "title": {
-    "ar": "شريك مؤسس",
-    "en": "Co-founder"
-   },
-   "org": {
-    "ar": "تبيان",
-    "en": "Tibyan"
-   },
-   "focus": [
-    "ai",
-    "software"
-   ],
-   "points": {
-    "ar": [
-     "قيادة الفريق وتطوير المنتج من فكرة إلى نموذج أولي يعمل.",
-     "تجهيز المشروع للعرض في المعرض السعودي الخليجي للاختراعات، أبريل 2027."
-    ],
-    "en": [
-     "Leading the team and taking the product from idea to working MVP.",
-     "Preparing the project for the Saudi Gulf Inventions Exhibition, April 2027."
-    ]
-   },
-   "strength": 3,
-   "short": {
-    "ar": "تبيان",
-    "en": "Tibyan"
-   }
-  },
-  {
-   "from": "2026-08",
-   "to": null,
-   "title": {
-    "ar": "أخصائي عمليات تقنية المعلومات",
-    "en": "IT Operations Specialist"
-   },
-   "org": {
-    "ar": "اللجنة المحلية المنظمة لكأس آسيا السعودية 2027",
-    "en": "Local Organising Committee, AFC Asian Cup Saudi Arabia 2027"
-   },
-   "focus": [
-    "it",
-    "cyber",
-    "software"
-   ],
-   "points": {
-    "ar": [
-     "إدارة ومراقبة أنظمة البطولة وضمان استمرارية الخدمة في الموقع.",
-     "العمل على قواعد البيانات (SQL) ودعم الفرق التشغيلية ميدانيًا."
-    ],
-    "en": [
-     "Administer and monitor tournament systems and keep on-site services running.",
-     "Work with SQL databases and support operational teams on the ground."
-    ]
-   },
-   "strength": 1,
-   "short": {
-    "ar": "كأس آسيا السعودية 2027",
-    "en": "AFC Asian Cup Saudi Arabia 2027"
-   }
-  },
-  {
-   "from": "2026-01",
-   "to": "2026-12",
-   "title": {
-    "ar": "أخصائي دعم وبنية تحتية تقنية",
-    "en": "IT Support & Infrastructure Specialist"
-   },
-   "org": {
-    "ar": "جهة حكومية (سرّي)",
-    "en": "Government entity (confidential)"
-   },
-   "focus": [
-    "it",
-    "cyber"
-   ],
-   "points": {
-    "ar": [
-     "دعم الموظفين في بيئة شبكية معزولة بإجراءات أمنية صارمة لكل تغيير.",
-     "بناء خوادم Windows جديدة، وإدارة Active Directory وGroup Policy.",
-     "تركيب الأجهزة ونقلها وإصلاح أعطالها، وتفعيل اتصالات الشبكة وصيانة الهواتف."
-    ],
-    "en": [
-     "Supported staff in an isolated network where every change followed strict security procedures.",
-     "Built new Windows servers and managed Active Directory and Group Policy.",
-     "Installed, moved and repaired PCs, set up network connections and maintained phones."
-    ]
-   },
-   "strength": 2,
-   "short": {
-    "ar": "جهة حكومية",
-    "en": "Government entity"
-   }
-  },
-  {
-   "from": "2026-11",
-   "to": null,
-   "title": {
-    "ar": "الدعم الفني لبرنامج «تمكين»",
-    "en": "IT Help Desk, Tamkeen program"
-   },
-   "org": {
-    "ar": "نادي الأمن السيبراني، جامعة الملك سعود",
-    "en": "Cyber Security Club, King Saud University"
-   },
-   "focus": [
-    "it",
-    "cyber"
-   ],
-   "points": {
-    "ar": [
-     "مسؤول الدعم الفني كاملًا لمعسكر التحضير لشهادة CompTIA Network+‎: الشبكة والأجهزة والأدوات."
-    ],
-    "en": [
-     "Ran the full help desk for the CompTIA Network+ bootcamp: network, devices and lab tools."
-    ]
-   },
-   "strength": 6,
-   "short": {
-    "ar": "برنامج تمكين",
-    "en": "Tamkeen program"
-   },
-   "moments": [
-    "tamkeen"
-   ]
-  },
-  {
-   "from": "2026-09",
-   "to": null,
-   "title": {
-    "ar": "عضو فريق المشاريع التقنية (تدريب)",
-    "en": "Technology Projects Team Member (training)"
-   },
-   "org": {
-    "ar": "شركة علم",
-    "en": "Elm"
-   },
-   "focus": [
-    "software",
-    "ai"
-   ],
-   "points": {
-    "ar": [
-     "مشاريع في الحوسبة السحابية والعوالم الافتراضية والتوائم الرقمية وتحليل الأعمال."
-    ],
-    "en": [
-     "Projects in cloud computing, virtual worlds, digital twins and business analysis."
-    ]
-   },
-   "strength": 5,
-   "short": {
-    "ar": "شركة علم",
-    "en": "Elm"
-   }
-  },
-  {
-   "from": "2026-01",
-   "to": "2026-05",
-   "title": {
-    "ar": "متدرب دعم فني، مكتب الخدمة",
-    "en": "IT Support Trainee, Service Desk"
-   },
-   "org": {
-    "ar": "سايت SITE",
-    "en": "SITE"
-   },
-   "focus": [
-    "it",
-    "cyber"
-   ],
-   "points": {
-    "ar": [
-     "مراقبة الأنظمة وعمليات تقنية المعلومات المؤسسية وإدارة البنية التحتية."
-    ],
-    "en": [
-     "Systems monitoring, enterprise IT operations and infrastructure management."
-    ]
-   },
-   "strength": 4,
-   "short": {
-    "ar": "سايت SITE",
-    "en": "SITE"
-   }
-  }
- ],
- "education": [
-  {
-   "from": "2026-06",
-   "to": null,
-   "title": {
-    "ar": "هندسة البرمجيات",
-    "en": "Software Engineering"
-   },
-   "org": {
-    "ar": "جامعة الملك سعود",
-    "en": "King Saud University"
-   }
-  },
-  {
-   "from": "2026-12",
-   "to": null,
-   "title": {
-    "ar": "برنامج التخصص في الأمن السيبراني",
-    "en": "Cybersecurity Specialization Program"
-   },
-   "org": {
-    "ar": "أكاديمية كاوست، عبر منصة سايت",
-    "en": "KAUST Academy, delivered through SITE"
-   }
-  },
-  {
-   "from": "2021-01",
-   "to": "2023-06",
-   "title": {
-    "ar": "دبلوم شبكات الحاسب",
-    "en": "Diploma, Computer Networks"
-   },
-   "org": {
-    "ar": "المؤسسة العامة للتدريب التقني والمهني",
-    "en": "Technical and Vocational Training Corporation"
-   }
-  }
- ],
- "skills": [
-  {
-   "id": "ai",
-   "name": {
-    "ar": "الذكاء الاصطناعي والبيانات",
-    "en": "AI and data"
-   },
-   "items": [
-    "Python",
-    "Generative AI",
-    "LLMs",
-    "RAG",
-    "AI Agents",
-    "Prompt Engineering",
-    "Data Engineering",
-    "SQL"
-   ]
-  },
-  {
-   "id": "cyber",
-   "name": {
-    "ar": "الأمن السيبراني",
-    "en": "Cybersecurity"
-   },
-   "items": [
-    "SOC",
-    "SIEM",
-    "Incident Response",
-    "Network Security",
-    "Firewalls",
-    "IDS/IPS",
-    "Threat Intelligence"
-   ]
-  },
-  {
-   "id": "it",
-   "name": {
-    "ar": "البنية التحتية والدعم",
-    "en": "Infrastructure and support"
-   },
-   "items": [
-    "Windows Server",
-    "Active Directory",
-    "Group Policy",
-    "Linux",
-    "Cisco Networking",
-    "Service Desk",
-    "ITIL 4",
-    "Google Cloud"
-   ]
-  },
-  {
-   "id": "software",
-   "name": {
-    "ar": "البرمجيات والمنتجات",
-    "en": "Software and product"
-   },
-   "items": [
-    "Web Development",
-    "FastAPI",
-    "Oracle Database",
-    "Firebase",
-    "Blender",
-    "MVP Building"
-   ]
-  }
- ],
- "languages": {
-  "ar": "العربية (اللغة الأم)، الإنجليزية (متقدم)",
-  "en": "Arabic (native), English (proficient)"
- },
- "proCerts": [
-  "CompTIA A+",
-  "CCNA",
-  "ITIL 4 Foundation",
-  "Oracle Database Administration Specialist"
- ],
- "certsTotal": 42,
- "certs": [
-  {
-   "date": "2026-12",
-   "cat": "ai",
-   "name": {
-    "ar": "تطوير حلول الذكاء الاصطناعي التوليدي (شهادة اجتياز)",
-    "en": "Developing Generative AI Solutions (achievement)"
-   },
-   "org": {
-    "ar": "أكاديمية سدايا",
-    "en": "SDAIA Academy"
-   },
-   "id": "SA26-004H7",
-   "image": "sdaia-genai.webp"
-  },
-  {
-   "date": "2026-11",
-   "cat": "cyber",
-   "name": {
-    "ar": "التحقيق الجنائي الرقمي المتقدم والجرائم السيبرانية العابرة للحدود",
-    "en": "Advanced Digital Forensics and Cross-Border Cybercrime"
-   },
-   "org": {
-    "ar": "أكاديمية طويق",
-    "en": "Tuwaiq Academy"
-   }
-  },
-  {
-   "date": "2026-11",
-   "cat": "other",
-   "name": {
-    "ar": "لقاء تحليل الأعمال، برنامج جسور",
-    "en": "Business Analysis Session, Jusoor Program"
-   },
-   "org": {
-    "ar": "شركة علم",
-    "en": "Elm"
-   }
-  },
-  {
-   "date": "2026-11",
-   "cat": "other",
-   "name": {
-    "ar": "برنامج «خطوة» للإرشاد المهني وتطوير الهوية المهنية",
-    "en": "Khutwa Program for Career Guidance"
-   },
-   "org": {
-    "ar": "جامعة الملك سعود",
-    "en": "King Saud University"
-   },
-   "moments": [
-    "khutwa"
-   ]
-  },
-  {
-   "date": "2026-10",
-   "cat": "ai",
-   "name": {
-    "ar": "هندسة البيانات الحديثة لأنظمة الذكاء الاصطناعي",
-    "en": "Modern Data Engineering for AI Systems"
-   },
-   "org": {
-    "ar": "سدايا",
-    "en": "SDAIA"
-   },
-   "id": "SA26-001WA",
-   "image": "sdaia-data.webp"
-  },
-  {
-   "date": "2026-10",
-   "cat": "ai",
-   "name": {
-    "ar": "هاكاثون الابتكار الصحي الرقمي «هيلثون»",
-    "en": "Healthon, Digital Health Innovation Hackathon"
-   },
-   "org": {
-    "ar": "المدينة الطبية الجامعية",
-    "en": "KSU Medical City"
-   },
-   "image": "healthon.webp"
-  },
-  {
-   "date": "2026-10",
-   "cat": "cloud",
-   "name": {
-    "ar": "مقدمة في هندسة البيانات على Google Cloud (20 ساعة)",
-    "en": "Introduction to Data Engineering on Google Cloud (20 hrs)"
-   },
-   "org": {
-    "ar": "أكاديمية طويق",
-    "en": "Tuwaiq Academy"
-   },
-   "id": "lM1EkQV",
-   "moments": [
-    "gcloud"
-   ]
-  },
-  {
-   "date": "2026-10",
-   "cat": "cloud",
-   "name": {
-    "ar": "Unreal Engine: من العوالم الافتراضية إلى التوائم الرقمية",
-    "en": "Unreal Engine: From Virtual Worlds to Digital Twins"
-   },
-   "org": {
-    "ar": "شركة علم",
-    "en": "Elm"
-   }
-  },
-  {
-   "date": "2026-09",
-   "cat": "ai",
-   "name": {
-    "ar": "قائد الذكاء الاصطناعي التوليدي",
-    "en": "Generative AI Leader"
-   },
-   "org": {
-    "ar": "أكاديمية CNTXT",
-    "en": "CNTXT Academy"
-   }
-  },
-  {
-   "date": "2026-09",
-   "cat": "cloud",
-   "name": {
-    "ar": "مقدمة في الحوسبة السحابية",
-    "en": "Introduction to Cloud Computing"
-   },
-   "org": {
-    "ar": "شركة علم",
-    "en": "Elm"
-   }
-  },
-  {
-   "date": "2026-09",
-   "cat": "cyber",
-   "name": {
-    "ar": "جولة التوعية بالأمن السيبراني",
-    "en": "Cybersecurity Awareness Roadshow"
-   },
-   "org": {
-    "ar": "أكاديمية طويق",
-    "en": "Tuwaiq Academy"
-   },
-   "moments": [
-    "exabeam"
-   ]
-  },
-  {
-   "date": "2025-10",
-   "cat": "ai",
-   "name": {
-    "ar": "ورشة أكاديمية Gemini",
-    "en": "Gemini Academy Workshop"
-   },
-   "org": {
-    "ar": "Google وجامعة الملك سعود",
-    "en": "Google and King Saud University"
-   }
-  },
-  {
-   "date": "2025-07",
-   "cat": "ai",
-   "name": {
-    "ar": "البرنامج التأسيسي في الذكاء الاصطناعي (16 ساعة)",
-    "en": "Foundational Program in Artificial Intelligence (16 hrs)"
-   },
-   "org": {
-    "ar": "مركز «ذكاء» بجامعة الملك سعود",
-    "en": "Dhakaa Center, King Saud University"
-   }
-  },
-  {
-   "date": "2025-05",
-   "cat": "cyber",
-   "name": {
-    "ar": "دور المراجع الداخلي في الأمن السيبراني وحماية البيانات",
-    "en": "The Internal Auditor's Role in Cybersecurity"
-   },
-   "org": {
-    "ar": "الهيئة السعودية للمراجعين الداخليين",
-    "en": "Saudi Authority for Internal Auditors"
-   }
-  },
-  {
-   "date": "2022-11",
-   "cat": "cyber",
-   "name": {
-    "ar": "جلسة التوعية بالأمن السيبراني",
-    "en": "Cybersecurity Awareness Session"
-   },
-   "org": {
-    "ar": "أرامكو السعودية",
-    "en": "Saudi Aramco"
-   }
-  }
- ],
- "volunteer": {
-  "hours": 673,
-  "title": {
-   "ar": "التطوع في جامعة الملك سعود منذ 2022",
-   "en": "Volunteering at King Saud University since 2022"
-  },
-  "signed": {
-   "ar": "بتوقيع عميد شؤون الطلاب، أ.د. علي بن كناخر الدلبحي",
-   "en": "Signed by the Dean of Student Affairs, Prof. Ali bin Kanakhir Aldalbahi"
-  },
-  "letters": [
-   {
-    "image": "dean-s1.webp",
-    "term": {
-     "ar": "الفصل الأول 1447هـ",
-     "en": "First term, 1447 AH"
-    },
-    "title": {
-     "ar": "مساهمة فعّالة في البرامج والمبادرات",
-     "en": "Active contributor to programs and initiatives"
-    },
-    "text": {
-     "ar": "شكر وتقدير على جهد متميز في البرامج والمبادرات التطوعية.",
-     "en": "Appreciation for distinguished work in volunteer programs and initiatives."
-    }
-   },
-   {
-    "image": "dean-s2.webp",
-    "term": {
-     "ar": "الفصل الثاني 1447هـ",
-     "en": "Second term, 1447 AH"
-    },
-    "title": {
-     "ar": "نائب لجنة التصوير والتسويق",
-     "en": "Deputy, Photography and Marketing Committee"
-    },
-    "text": {
-     "ar": "شكر وتقدير على جهد متميز خلال الفصل.",
-     "en": "Appreciation for distinguished work during the term."
-    }
-   }
   ],
-  "roles": [
-   {
+  "projects": [
+    {
+      "id": "mirsah",
+      "size": "full",
+      "art": "phone",
+      "image": "ui-mirsah.webp",
+      "theme": {
+        "bg": "#132B45",
+        "ink": "#F3EBDC",
+        "sub": "#B9C4CF",
+        "accent": "#69B5A6",
+        "onAccent": "#0E2A28",
+        "panel": "#1C3A5B"
+      },
+      "name": {
+        "ar": "مرساة",
+        "en": "Mirsah"
+      },
+      "tag": {
+        "ar": "تعليم وتطوّع",
+        "en": "Education and volunteering"
+      },
+      "badge": {
+        "ar": "المركز الأول · مختبر الأثر 2026",
+        "en": "First place · Athar Lab 2026"
+      },
+      "line": {
+        "ar": "قاعة افتراضية تجمع الطالب بعضو هيئة تدريس متطوع، يشرح له ما لم يفهمه تحديدًا.",
+        "en": "Students step into a virtual room with a volunteer professor who explains exactly what they missed."
+      },
+      "problem": {
+        "ar": "يدفع الطالب المتعثر مبالغ عالية لدروس خصوصية من أشخاص لا يعرف خلفيتهم.",
+        "en": "Struggling students pay high fees for private lessons from strangers behind a phone number."
+      },
+      "solution": {
+        "ar": "منصة مجانية تربطه بعضو هيئة تدريس في جلسة من 20 إلى 40 دقيقة، ومعها مكتبة دروس مبسطة لأصعب المقررات. تُوثَّق الساعات لعضو هيئة التدريس ضمن خدمة الجامعة والمجتمع.",
+        "en": "A free platform that pairs them with a faculty member for a 20 to 40 minute session, plus a library of simplified lessons for the hardest courses. Faculty hours are recorded as university and community service."
+      },
+      "role": {
+        "ar": "قائد الفريق: الفكرة، وبناء النموذج، والعرض أمام لجنة التحكيم.",
+        "en": "Team lead: concept, building the prototype and pitching to the panel."
+      },
+      "stack": [
+        "Firebase",
+        "JavaScript",
+        "HTML/CSS"
+      ],
+      "date": "2026-11",
+      "links": [
+        {
+          "label": {
+            "ar": "افتح المنصة",
+            "en": "Open the platform"
+          },
+          "href": "https://mirsah-sa.web.app/"
+        }
+      ],
+      "moments": [
+        "athar"
+      ]
+    },
+    {
+      "id": "tibyan",
+      "size": "full",
+      "art": "phone",
+      "image": "ui-tibyan.webp",
+      "theme": {
+        "bg": "#1F5246",
+        "ink": "#F8F3ED",
+        "sub": "#C3D8CD",
+        "accent": "#F2D9A8",
+        "onAccent": "#173F37",
+        "panel": "#2E6E60"
+      },
+      "name": {
+        "ar": "تبيان",
+        "en": "Tibyan"
+      },
+      "tag": {
+        "ar": "ذكاء اصطناعي في الصحة",
+        "en": "AI in healthcare"
+      },
+      "badge": {
+        "ar": "المركز الثاني · هاكاثون بناء أنظمة الذكاء الاصطناعي",
+        "en": "Second place · AI Systems Building Hackathon"
+      },
+      "line": {
+        "ar": "نصف كلام الطبيب يُنسى بعد باب العيادة. يرسل تبيان للمريض شرح تشخيصه بلغة يفهمها، بعد اعتماد طبيبه.",
+        "en": "Forgot half of what the doctor said? Tibyan sends your diagnosis in plain language, approved by your doctor."
+      },
+      "problem": {
+        "ar": "يخرج المريض من العيادة دون أن يستوعب تشخيصه أو خطوات علاجه.",
+        "en": "Patients leave the clinic without really understanding their diagnosis or treatment steps."
+      },
+      "solution": {
+        "ar": "وكيل ذكاء اصطناعي يسحب التقرير، ويبسّطه من محتوى طبي موثوق، ويعرضه على الطبيب للاعتماد قبل أن يصل إلى المريض في رسالة.",
+        "en": "An AI agent pulls the report, simplifies it from trusted medical content, and shows it to the doctor for approval before it reaches the patient as a message."
+      },
+      "role": {
+        "ar": "شريك مؤسس وقائد الفريق، ومسؤول المنتج.",
+        "en": "Co-founder and team lead, responsible for product."
+      },
+      "extra": {
+        "ar": "مقبول في المعرض السعودي الخليجي للاختراعات (أثر مبتكر 2027) من بين أكثر من 1,100 مشروع.",
+        "en": "Accepted into the Saudi Gulf Inventions Exhibition 2027 from more than 1,100 projects."
+      },
+      "stack": [
+        "AI Agents",
+        "LLMs",
+        "RAG"
+      ],
+      "date": "2026-10",
+      "links": [],
+      "moments": [
+        "ksuai",
+        "healthon"
+      ]
+    },
+    {
+      "id": "najat",
+      "size": "full",
+      "art": "evac",
+      "image": null,
+      "theme": {
+        "bg": "#1C1310",
+        "ink": "#FFF1E6",
+        "sub": "#D3B9A8",
+        "accent": "#FF7A33",
+        "onAccent": "#1C1310",
+        "panel": "#2B1D17"
+      },
+      "name": {
+        "ar": "نجاة",
+        "en": "Najat"
+      },
+      "tag": {
+        "ar": "ذكاء اصطناعي وإنترنت الأشياء",
+        "en": "AI and IoT"
+      },
+      "badge": {
+        "ar": "المركز الثالث · وزارة الحرس الوطني",
+        "en": "Third place · Ministry of National Guard"
+      },
+      "line": {
+        "ar": "نظام يكتشف الحريق مبكرًا، ويوجّه الناس إلى أقرب مخرج آمن فعلًا، لا إلى أقرب مخرج فقط.",
+        "en": "Detects fire early and guides people to the nearest exit that is actually safe, not just the nearest one."
+      },
+      "problem": {
+        "ar": "لوحات الإخلاء ثابتة، وقد توجّه الناس نحو النار نفسها.",
+        "en": "Evacuation signs are fixed, and can point people straight at the fire."
+      },
+      "solution": {
+        "ar": "حساسات في الأسقف ترصد الحريق لحظيًا، ويحلل النظام المبنى ويغيّر مسار الإخلاء حسب موقع الخطر.",
+        "en": "Ceiling sensors track the fire in real time while the system analyses the building and changes the evacuation route around the danger."
+      },
+      "role": {
+        "ar": "تصميم الفكرة وتطويرها مع الفريق.",
+        "en": "Designed and developed the concept with the team."
+      },
+      "stack": [
+        "AI",
+        "IoT",
+        "Pathfinding"
+      ],
+      "date": "2026-09",
+      "links": [],
+      "moments": [
+        "guard"
+      ]
+    },
+    {
+      "id": "jadeel",
+      "size": "full",
+      "art": "turn",
+      "logo": "logo-jadeel.svg",
+      "isNew": true,
+      "theme": {
+        "bg": "#2A1512",
+        "ink": "#FBF1E8",
+        "sub": "#D3B9AC",
+        "accent": "#E6B26E",
+        "onAccent": "#2A1512",
+        "panel": "#3D211B"
+      },
+      "name": {
+        "ar": "محطة جديل",
+        "en": "Jadeel station"
+      },
+      "tag": {
+        "ar": "تجربة ثلاثية الأبعاد على الويب",
+        "en": "3D web experience"
+      },
+      "badge": {
+        "ar": "جديد · ديسمبر 2026",
+        "en": "New · December 2026"
+      },
+      "line": {
+        "ar": "محطة قهوة للمناسبات من كافي جديل، يلفها العميل بإصبعه قبل أن يطلبها.",
+        "en": "An event coffee station by Jadeel café that customers can spin with a finger before they book it."
+      },
+      "problem": {
+        "ar": "صورة وقائمة أسعار لا تكفيان ليتخيل صاحب المناسبة شكل المحطة عنده.",
+        "en": "A photo and a price list are not enough for a host to picture the station at their event."
+      },
+      "solution": {
+        "ar": "مجسم يلفه العميل ويضغط على أي قطعة ليعرف وظيفتها، ثم يحدد عدد ضيوفه ويعتمد طلبه.",
+        "en": "A 3D model customers spin and tap to learn what each piece does, then set their guest count and confirm the order."
+      },
+      "role": {
+        "ar": "الفكرة، وبناء المجسم، وتطوير التجربة على الويب.",
+        "en": "Concept, building the 3D model and developing the web experience."
+      },
+      "extra": {
+        "ar": "المنصة خاصة بعملاء جديل، وهذه تجربة مبسطة منها.",
+        "en": "The platform is private to Jadeel customers. This is a simplified taste of it."
+      },
+      "stack": [
+        "Blender",
+        "Three.js",
+        "JavaScript"
+      ],
+      "date": "2026-12",
+      "links": []
+    },
+    {
+      "id": "nada",
+      "size": "card",
+      "art": "nada",
+      "theme": {
+        "bg": "#C9694A",
+        "ink": "#FFF6EF",
+        "sub": "#FFE0D1",
+        "accent": "#BFE9F2",
+        "onAccent": "#0E3A45",
+        "panel": "#B2573A"
+      },
+      "name": {
+        "ar": "نَدى",
+        "en": "Nada"
+      },
+      "tag": {
+        "ar": "هندسة بيئية",
+        "en": "Environmental engineering"
+      },
+      "badge": {
+        "ar": "ضمن أفضل 125 من أكثر من 80,000 متقدم",
+        "en": "Top 125 of 80,000+ applicants"
+      },
+      "line": {
+        "ar": "ألواح طينية مسامية على جدران الحي، تُبرَّد بماء المكيفات المهدور.",
+        "en": "Porous clay panels on neighbourhood walls, cooled by wasted air-conditioner water."
+      },
+      "problem": {
+        "ar": "ترتفع حرارة الأحياء السكنية، بينما يُهدر ماء تكثيف المكيفات.",
+        "en": "Residential streets are hot, while air-conditioner condensate runs to waste."
+      },
+      "solution": {
+        "ar": "يمر الماء داخل ألواح فخارية ويتبخر منها فيبرّد الهواء حولها، وترفع المراوح كفاءة التبخير.",
+        "en": "The water moves through clay panels and evaporates, cooling the air around them, with fans to raise efficiency."
+      },
+      "role": {
+        "ar": "العرض الفني والتصوير ثلاثي الأبعاد مع الفريق.",
+        "en": "Technical presentation and 3D visualisation with the team."
+      },
+      "event": {
+        "ar": "الهاكاثون الهندسي IECE 2026، الهيئة السعودية للمهندسين",
+        "en": "IECE 2026 Engineering Hackathon, Saudi Council of Engineers"
+      },
+      "stack": [
+        "Blender",
+        "Evaporative cooling"
+      ],
+      "date": "2026-10",
+      "links": []
+    },
+    {
+      "id": "zill",
+      "size": "card",
+      "art": "zill",
+      "theme": {
+        "bg": "#0D0E11",
+        "ink": "#F4F1EA",
+        "sub": "#B9B5AC",
+        "accent": "#4FD1E8",
+        "onAccent": "#0D0E11",
+        "panel": "#15171C"
+      },
+      "name": {
+        "ar": "ظِلّ",
+        "en": "Zill"
+      },
+      "tag": {
+        "ar": "أمن سيبراني",
+        "en": "Cybersecurity"
+      },
+      "badge": {
+        "ar": "متأهل لنهائيات «سيف» SAIF 2026",
+        "en": "Finalist at SAIF 2026"
+      },
+      "line": {
+        "ar": "يحمي اللاعبين من كشف عناوين IP الخاصة بهم، ومن هجمات DDoS أثناء اللعب.",
+        "en": "Keeps gamers' IP addresses hidden and shields them from DDoS attacks mid-match."
+      },
+      "problem": {
+        "ar": "يُسحب عنوان اللاعب من داخل اللعبة، ثم ينقطع اتصاله بهجمة حجب خدمة.",
+        "en": "Players get their IP pulled from a game, then knocked offline by an attack."
+      },
+      "solution": {
+        "ar": "طبقة حماية تخفي العنوان الحقيقي وتمتص الهجمة قبل أن تصل إلى اللاعب.",
+        "en": "A protective layer that masks the real address and absorbs the attack before it reaches the player."
+      },
+      "role": {
+        "ar": "صاحب الفكرة وقائد الفريق.",
+        "en": "Idea owner and team lead."
+      },
+      "stack": [
+        "Network security",
+        "DDoS protection"
+      ],
+      "date": "2026-10",
+      "links": []
+    },
+    {
+      "id": "misnad",
+      "size": "card",
+      "art": "browser",
+      "image": "ui-misnad.webp",
+      "theme": {
+        "bg": "#2A1748",
+        "ink": "#F7F5FA",
+        "sub": "#CFC3E0",
+        "accent": "#F09A56",
+        "onAccent": "#1A0E2B",
+        "panel": "#3A2460"
+      },
+      "name": {
+        "ar": "مِسناد",
+        "en": "Misnad"
+      },
+      "tag": {
+        "ar": "تقنية تأمين",
+        "en": "Insurtech"
+      },
+      "badge": {
+        "ar": "برمجان التأمين 2026 · هيئة التأمين",
+        "en": "Insurance Hackathon 2026 · Insurance Authority"
+      },
+      "line": {
+        "ar": "محرك اكتتاب يقيس الخطر ويسعّره ويصدر القرار في أجزاء من الثانية.",
+        "en": "An underwriting engine that measures risk, prices it and decides in a fraction of a second."
+      },
+      "problem": {
+        "ar": "فجوة في تمويل بعض الأسهم لا يغطيها منتج تأميني محلي.",
+        "en": "Financing for some stocks has a gap that no local insurance product covers."
+      },
+      "solution": {
+        "ar": "نموذج أولي يعمل: يختار العميل السهم ومبلغ التمويل، فيسعّر المحرك التغطية مباشرة. جميع البيانات افتراضية.",
+        "en": "A working prototype: the customer picks a stock and amount, and the engine prices the cover on the spot. All data is simulated."
+      },
+      "role": {
+        "ar": "قيادة فريق «مقياس» وبناء المحرك والنموذج.",
+        "en": "Led team Miqyas and built the engine and prototype."
+      },
+      "stack": [
+        "JavaScript",
+        "Risk pricing"
+      ],
+      "date": "2026-12",
+      "links": [
+        {
+          "label": {
+            "ar": "جرّب النموذج",
+            "en": "Try the prototype"
+          },
+          "href": "https://aaaljumaiah.github.io/misnad/"
+        },
+        {
+          "label": {
+            "ar": "الكود",
+            "en": "Code"
+          },
+          "href": "https://github.com/aaaljumaiah/misnad"
+        }
+      ]
+    },
+    {
+      "id": "miras",
+      "size": "card",
+      "art": "phone",
+      "image": "ui-miras.webp",
+      "theme": {
+        "bg": "#E3EDE8",
+        "ink": "#1E4145",
+        "sub": "#47666A",
+        "accent": "#3B6B6B",
+        "onAccent": "#FFFFFF",
+        "panel": "#CFDFD8"
+      },
+      "name": {
+        "ar": "مِراس",
+        "en": "Miras"
+      },
+      "tag": {
+        "ar": "تحوّل رقمي",
+        "en": "Digital transformation"
+      },
+      "badge": {
+        "ar": "برنامج المعايشة المهنية · هيئة الاتصالات والفضاء والتقنية",
+        "en": "Job Shadowing · CST"
+      },
+      "line": {
+        "ar": "لكل شكوى مسار واضح ومسؤول ومهلة، من التقديم إلى الإغلاق.",
+        "en": "Every complaint gets a clear path, an owner and a deadline, from filing to closing."
+      },
+      "problem": {
+        "ar": "يقدّم المستفيد شكواه ثم لا يعرف أين وصلت ولا من يدرسها.",
+        "en": "People file a complaint and never know where it is or who is handling it."
+      },
+      "solution": {
+        "ar": "نظام من ست محطات يحسب المهل بأيام العمل، ومعه مساعد ذكي ولوحات لكل دور. النسخة تجريبية ببيانات افتراضية.",
+        "en": "A six-stage system that counts deadlines in working days, with an assistant and dashboards per role. The demo uses fictional data."
+      },
+      "role": {
+        "ar": "التحليل والتصميم وبناء النظام.",
+        "en": "Analysis, design and build."
+      },
+      "stack": [
+        "Python",
+        "JavaScript",
+        "SQL"
+      ],
+      "date": "2026-12",
+      "links": [
+        {
+          "label": {
+            "ar": "جرّب النظام",
+            "en": "Try the system"
+          },
+          "href": "https://aaaljumaiah.github.io/miras/"
+        },
+        {
+          "label": {
+            "ar": "الكود",
+            "en": "Code"
+          },
+          "href": "https://github.com/aaaljumaiah/miras"
+        }
+      ]
+    },
+    {
+      "id": "darb",
+      "size": "card",
+      "art": "chat",
+      "theme": {
+        "bg": "#0B4F8A",
+        "ink": "#F2F8FF",
+        "sub": "#BFD9F0",
+        "accent": "#FFC93C",
+        "onAccent": "#0A2A47",
+        "panel": "#0E62AB"
+      },
+      "name": {
+        "ar": "مساعد الأجرة والاسترداد",
+        "en": "Fares and refunds assistant"
+      },
+      "tag": {
+        "ar": "RAG ووكلاء",
+        "en": "RAG and agents"
+      },
+      "badge": {
+        "ar": "مشروع التخرج · أكاديمية سدايا",
+        "en": "Capstone · SDAIA Academy"
+      },
+      "line": {
+        "ar": "يجيب ركاب النقل العام من نص السياسة نفسه، ويمتنع عن الإجابة إذا لم يجد دليلًا.",
+        "en": "Answers transit riders straight from the policy text, and abstains when it has no evidence."
+      },
+      "problem": {
+        "ar": "النماذج اللغوية تخمّن، والتخمين في استرداد الأموال مشكلة.",
+        "en": "Language models guess, and guessing about refunds is a problem."
+      },
+      "solution": {
+        "ar": "استرجاع هجين (BM25 ومتجهي) يذكر مصدر الإجابة، ويتخذ الكود قرار الاسترداد وفق السياسة لا النموذج. يخفي البيانات الشخصية، ويرصد محاولات التلاعب، ويُقيَّم آليًا على 60 حالة.",
+        "en": "Hybrid retrieval (BM25 + vectors) cites its source, and code decides refunds by policy, never the model. It masks personal data, flags prompt injection and is evaluated on 60 cases."
+      },
+      "role": {
+        "ar": "تنفيذ المشروع كاملًا.",
+        "en": "Built end to end."
+      },
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Pydantic",
+        "Groq",
+        "pytest"
+      ],
+      "date": "2026-12",
+      "links": [
+        {
+          "label": {
+            "ar": "الكود",
+            "en": "Code"
+          },
+          "href": "https://github.com/aaaljumaiah/darb-fares-assistant"
+        }
+      ]
+    },
+    {
+      "id": "mawrid",
+      "size": "card",
+      "art": "loop",
+      "theme": {
+        "bg": "#EADFC8",
+        "ink": "#152B47",
+        "sub": "#4C5A6B",
+        "accent": "#2E7A53",
+        "onAccent": "#FFFFFF",
+        "panel": "#DCCFB2"
+      },
+      "name": {
+        "ar": "مَورد",
+        "en": "Mawrid"
+      },
+      "tag": {
+        "ar": "اقتصاد دائري",
+        "en": "Circular economy"
+      },
+      "badge": {
+        "ar": "قُدّم لمشرفي شركة علم",
+        "en": "Presented to Elm supervisors"
+      },
+      "line": {
+        "ar": "مخلفات مصنع هي مادة خام لمصنع آخر، ومَورد يصل بينهما.",
+        "en": "One factory's waste is another's raw material. Mawrid connects the two."
+      },
+      "problem": {
+        "ar": "تتخلص المصانع من مواد ذات قيمة لأنها لا تعرف من يحتاج إليها.",
+        "en": "Factories throw away valuable material because they don't know who needs it."
+      },
+      "solution": {
+        "ar": "منصة تعرض المخلفات الصناعية وتطابقها بالذكاء الاصطناعي مع المصانع المستفيدة منها.",
+        "en": "A marketplace that lists industrial waste and uses AI to match it with factories that can use it."
+      },
+      "role": {
+        "ar": "قائد فريق من خمسة أعضاء: دراسة السوق، وتجربة المستخدم، والنموذج الأولي.",
+        "en": "Led a team of five: market study, user experience and the MVP."
+      },
+      "stack": [
+        "AI matching",
+        "UX",
+        "MVP"
+      ],
+      "date": "2026-11",
+      "links": [],
+      "moments": [
+        "elm"
+      ]
+    },
+    {
+      "id": "momen",
+      "size": "card",
+      "art": "momen",
+      "theme": {
+        "bg": "#0F6B4A",
+        "ink": "#F0FFF8",
+        "sub": "#BFE6D5",
+        "accent": "#FFD9D2",
+        "onAccent": "#7A1F14",
+        "panel": "#138259"
+      },
+      "name": {
+        "ar": "مؤمن",
+        "en": "Momen"
+      },
+      "tag": {
+        "ar": "مكافحة الاحتيال",
+        "en": "Fraud prevention"
+      },
+      "badge": {
+        "ar": "فكرة طلابية، غير تابعة لأي جهة رسمية",
+        "en": "Student concept, not affiliated with any authority"
+      },
+      "line": {
+        "ar": "ينبّهك قبل أن تدخل رقمك أو توثّق في متجر عليه بلاغات احتيال.",
+        "en": "Warns you before you enter your number or verify on a store with fraud reports."
+      },
+      "problem": {
+        "ar": "يكتشف المتسوق أن المتجر وهمي بعد أن يدفع.",
+        "en": "Shoppers find out a store is fake only after they pay."
+      },
+      "solution": {
+        "ar": "تنبيه يظهر لحظة اتخاذ القرار، مصمم ليتكامل مع خدمات الهوية الرقمية مثل أبشر ونفاذ.",
+        "en": "An alert at the moment of decision, designed to work with digital identity services such as Absher and Nafath."
+      },
+      "role": {
+        "ar": "صاحب الفكرة ومصممها.",
+        "en": "Idea owner and designer."
+      },
+      "stack": [
+        "Threat intelligence",
+        "Digital identity"
+      ],
+      "date": "2023-02",
+      "links": []
+    }
+  ],
+  "experience": [
+    {
+      "from": "2026-12",
+      "to": null,
+      "title": {
+        "ar": "شريك مؤسس",
+        "en": "Co-founder"
+      },
+      "org": {
+        "ar": "تبيان",
+        "en": "Tibyan"
+      },
+      "focus": [
+        "ai",
+        "software"
+      ],
+      "points": {
+        "ar": [
+          "قيادة الفريق وتطوير المنتج من فكرة إلى نموذج أولي يعمل.",
+          "تجهيز المشروع للعرض في المعرض السعودي الخليجي للاختراعات، أبريل 2027."
+        ],
+        "en": [
+          "Leading the team and taking the product from idea to working MVP.",
+          "Preparing the project for the Saudi Gulf Inventions Exhibition, April 2027."
+        ]
+      },
+      "strength": 3,
+      "short": {
+        "ar": "تبيان",
+        "en": "Tibyan"
+      }
+    },
+    {
+      "from": "2026-08",
+      "to": null,
+      "title": {
+        "ar": "أخصائي عمليات تقنية المعلومات",
+        "en": "IT Operations Specialist"
+      },
+      "org": {
+        "ar": "اللجنة المحلية المنظمة لكأس آسيا السعودية 2027",
+        "en": "Local Organising Committee, AFC Asian Cup Saudi Arabia 2027"
+      },
+      "focus": [
+        "it",
+        "cyber",
+        "software"
+      ],
+      "points": {
+        "ar": [
+          "إدارة ومراقبة أنظمة البطولة وضمان استمرارية الخدمة في الموقع.",
+          "العمل على قواعد البيانات (SQL) ودعم الفرق التشغيلية ميدانيًا."
+        ],
+        "en": [
+          "Administer and monitor tournament systems and keep on-site services running.",
+          "Work with SQL databases and support operational teams on the ground."
+        ]
+      },
+      "strength": 1,
+      "short": {
+        "ar": "كأس آسيا السعودية 2027",
+        "en": "AFC Asian Cup Saudi Arabia 2027"
+      }
+    },
+    {
+      "from": "2026-01",
+      "to": "2026-12",
+      "title": {
+        "ar": "أخصائي دعم وبنية تحتية تقنية",
+        "en": "IT Support & Infrastructure Specialist"
+      },
+      "org": {
+        "ar": "جهة حكومية (سرّي)",
+        "en": "Government entity (confidential)"
+      },
+      "focus": [
+        "it",
+        "cyber"
+      ],
+      "points": {
+        "ar": [
+          "دعم الموظفين في بيئة شبكية معزولة بإجراءات أمنية صارمة لكل تغيير.",
+          "بناء خوادم Windows جديدة، وإدارة Active Directory وGroup Policy.",
+          "تركيب الأجهزة ونقلها وإصلاح أعطالها، وتفعيل اتصالات الشبكة وصيانة الهواتف."
+        ],
+        "en": [
+          "Supported staff in an isolated network where every change followed strict security procedures.",
+          "Built new Windows servers and managed Active Directory and Group Policy.",
+          "Installed, moved and repaired PCs, set up network connections and maintained phones."
+        ]
+      },
+      "strength": 2,
+      "short": {
+        "ar": "جهة حكومية",
+        "en": "Government entity"
+      }
+    },
+    {
+      "from": "2026-11",
+      "to": null,
+      "title": {
+        "ar": "الدعم الفني لبرنامج «تمكين»",
+        "en": "IT Help Desk, Tamkeen program"
+      },
+      "org": {
+        "ar": "نادي الأمن السيبراني، جامعة الملك سعود",
+        "en": "Cyber Security Club, King Saud University"
+      },
+      "focus": [
+        "it",
+        "cyber"
+      ],
+      "points": {
+        "ar": [
+          "مسؤول الدعم الفني كاملًا لمعسكر التحضير لشهادة CompTIA Network+‎: الشبكة والأجهزة والأدوات."
+        ],
+        "en": [
+          "Ran the full help desk for the CompTIA Network+ bootcamp: network, devices and lab tools."
+        ]
+      },
+      "strength": 6,
+      "short": {
+        "ar": "برنامج تمكين",
+        "en": "Tamkeen program"
+      },
+      "moments": [
+        "tamkeen"
+      ]
+    },
+    {
+      "from": "2026-09",
+      "to": null,
+      "title": {
+        "ar": "عضو فريق المشاريع التقنية (تدريب)",
+        "en": "Technology Projects Team Member (training)"
+      },
+      "org": {
+        "ar": "شركة علم",
+        "en": "Elm"
+      },
+      "focus": [
+        "software",
+        "ai"
+      ],
+      "points": {
+        "ar": [
+          "مشاريع في الحوسبة السحابية والعوالم الافتراضية والتوائم الرقمية وتحليل الأعمال."
+        ],
+        "en": [
+          "Projects in cloud computing, virtual worlds, digital twins and business analysis."
+        ]
+      },
+      "strength": 5,
+      "short": {
+        "ar": "شركة علم",
+        "en": "Elm"
+      }
+    },
+    {
+      "from": "2026-01",
+      "to": "2026-05",
+      "title": {
+        "ar": "متدرب دعم فني، مكتب الخدمة",
+        "en": "IT Support Trainee, Service Desk"
+      },
+      "org": {
+        "ar": "سايت SITE",
+        "en": "SITE"
+      },
+      "focus": [
+        "it",
+        "cyber"
+      ],
+      "points": {
+        "ar": [
+          "مراقبة الأنظمة وعمليات تقنية المعلومات المؤسسية وإدارة البنية التحتية."
+        ],
+        "en": [
+          "Systems monitoring, enterprise IT operations and infrastructure management."
+        ]
+      },
+      "strength": 4,
+      "short": {
+        "ar": "سايت SITE",
+        "en": "SITE"
+      }
+    }
+  ],
+  "education": [
+    {
+      "from": "2026-06",
+      "to": null,
+      "title": {
+        "ar": "هندسة البرمجيات",
+        "en": "Software Engineering"
+      },
+      "org": {
+        "ar": "جامعة الملك سعود",
+        "en": "King Saud University"
+      }
+    },
+    {
+      "from": "2026-12",
+      "to": null,
+      "title": {
+        "ar": "برنامج التخصص في الأمن السيبراني",
+        "en": "Cybersecurity Specialization Program"
+      },
+      "org": {
+        "ar": "أكاديمية كاوست، عبر منصة سايت",
+        "en": "KAUST Academy, delivered through SITE"
+      }
+    },
+    {
+      "from": "2021-01",
+      "to": "2023-06",
+      "title": {
+        "ar": "دبلوم شبكات الحاسب",
+        "en": "Diploma, Computer Networks"
+      },
+      "org": {
+        "ar": "المؤسسة العامة للتدريب التقني والمهني",
+        "en": "Technical and Vocational Training Corporation"
+      }
+    }
+  ],
+  "skills": [
+    {
+      "id": "ai",
+      "name": {
+        "ar": "الذكاء الاصطناعي والبيانات",
+        "en": "AI and data"
+      },
+      "items": [
+        "Python",
+        "Generative AI",
+        "LLMs",
+        "RAG",
+        "AI Agents",
+        "Prompt Engineering",
+        "Data Engineering",
+        "SQL"
+      ]
+    },
+    {
+      "id": "cyber",
+      "name": {
+        "ar": "الأمن السيبراني",
+        "en": "Cybersecurity"
+      },
+      "items": [
+        "SOC",
+        "SIEM",
+        "Incident Response",
+        "Network Security",
+        "Firewalls",
+        "IDS/IPS",
+        "Threat Intelligence"
+      ]
+    },
+    {
+      "id": "it",
+      "name": {
+        "ar": "البنية التحتية والدعم",
+        "en": "Infrastructure and support"
+      },
+      "items": [
+        "Windows Server",
+        "Active Directory",
+        "Group Policy",
+        "Linux",
+        "Cisco Networking",
+        "Service Desk",
+        "ITIL 4",
+        "Google Cloud"
+      ]
+    },
+    {
+      "id": "software",
+      "name": {
+        "ar": "البرمجيات والمنتجات",
+        "en": "Software and product"
+      },
+      "items": [
+        "Web Development",
+        "FastAPI",
+        "Oracle Database",
+        "Firebase",
+        "Blender",
+        "MVP Building"
+      ]
+    }
+  ],
+  "languages": {
+    "ar": "العربية (اللغة الأم)، الإنجليزية (متقدم)",
+    "en": "Arabic (native), English (proficient)"
+  },
+  "proCerts": [
+    "CompTIA A+",
+    "CCNA",
+    "ITIL 4 Foundation",
+    "Oracle Database Administration Specialist"
+  ],
+  "certsTotal": 42,
+  "certs": [
+    {
+      "date": "2026-12",
+      "cat": "ai",
+      "name": {
+        "ar": "تطوير حلول الذكاء الاصطناعي التوليدي (شهادة اجتياز)",
+        "en": "Developing Generative AI Solutions (achievement)"
+      },
+      "org": {
+        "ar": "أكاديمية سدايا",
+        "en": "SDAIA Academy"
+      },
+      "id": "SA26-004H7",
+      "image": "sdaia-genai.webp"
+    },
+    {
+      "date": "2026-11",
+      "cat": "cyber",
+      "name": {
+        "ar": "التحقيق الجنائي الرقمي المتقدم والجرائم السيبرانية العابرة للحدود",
+        "en": "Advanced Digital Forensics and Cross-Border Cybercrime"
+      },
+      "org": {
+        "ar": "أكاديمية طويق",
+        "en": "Tuwaiq Academy"
+      }
+    },
+    {
+      "date": "2026-11",
+      "cat": "other",
+      "name": {
+        "ar": "لقاء تحليل الأعمال، برنامج جسور",
+        "en": "Business Analysis Session, Jusoor Program"
+      },
+      "org": {
+        "ar": "شركة علم",
+        "en": "Elm"
+      }
+    },
+    {
+      "date": "2026-11",
+      "cat": "other",
+      "name": {
+        "ar": "برنامج «خطوة» للإرشاد المهني وتطوير الهوية المهنية",
+        "en": "Khutwa Program for Career Guidance"
+      },
+      "org": {
+        "ar": "جامعة الملك سعود",
+        "en": "King Saud University"
+      },
+      "moments": [
+        "khutwa"
+      ]
+    },
+    {
+      "date": "2026-10",
+      "cat": "ai",
+      "name": {
+        "ar": "هندسة البيانات الحديثة لأنظمة الذكاء الاصطناعي",
+        "en": "Modern Data Engineering for AI Systems"
+      },
+      "org": {
+        "ar": "سدايا",
+        "en": "SDAIA"
+      },
+      "id": "SA26-001WA",
+      "image": "sdaia-data.webp"
+    },
+    {
+      "date": "2026-10",
+      "cat": "ai",
+      "name": {
+        "ar": "هاكاثون الابتكار الصحي الرقمي «هيلثون»",
+        "en": "Healthon, Digital Health Innovation Hackathon"
+      },
+      "org": {
+        "ar": "المدينة الطبية الجامعية",
+        "en": "KSU Medical City"
+      },
+      "image": "healthon.webp"
+    },
+    {
+      "date": "2026-10",
+      "cat": "cloud",
+      "name": {
+        "ar": "مقدمة في هندسة البيانات على Google Cloud (20 ساعة)",
+        "en": "Introduction to Data Engineering on Google Cloud (20 hrs)"
+      },
+      "org": {
+        "ar": "أكاديمية طويق",
+        "en": "Tuwaiq Academy"
+      },
+      "id": "lM1EkQV",
+      "moments": [
+        "gcloud"
+      ]
+    },
+    {
+      "date": "2026-10",
+      "cat": "cloud",
+      "name": {
+        "ar": "Unreal Engine: من العوالم الافتراضية إلى التوائم الرقمية",
+        "en": "Unreal Engine: From Virtual Worlds to Digital Twins"
+      },
+      "org": {
+        "ar": "شركة علم",
+        "en": "Elm"
+      }
+    },
+    {
+      "date": "2026-09",
+      "cat": "ai",
+      "name": {
+        "ar": "قائد الذكاء الاصطناعي التوليدي",
+        "en": "Generative AI Leader"
+      },
+      "org": {
+        "ar": "أكاديمية CNTXT",
+        "en": "CNTXT Academy"
+      }
+    },
+    {
+      "date": "2026-09",
+      "cat": "cloud",
+      "name": {
+        "ar": "مقدمة في الحوسبة السحابية",
+        "en": "Introduction to Cloud Computing"
+      },
+      "org": {
+        "ar": "شركة علم",
+        "en": "Elm"
+      }
+    },
+    {
+      "date": "2026-09",
+      "cat": "cyber",
+      "name": {
+        "ar": "جولة التوعية بالأمن السيبراني",
+        "en": "Cybersecurity Awareness Roadshow"
+      },
+      "org": {
+        "ar": "أكاديمية طويق",
+        "en": "Tuwaiq Academy"
+      },
+      "moments": [
+        "exabeam"
+      ]
+    },
+    {
+      "date": "2025-10",
+      "cat": "ai",
+      "name": {
+        "ar": "ورشة أكاديمية Gemini",
+        "en": "Gemini Academy Workshop"
+      },
+      "org": {
+        "ar": "Google وجامعة الملك سعود",
+        "en": "Google and King Saud University"
+      }
+    },
+    {
+      "date": "2025-07",
+      "cat": "ai",
+      "name": {
+        "ar": "البرنامج التأسيسي في الذكاء الاصطناعي (16 ساعة)",
+        "en": "Foundational Program in Artificial Intelligence (16 hrs)"
+      },
+      "org": {
+        "ar": "مركز «ذكاء» بجامعة الملك سعود",
+        "en": "Dhakaa Center, King Saud University"
+      }
+    },
+    {
+      "date": "2025-05",
+      "cat": "cyber",
+      "name": {
+        "ar": "دور المراجع الداخلي في الأمن السيبراني وحماية البيانات",
+        "en": "The Internal Auditor's Role in Cybersecurity"
+      },
+      "org": {
+        "ar": "الهيئة السعودية للمراجعين الداخليين",
+        "en": "Saudi Authority for Internal Auditors"
+      }
+    },
+    {
+      "date": "2022-11",
+      "cat": "cyber",
+      "name": {
+        "ar": "جلسة التوعية بالأمن السيبراني",
+        "en": "Cybersecurity Awareness Session"
+      },
+      "org": {
+        "ar": "أرامكو السعودية",
+        "en": "Saudi Aramco"
+      }
+    }
+  ],
+  "volunteer": {
+    "hours": 673,
     "title": {
-     "ar": "عضو لجنة الدعم اللوجستي",
-     "en": "Member, Logistics Committee"
+      "ar": "التطوع في جامعة الملك سعود منذ 2022",
+      "en": "Volunteering at King Saud University since 2022"
+    },
+    "signed": {
+      "ar": "بتوقيع عميد شؤون الطلاب، أ.د. علي بن كناخر الدلبحي",
+      "en": "Signed by the Dean of Student Affairs, Prof. Ali bin Kanakhir Aldalbahi"
+    },
+    "letters": [
+      {
+        "image": "dean-s1.webp",
+        "term": {
+          "ar": "الفصل الأول 1447هـ",
+          "en": "First term, 1447 AH"
+        },
+        "title": {
+          "ar": "مساهمة فعّالة في البرامج والمبادرات",
+          "en": "Active contributor to programs and initiatives"
+        },
+        "text": {
+          "ar": "شكر وتقدير على جهد متميز في البرامج والمبادرات التطوعية.",
+          "en": "Appreciation for distinguished work in volunteer programs and initiatives."
+        }
+      },
+      {
+        "image": "dean-s2.webp",
+        "term": {
+          "ar": "الفصل الثاني 1447هـ",
+          "en": "Second term, 1447 AH"
+        },
+        "title": {
+          "ar": "نائب لجنة التصوير والتسويق",
+          "en": "Deputy, Photography and Marketing Committee"
+        },
+        "text": {
+          "ar": "شكر وتقدير على جهد متميز خلال الفصل.",
+          "en": "Appreciation for distinguished work during the term."
+        }
+      }
+    ],
+    "roles": [
+      {
+        "title": {
+          "ar": "عضو لجنة الدعم اللوجستي",
+          "en": "Member, Logistics Committee"
+        },
+        "org": {
+          "ar": "فريق إدارة الأنشطة الطلابية",
+          "en": "Student Activities Administration"
+        },
+        "note": {
+          "ar": "40 ساعة، رجب 1447 إلى محرم 1448",
+          "en": "40 hours, Rajab 1447 to Muharram 1448"
+        }
+      },
+      {
+        "title": {
+          "ar": "منظّم في نهائيات WTA للتنس",
+          "en": "Organiser, WTA Finals"
+        },
+        "org": {
+          "ar": "مع وزارة الرياضة",
+          "en": "With the Ministry of Sport"
+        },
+        "note": {
+          "ar": "55 ساعة",
+          "en": "55 hours"
+        }
+      }
+    ],
+    "clubs": [
+      {
+        "id": "unit",
+        "bg": "#0077AC",
+        "bg2": "#0088C2",
+        "ink": "#FFFFFF",
+        "year": "2022",
+        "name": {
+          "ar": "وحدة العمل التطوعي",
+          "en": "Volunteer Work Unit"
+        },
+        "before": {
+          "ar": "عضو لجنة التنظيم",
+          "en": "Organising Committee member"
+        },
+        "role": {
+          "ar": "نائب لجنة التصوير والتسويق",
+          "en": "Deputy, Photography and Marketing Committee"
+        },
+        "text": {
+          "ar": "هنا بدأت التطوع في الجامعة. دخلت عضوًا في التنظيم، ثم انتقلت إلى التصوير نائبًا للجنة.",
+          "en": "I started here in the organising committee, then moved to photography as deputy."
+        },
+        "facts": [
+          [
+            "469",
+            {
+              "ar": "ساعة تطوعية",
+              "en": "hours"
+            }
+          ],
+          [
+            "26",
+            {
+              "ar": "فرصة تطوعية",
+              "en": "opportunities"
+            }
+          ]
+        ],
+        "award": {
+          "ar": "العضو المتميز لشهر يناير",
+          "en": "Outstanding member, January"
+        }
+      },
+      {
+        "id": "marsam",
+        "bg": "#FFFFFF",
+        "bg2": "#FFFFFF",
+        "ink": "#2B2728",
+        "year": "2023",
+        "name": {
+          "ar": "نادي المرسم",
+          "en": "Drawing Club"
+        },
+        "role": {
+          "ar": "نائب لجنة التنظيم",
+          "en": "Deputy, Organising Committee"
+        },
+        "text": {
+          "ar": "تنظيم أنشطة النادي الفنية. وعدت إليه في الفصل الأول من 2025 عضوًا في لجنة الدعم اللوجستي.",
+          "en": "Organising the club’s art activities. I came back in the first term of 2025 as a member of the logistics committee."
+        }
+      },
+      {
+        "id": "dsa",
+        "bg": "#FFC83D",
+        "bg2": "#FFDC85",
+        "ink": "#0B2A3C",
+        "year": "⁦2023 – 2024⁩",
+        "name": {
+          "ar": "الأنشطة الطلابية",
+          "en": "Student Activities"
+        },
+        "before": {
+          "ar": "عضو تنظيم في 2023",
+          "en": "Organising team, 2023"
+        },
+        "role": {
+          "ar": "مصور في 2024",
+          "en": "Photographer, 2024"
+        },
+        "text": {
+          "ar": "بدأت معهم في التنظيم، ثم انتقلت خلف الكاميرا أصور برامجهم.",
+          "en": "I started on the organising team, then moved behind the camera to photograph their programs."
+        },
+        "shot": {
+          "title": {
+            "ar": "اليوم العالمي للطلبة الدوليين",
+            "en": "International Students’ Day"
+          },
+          "text": {
+            "ar": "من أهم البرامج التي صورتها.",
+            "en": "One of the main programs I photographed."
+          }
+        }
+      },
+      {
+        "id": "spp",
+        "bg": "#0A2A66",
+        "bg2": "#0D4187",
+        "ink": "#FFFFFF",
+        "name": {
+          "ar": "برنامج الشراكة الطلابية",
+          "en": "Student Partnership Program"
+        },
+        "role": {
+          "ar": "عضو تنظيم",
+          "en": "Organising Team Member"
+        },
+        "text": {
+          "ar": "في البرنامج منذ 2023 وحتى الآن، ومن مشاركاتي معرض «لا إله إلا الله».",
+          "en": "With the program since 2023. My work includes the “La ilaha illa Allah” exhibition."
+        },
+        "year": {
+          "ar": "2023 – الآن",
+          "en": "2023 – present"
+        }
+      },
+      {
+        "id": "econ",
+        "bg": "#022F2C",
+        "bg2": "#04453F",
+        "ink": "#FFFFFF",
+        "year": "2024",
+        "name": {
+          "ar": "نادي الاقتصاد",
+          "en": "Economic Club"
+        },
+        "role": {
+          "ar": "عضو لجنة الابتكار",
+          "en": "Member, Innovation Committee"
+        },
+        "text": {
+          "ar": "انضممت نهاية 2024، وبنيت الموقع الإلكتروني للنادي عند إطلاقه أول مرة.",
+          "en": "I joined in late 2024 and built the club’s website for its first launch."
+        }
+      },
+      {
+        "id": "risalah",
+        "bg": "#152852",
+        "bg2": "#1D3872",
+        "ink": "#FFFFFF",
+        "year": "2025",
+        "name": {
+          "ar": "رسالة الجامعة",
+          "en": "Risalat Al-Jameah"
+        },
+        "role": {
+          "ar": "قائد العلاقات",
+          "en": "Relations Lead"
+        },
+        "text": {
+          "ar": "قيادة علاقات الفريق، وإلقاء الخطابات.",
+          "en": "Leading the team’s relations and giving speeches."
+        },
+        "award": {
+          "ar": "وسام العضو المميز، سبتمبر 2025",
+          "en": "Distinguished Member award, September 2025"
+        },
+        "tk": {
+          "title": {
+            "ar": "حساب رسالة الجامعة في تيك توك",
+            "en": "Risalat Al-Jameah on TikTok"
+          },
+          "text": {
+            "ar": "صورت محتوى الحساب، وتوليت إدارته بالكامل.",
+            "en": "I filmed the content and ran the account end to end."
+          }
+        }
+      },
+      {
+        "id": "mutanffas",
+        "bg": "#C9291C",
+        "bg2": "#E9573F",
+        "ink": "#FFFFFF",
+        "year": "2026",
+        "name": {
+          "ar": "مبادرة متنفس",
+          "en": "Mutanffas Initiative"
+        },
+        "role": {
+          "ar": "نائب اللجنة الإعلامية",
+          "en": "Deputy, Media Committee"
+        },
+        "text": {
+          "ar": "مبادرة رياضية ضمن برنامج الشراكة الطلابية، تعزز الجانب الرياضي لدى طلاب الجامعة.",
+          "en": "A sports initiative within the Student Partnership Program that promotes sport among students."
+        },
+        "cast": {
+          "title": {
+            "ar": "البودكاست الرياضي لمتنفس",
+            "en": "The Mutanffas sports podcast"
+          },
+          "text": {
+            "ar": "شاركت في إعداده وتصميمه. نستضيف أسماء معروفة من الرياضات الإلكترونية والرياضات العامة ونجري معهم اللقاءات.",
+            "en": "I took part in preparing and designing it. We hosted well-known names from esports and sport for interviews."
+          }
+        }
+      }
+    ]
+  },
+  "news": [
+    {
+      "date": "2026-12-30",
+      "text": {
+        "ar": "المركز الرابع في تحدي طويق السيبراني.",
+        "en": "Fourth place in the Tuwaiq Cyber Challenge."
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "text": {
+        "ar": "اجتياز برنامج تطوير حلول الذكاء الاصطناعي التوليدي من أكاديمية سدايا.",
+        "en": "Passed SDAIA Academy's Developing Generative AI Solutions program."
+      }
+    },
+    {
+      "date": "2026-12",
+      "text": {
+        "ar": "قبول تبيان في المعرض السعودي الخليجي للاختراعات 2027.",
+        "en": "Tibyan accepted into the Saudi Gulf Inventions Exhibition 2027."
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "text": {
+        "ar": "القبول في برنامج التخصص في الأمن السيبراني من أكاديمية كاوست.",
+        "en": "Accepted into KAUST Academy's Cybersecurity Specialization Program."
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "text": {
+        "ar": "التأهل لبرمجان التأمين 2026 من هيئة التأمين.",
+        "en": "Qualified for the Insurance Authority's 2026 hackathon."
+      }
+    }
+  ],
+  "repos": [
+    "miras",
+    "misnad",
+    "darb-fares-assistant",
+    "SDAIA-GenAl-Project"
+  ],
+  "repoNotes": {
+    "miras": {
+      "ar": "نظام إدارة شكاوى المستفيدين، نسخة تجريبية تعمل في المتصفح",
+      "en": "Complaints management system, demo running in the browser"
+    },
+    "misnad": {
+      "ar": "محرك اكتتاب ونموذج أولي لبرمجان التأمين 2026",
+      "en": "Underwriting engine prototype, Insurance Hackathon 2026"
+    },
+    "darb-fares-assistant": {
+      "ar": "مساعد أجرة واسترداد: RAG ووكيل وقرار بالكود",
+      "en": "Fares and refunds assistant: RAG, agent and coded decisions"
+    },
+    "SDAIA-GenAl-Project": {
+      "ar": "مختبر RAG بـ LangChain من أكاديمية سدايا",
+      "en": "LangChain RAG lab from SDAIA Academy"
+    }
+  },
+  "voices": {
+    "api": "https://script.google.com/macros/s/AKfycbw5SV_dx9vJz5cild0pwA65MZQLO5h_I-ZWvmhli6fmte2PhDZXJfmgDYcGEOSzYMSV/exec"
+  },
+  "awards": [
+    {
+      "big": {
+        "ar": "أفضل 125",
+        "en": "Top 125"
+      },
+      "line": {
+        "ar": "من أكثر من 80,000 متقدم، بمشروع نَدى",
+        "en": "of 80,000+ applicants, with Nada"
+      },
+      "org": {
+        "ar": "الهاكاثون الهندسي IECE 2026، الهيئة السعودية للمهندسين",
+        "en": "IECE 2026 Engineering Hackathon, Saudi Council of Engineers"
+      },
+      "date": "2026-10",
+      "project": "nada",
+      "bg": "#F2B632",
+      "ink": "#1B1404"
+    },
+    {
+      "big": {
+        "ar": "متأهل للنهائيات",
+        "en": "Finalist"
+      },
+      "line": {
+        "ar": "معرض ومسابقة «سيف» للأمن والابتكار، بمشروع ظِلّ",
+        "en": "SAIF, the Security and Innovation Fair, with Zill"
+      },
+      "org": {
+        "ar": "الرياض",
+        "en": "Riyadh"
+      },
+      "date": "2026-11",
+      "project": "zill",
+      "bg": "#FFFFFF",
+      "ink": "#151013"
+    },
+    {
+      "big": {
+        "ar": "شكر وتقدير",
+        "en": "Certificate of Appreciation"
+      },
+      "line": {
+        "ar": "عن الإسهام في حلول هاكاثون الابتكار الرقمي",
+        "en": "For contributing solutions at the Digital Innovation Hackathon"
+      },
+      "org": {
+        "ar": "وزارة الحرس الوطني",
+        "en": "Ministry of National Guard"
+      },
+      "date": "2026-09",
+      "image": "guard-thanks.webp",
+      "bg": "#0077AC",
+      "ink": "#FFFFFF"
+    },
+    {
+      "big": {
+        "ar": "وسام العضو المميز",
+        "en": "Distinguished Member medal"
+      },
+      "line": {
+        "ar": "عن شهر سبتمبر",
+        "en": "For the month of September"
+      },
+      "org": {
+        "ar": "فريق رسالة الجامعة",
+        "en": "Risalat Al-Jameah team"
+      },
+      "date": "2025-09",
+      "bg": "#F0536B",
+      "ink": "#24040B"
+    },
+    {
+      "big": {
+        "ar": "العضو المتميز",
+        "en": "Outstanding Member"
+      },
+      "line": {
+        "ar": "عن شهر يناير",
+        "en": "For the month of January"
+      },
+      "org": {
+        "ar": "وحدة العمل التطوعي، جامعة الملك سعود",
+        "en": "Volunteer Work Unit, King Saud University"
+      },
+      "bg": "#F0E2C8",
+      "ink": "#151013"
+    },
+    {
+      "big": {
+        "ar": "تقدير العميد",
+        "en": "Dean’s appreciation"
+      },
+      "line": {
+        "ar": "شهادتا شكر وتقدير عن الفصلين الأول والثاني 1447هـ",
+        "en": "Two certificates of appreciation, for both terms of 1447 AH"
+      },
+      "org": {
+        "ar": "عمادة شؤون الطلاب، جامعة الملك سعود",
+        "en": "Deanship of Student Affairs, King Saud University"
+      },
+      "image": "dean-s1.webp",
+      "bg": "#8E0F27",
+      "ink": "#FFFFFF"
+    }
+  ],
+  "hackathons": [
+    {
+      "id": "tuwaiq",
+      "name": {
+        "ar": "تحدي طويق السيبراني",
+        "en": "Tuwaiq Cyber Challenge"
+      },
+      "date": "2026-12",
+      "bg": "#FFFFFF",
+      "ink": "#151013"
+    },
+    {
+      "id": "ia",
+      "name": {
+        "ar": "برمجان التأمين 2026",
+        "en": "Insurance Hackathon 2026"
+      },
+      "date": "2026-12",
+      "project": "misnad",
+      "bg": "#FFFFFF",
+      "ink": "#151013"
+    },
+    {
+      "id": "athar",
+      "name": {
+        "ar": "مختبر الأثر",
+        "en": "Athar Lab"
+      },
+      "date": "2026-11",
+      "project": "mirsah",
+      "albums": [
+        "athar"
+      ],
+      "bg": "#01463A",
+      "ink": "#FFFFFF"
+    },
+    {
+      "id": "saif",
+      "name": {
+        "ar": "سيف، معرض الأمن والابتكار",
+        "en": "SAIF, Security and Innovation Fair"
+      },
+      "date": "2026-11",
+      "project": "zill",
+      "bg": "#1D4036",
+      "ink": "#FFFFFF"
+    },
+    {
+      "id": "ei",
+      "name": {
+        "ar": "هاكاثون بناء أنظمة الذكاء الاصطناعي",
+        "en": "AI Systems Building Hackathon"
+      },
+      "date": "2026-11",
+      "project": "tibyan",
+      "albums": [
+        "ksuai"
+      ],
+      "bg": "#FFFFFF",
+      "ink": "#151013"
+    },
+    {
+      "id": "elm",
+      "name": {
+        "ar": "نادي علم الطلابي",
+        "en": "Elm Student Club"
+      },
+      "date": "2026-11",
+      "project": "mawrid",
+      "albums": [
+        "elm"
+      ],
+      "bg": "#FFFFFF",
+      "ink": "#151013"
+    },
+    {
+      "id": "iece",
+      "name": {
+        "ar": "الهاكاثون الهندسي IECE 2026",
+        "en": "IECE 2026 Engineering Hackathon"
+      },
+      "date": "2026-10",
+      "project": "nada",
+      "bg": "#14122B",
+      "ink": "#FFFFFF"
+    },
+    {
+      "id": "healthon",
+      "name": {
+        "ar": "هيلثون 2026",
+        "en": "Healthon 2026"
+      },
+      "date": "2026-10",
+      "project": "tibyan",
+      "albums": [
+        "healthon"
+      ],
+      "bg": "#FFFFFF",
+      "ink": "#151013"
+    },
+    {
+      "id": "guard",
+      "name": {
+        "ar": "هاكاثون الحرس الوطني",
+        "en": "National Guard Hackathon"
+      },
+      "date": "2026-09",
+      "project": "najat",
+      "albums": [
+        "guard"
+      ],
+      "bg": "#FFFFFF",
+      "ink": "#151013"
+    },
+    {
+      "id": "absher",
+      "name": {
+        "ar": "تحدي أبشر",
+        "en": "Absherthon"
+      },
+      "date": "2023-03",
+      "project": "momen",
+      "bg": "#FFFFFF",
+      "ink": "#151013"
+    }
+  ],
+  "albums": {
+    "athar": {
+      "title": {
+        "ar": "مرساة في مختبر الأثر",
+        "en": "Mirsah at Athar Lab"
+      },
+      "photos": [
+        [
+          "m-athar-1",
+          684,
+          911,
+          "عرض مرساة على المسرح",
+          "Pitching Mirsah on stage"
+        ],
+        [
+          "m-athar-2",
+          1323,
+          744,
+          "الفريق يوم العرض الختامي",
+          "The team on final pitch day"
+        ],
+        [
+          "m-athar-3",
+          480,
+          853,
+          "واجهة مختبر الأثر",
+          "The Athar Lab welcome wall"
+        ],
+        [
+          "m-athar-4",
+          513,
+          911,
+          "القاعة في اليوم الأول",
+          "The hall on day one"
+        ]
+      ]
+    },
+    "ksuai": {
+      "title": {
+        "ar": "المركز الثاني، هاكاثون البناء",
+        "en": "Second place, AI Systems Building Hackathon"
+      },
+      "photos": [
+        [
+          "m-ksuai-1",
+          1280,
+          720,
+          "لحظة التتويج بالمركز الثاني",
+          "Receiving second place"
+        ],
+        [
+          "m-ksuai-2",
+          1280,
+          720,
+          "فريق تبيان مع الجائزة",
+          "The Tibyan team with the prize"
+        ],
+        [
+          "m-ksuai-3",
+          513,
+          911,
+          "بعد التتويج",
+          "Right after the ceremony"
+        ],
+        [
+          "m-ksuai-4",
+          487,
+          866,
+          "من مقر الهاكاثون",
+          "Inside the venue"
+        ]
+      ]
+    },
+    "healthon": {
+      "title": {
+        "ar": "تبيان في هيلثون 2026",
+        "en": "Tibyan at Healthon 2026"
+      },
+      "photos": [
+        [
+          "m-healthon-1",
+          480,
+          640,
+          "فريق تبيان في ختام هيلثون",
+          "The Tibyan team at the Healthon finale"
+        ],
+        [
+          "m-healthon-2",
+          480,
+          853,
+          "أمام شعار هيلثون",
+          "By the Healthon sign"
+        ],
+        [
+          "m-healthon-3",
+          480,
+          853,
+          "بهو جامعة الملك سعود",
+          "The main hall at King Saud University"
+        ],
+        [
+          "m-healthon-4",
+          480,
+          853,
+          "في مقر الهاكاثون",
+          "At the venue"
+        ]
+      ]
+    },
+    "guard": {
+      "title": {
+        "ar": "نجاة في هاكاثون الحرس الوطني",
+        "en": "Najat at the National Guard Hackathon"
+      },
+      "photos": [
+        [
+          "m-guard-1",
+          1280,
+          720,
+          "التتويج بالمركز الثالث",
+          "Third place on stage"
+        ],
+        [
+          "m-guard-2",
+          1280,
+          720,
+          "فريق نجاة مع الجائزة",
+          "The Najat team with the award"
+        ],
+        [
+          "m-guard-3",
+          480,
+          853,
+          "المركز الثالث في مسار الأنظمة الذكية",
+          "Third place, smart systems track"
+        ],
+        [
+          "m-guard-4",
+          480,
+          853,
+          "الحفل الختامي",
+          "The closing ceremony"
+        ],
+        [
+          "m-guard-5",
+          684,
+          911,
+          "على مسرح الحفل",
+          "On the ceremony stage"
+        ]
+      ]
+    },
+    "elm": {
+      "title": {
+        "ar": "مَورد مع نادي علم",
+        "en": "Mawrid with the Elm student club"
+      },
+      "photos": [
+        [
+          "m-elm-1",
+          927,
+          744,
+          "لقاء تحليل الأعمال في علم",
+          "Business analysis session at Elm"
+        ],
+        [
+          "m-elm-2",
+          384,
+          744,
+          "مقر شركة علم",
+          "Elm headquarters"
+        ]
+      ]
+    },
+    "tamkeen": {
+      "title": {
+        "ar": "برنامج تمكين",
+        "en": "Tamkeen program"
+      },
+      "photos": [
+        [
+          "m-tamkeen-1",
+          1280,
+          720,
+          "فريق العمل في ختام البرنامج",
+          "The crew at the closing"
+        ],
+        [
+          "m-tamkeen-2",
+          1280,
+          718,
+          "تعريف البرنامج",
+          "Program introduction"
+        ],
+        [
+          "m-tamkeen-3",
+          1280,
+          718,
+          "من جلسات المعسكر",
+          "A bootcamp session"
+        ],
+        [
+          "m-tamkeen-4",
+          455,
+          810,
+          "شاشة تمكين",
+          "The Tamkeen screen"
+        ],
+        [
+          "m-tamkeen-5",
+          455,
+          810,
+          "قاعة البرنامج",
+          "The program space"
+        ],
+        [
+          "m-tamkeen-6",
+          1280,
+          720,
+          "مقر «شارك»",
+          "The Sharik venue"
+        ]
+      ]
+    },
+    "khutwa": {
+      "title": {
+        "ar": "برنامج خطوة",
+        "en": "Khutwa program"
+      },
+      "photos": [
+        [
+          "m-khutwa-1",
+          392,
+          697,
+          "الحفل الختامي",
+          "The closing ceremony"
+        ],
+        [
+          "m-khutwa-2",
+          1280,
+          720,
+          "شاشة الحفل الختامي",
+          "On screen at the closing"
+        ],
+        [
+          "m-khutwa-3",
+          392,
+          697,
+          "محطات البرنامج",
+          "The program stops"
+        ],
+        [
+          "m-khutwa-4",
+          480,
+          640,
+          "كتيّب البرنامج",
+          "The program booklet"
+        ],
+        [
+          "m-khutwa-5",
+          1280,
+          720,
+          "من مقر البرنامج",
+          "At the venue"
+        ]
+      ]
+    },
+    "leap": {
+      "title": {
+        "ar": "LEAP 2026",
+        "en": "LEAP 2026"
+      },
+      "photos": [
+        [
+          "m-leap-1",
+          800,
+          450,
+          "مدخل المؤتمر",
+          "The conference entrance"
+        ],
+        [
+          "m-leap-2",
+          480,
+          640,
+          "جناح stc",
+          "The stc booth"
+        ],
+        [
+          "m-leap-3",
+          480,
+          853,
+          "من أروقة المعرض",
+          "On the exhibition floor"
+        ]
+      ]
+    },
+    "history": {
+      "title": {
+        "ar": "مؤتمر حوار الأمن والتاريخ",
+        "en": "Security and History Dialogue Conference"
+      },
+      "photos": [
+        [
+          "m-history-1",
+          480,
+          853,
+          "في المؤتمر",
+          "At the conference"
+        ],
+        [
+          "m-history-2",
+          480,
+          853,
+          "مسار الأمن والتاريخ",
+          "The security and history wall"
+        ],
+        [
+          "m-history-3",
+          480,
+          853,
+          "مدخل المؤتمر",
+          "The entrance"
+        ]
+      ]
+    },
+    "icdr": {
+      "title": {
+        "ar": "المؤتمر الدولي للإعاقة والتأهيل",
+        "en": "International Conference on Disability and Rehabilitation"
+      },
+      "photos": [
+        [
+          "m-icdr-1",
+          480,
+          853,
+          "مع المدرب ياسر الحزيمي",
+          "With trainer Yasser Al-Huzaimi"
+        ],
+        [
+          "m-icdr-2",
+          480,
+          853,
+          "البهو خلال المؤتمر",
+          "The hall during the conference"
+        ],
+        [
+          "m-icdr-3",
+          1280,
+          720,
+          "المنصة الرئيسية",
+          "The main stage"
+        ],
+        [
+          "m-icdr-4",
+          480,
+          853,
+          "من أجنحة المؤتمر",
+          "One of the exhibits"
+        ]
+      ]
+    },
+    "gcloud": {
+      "title": {
+        "ar": "معسكر Google Cloud في طويق",
+        "en": "Google Cloud bootcamp at Tuwaiq"
+      },
+      "photos": [
+        [
+          "m-gcloud-1",
+          480,
+          844,
+          "أكاديمية طويق",
+          "Tuwaiq Academy"
+        ],
+        [
+          "m-gcloud-2",
+          480,
+          853,
+          "أثناء التطبيق العملي",
+          "Hands-on session"
+        ],
+        [
+          "m-gcloud-3",
+          480,
+          853,
+          "مبنى الأكاديمية",
+          "The academy building"
+        ]
+      ]
+    },
+    "exabeam": {
+      "title": {
+        "ar": "جولة التوعية بالأمن السيبراني",
+        "en": "Cybersecurity Awareness Roadshow"
+      },
+      "photos": [
+        [
+          "m-exabeam-1",
+          1280,
+          720,
+          "مسار دخول سوق العمل",
+          "The path to getting hired"
+        ],
+        [
+          "m-exabeam-2",
+          780,
+          440,
+          "تحديات مراكز العمليات الأمنية",
+          "Top SOC challenges"
+        ],
+        [
+          "m-exabeam-3",
+          480,
+          853,
+          "افتتاح الورشة",
+          "The opening slide"
+        ]
+      ]
+    },
+    "law": {
+      "title": {
+        "ar": "يوم القانون بجامعة الملك سعود",
+        "en": "Law Day at King Saud University"
+      },
+      "photos": [
+        [
+          "m-law-1",
+          780,
+          440,
+          "البهو الرئيسي",
+          "The main hall"
+        ],
+        [
+          "m-law-2",
+          780,
+          440,
+          "مدخل الجامعة",
+          "The university entrance"
+        ],
+        [
+          "m-law-3",
+          392,
+          697,
+          "شاشة الفعالية",
+          "The event screen"
+        ]
+      ]
+    }
+  },
+  "events": [
+    "leap",
+    "history",
+    "icdr",
+    "tamkeen",
+    "khutwa",
+    "gcloud",
+    "exabeam",
+    "law"
+  ],
+  "gradProject": {
+    "name": {
+      "ar": "موقفي",
+      "en": "Mawqifi"
+    },
+    "line": {
+      "ar": "نظام لحجز المواقف من الجوال قبل الوصول، باشتراك شهري ثابت.",
+      "en": "A system for reserving a parking spot from your phone before you arrive, on a fixed monthly subscription."
     },
     "org": {
-     "ar": "فريق إدارة الأنشطة الطلابية",
-     "en": "Student Activities Administration"
+      "ar": "كلية الدراسات التطبيقية وخدمة المجتمع، ضمن فريق من 5 طلاب",
+      "en": "College of Applied Studies and Community Service, in a team of 5 students"
     },
-    "note": {
-     "ar": "40 ساعة، رجب 1447 إلى محرم 1448",
-     "en": "40 hours, Rajab 1447 to Muharram 1448"
-    }
-   },
-   {
-    "title": {
-     "ar": "منظّم في نهائيات WTA للتنس",
-     "en": "Organiser, WTA Finals"
-    },
-    "org": {
-     "ar": "مع وزارة الرياضة",
-     "en": "With the Ministry of Sport"
-    },
-    "note": {
-     "ar": "55 ساعة",
-     "en": "55 hours"
-    }
-   }
-  ],
-  "clubs": [
-   {
-    "id": "unit",
-    "bg": "#0077AC",
-    "bg2": "#0088C2",
-    "ink": "#FFFFFF",
-    "year": "2022",
-    "name": {
-     "ar": "وحدة العمل التطوعي",
-     "en": "Volunteer Work Unit"
-    },
-    "before": {
-     "ar": "عضو لجنة التنظيم",
-     "en": "Organising Committee member"
-    },
-    "role": {
-     "ar": "نائب لجنة التصوير والتسويق",
-     "en": "Deputy, Photography and Marketing Committee"
-    },
-    "text": {
-     "ar": "هنا بدأت التطوع في الجامعة. دخلت عضوًا في التنظيم، ثم انتقلت إلى التصوير نائبًا للجنة.",
-     "en": "I started here in the organising committee, then moved to photography as deputy."
-    },
-    "facts": [
-     [
-      "469",
+    "parts": [
       {
-       "ar": "ساعة تطوعية",
-       "en": "hours"
-      }
-     ],
-     [
-      "26",
+        "title": {
+          "ar": "مشروع تخرج 1",
+          "en": "Graduation Project 1"
+        },
+        "sub": {
+          "ar": "الدراسة والتصميم",
+          "en": "Study and design"
+        },
+        "points": {
+          "ar": [
+            "بدأنا من المشكلة: وقت يضيع في البحث عن موقف، وزحام وانتظار في أوقات الذروة.",
+            "قارنّا ثلاثة أنظمة قائمة: ParkWhiz وSpotHero وJustPark، واخترنا الاشتراك الشهري الثابت بدل الدفع مع كل حجز.",
+            "كتبنا 9 متطلبات وظيفية و9 غير وظيفية، ووزعناها على المشرف والعميل والنظام.",
+            "صممنا قاعدة بيانات من 7 جداول، ومخطط الأصناف، و3 مخططات نشاط: الدخول، والحجز، والاشتراك."
+          ],
+          "en": [
+            "Started from the problem: time lost hunting for a spot, with crowding and long waits at peak hours.",
+            "Compared three existing systems, ParkWhiz, SpotHero and JustPark, and chose a fixed monthly subscription over paying per booking.",
+            "Wrote 9 functional and 9 non-functional requirements across the admin, the customer and the system.",
+            "Designed a 7-table database, the class diagram and 3 activity diagrams: login, reservation and subscription."
+          ]
+        },
+        "stack": [
+          "Waterfall",
+          "UML",
+          "MySQL"
+        ]
+      },
       {
-       "ar": "فرصة تطوعية",
-       "en": "opportunities"
+        "title": {
+          "ar": "مشروع تخرج 2",
+          "en": "Graduation Project 2"
+        },
+        "sub": {
+          "ar": "التنفيذ",
+          "en": "Implementation"
+        },
+        "points": {
+          "ar": [
+            "بنينا النموذج الأولي للتطبيق: الترحيب، والتسجيل، والدخول، وخريطة الحجز، ورمز الدخول والخروج، والدفع.",
+            "قسمنا النظام إلى 7 أنظمة فرعية حول قاعدة بيانات مركزية: الموقع، والحجز، والجدولة، والتحقق، والإشعارات، والدفع، والملاحظات.",
+            "رتبناه على معمارية MVC ليسهل تطويره وصيانته.",
+            "وثّقنا الخطوات القادمة: مواقف بشحن كهربائي، وتوقع المواقف الشاغرة بالذكاء الاصطناعي."
+          ],
+          "en": [
+            "Built the app prototype: welcome, registration, login, the reservation map, entry and exit codes, and payment.",
+            "Split the system into 7 subsystems around a central database: location, booking, scheduling, verification, notifications, payment and feedback.",
+            "Structured it with the MVC architecture so it is easier to extend and maintain.",
+            "Documented what comes next: spots with EV charging, and predicting free spots with AI."
+          ]
+        },
+        "stack": [
+          "Prototyping",
+          "App Inventor",
+          "Java",
+          "SQL",
+          "Google Maps API"
+        ]
       }
-     ]
-    ],
-    "award": {
-     "ar": "العضو المتميز لشهر يناير",
-     "en": "Outstanding member, January"
-    }
-   },
-   {
-    "id": "marsam",
-    "bg": "#FFFFFF",
-    "bg2": "#FFFFFF",
-    "ink": "#2B2728",
-    "year": "2023",
-    "name": {
-     "ar": "نادي المرسم",
-     "en": "Drawing Club"
-    },
-    "role": {
-     "ar": "نائب لجنة التنظيم",
-     "en": "Deputy, Organising Committee"
-    },
-    "text": {
-     "ar": "تنظيم أنشطة النادي الفنية. وعدت إليه في الفصل الأول من 2025 عضوًا في لجنة الدعم اللوجستي.",
-     "en": "Organising the club’s art activities. I came back in the first term of 2025 as a member of the logistics committee."
-    }
-   },
-   {
-    "id": "dsa",
-    "bg": "#FFC83D",
-    "bg2": "#FFDC85",
-    "ink": "#0B2A3C",
-    "year": "⁦2023 – 2024⁩",
-    "name": {
-     "ar": "الأنشطة الطلابية",
-     "en": "Student Activities"
-    },
-    "before": {
-     "ar": "عضو تنظيم في 2023",
-     "en": "Organising team, 2023"
-    },
-    "role": {
-     "ar": "مصور في 2024",
-     "en": "Photographer, 2024"
-    },
-    "text": {
-     "ar": "بدأت معهم في التنظيم، ثم انتقلت خلف الكاميرا أصور برامجهم.",
-     "en": "I started on the organising team, then moved behind the camera to photograph their programs."
-    },
-    "shot": {
-     "title": {
-      "ar": "اليوم العالمي للطلبة الدوليين",
-      "en": "International Students’ Day"
-     },
-     "text": {
-      "ar": "من أهم البرامج التي صورتها.",
-      "en": "One of the main programs I photographed."
-     }
-    }
-   },
-   {
-    "id": "spp",
-    "bg": "#0A2A66",
-    "bg2": "#0D4187",
-    "ink": "#FFFFFF",
-    "name": {
-     "ar": "برنامج الشراكة الطلابية",
-     "en": "Student Partnership Program"
-    },
-    "role": {
-     "ar": "عضو تنظيم",
-     "en": "Organising Team Member"
-    },
-    "text": {
-     "ar": "في البرنامج منذ 2023 وحتى الآن، ومن مشاركاتي معرض «لا إله إلا الله».",
-     "en": "With the program since 2023. My work includes the “La ilaha illa Allah” exhibition."
-    },
-    "year": {
-     "ar": "2023 – الآن",
-     "en": "2023 – present"
-    }
-   },
-   {
-    "id": "econ",
-    "bg": "#022F2C",
-    "bg2": "#04453F",
-    "ink": "#FFFFFF",
-    "year": "2024",
-    "name": {
-     "ar": "نادي الاقتصاد",
-     "en": "Economic Club"
-    },
-    "role": {
-     "ar": "عضو لجنة الابتكار",
-     "en": "Member, Innovation Committee"
-    },
-    "text": {
-     "ar": "انضممت نهاية 2024، وبنيت الموقع الإلكتروني للنادي عند إطلاقه أول مرة.",
-     "en": "I joined in late 2024 and built the club’s website for its first launch."
-    }
-   },
-   {
-    "id": "risalah",
-    "bg": "#152852",
-    "bg2": "#1D3872",
-    "ink": "#FFFFFF",
-    "year": "2025",
-    "name": {
-     "ar": "رسالة الجامعة",
-     "en": "Risalat Al-Jameah"
-    },
-    "role": {
-     "ar": "قائد العلاقات",
-     "en": "Relations Lead"
-    },
-    "text": {
-     "ar": "قيادة علاقات الفريق، وإلقاء الخطابات.",
-     "en": "Leading the team’s relations and giving speeches."
-    },
-    "award": {
-     "ar": "وسام العضو المميز، سبتمبر 2025",
-     "en": "Distinguished Member award, September 2025"
-    },
-    "tk": {
-     "title": {
-      "ar": "حساب رسالة الجامعة في تيك توك",
-      "en": "Risalat Al-Jameah on TikTok"
-     },
-     "text": {
-      "ar": "صورت محتوى الحساب، وتوليت إدارته بالكامل.",
-      "en": "I filmed the content and ran the account end to end."
-     }
-    }
-   },
-   {
-    "id": "mutanffas",
-    "bg": "#C9291C",
-    "bg2": "#E9573F",
-    "ink": "#FFFFFF",
-    "year": "2026",
-    "name": {
-     "ar": "مبادرة متنفس",
-     "en": "Mutanffas Initiative"
-    },
-    "role": {
-     "ar": "نائب اللجنة الإعلامية",
-     "en": "Deputy, Media Committee"
-    },
-    "text": {
-     "ar": "مبادرة رياضية ضمن برنامج الشراكة الطلابية، تعزز الجانب الرياضي لدى طلاب الجامعة.",
-     "en": "A sports initiative within the Student Partnership Program that promotes sport among students."
-    },
-    "cast": {
-     "title": {
-      "ar": "البودكاست الرياضي لمتنفس",
-      "en": "The Mutanffas sports podcast"
-     },
-     "text": {
-      "ar": "شاركت في إعداده وتصميمه. نستضيف أسماء معروفة من الرياضات الإلكترونية والرياضات العامة ونجري معهم اللقاءات.",
-      "en": "I took part in preparing and designing it. We hosted well-known names from esports and sport for interviews."
-     }
-    }
-   }
-  ]
- },
- "news": [
-  {
-   "date": "2026-12-30",
-   "text": {
-    "ar": "المركز الرابع في تحدي طويق السيبراني.",
-    "en": "Fourth place in the Tuwaiq Cyber Challenge."
-   }
-  },
-  {
-   "date": "2026-12-28",
-   "text": {
-    "ar": "اجتياز برنامج تطوير حلول الذكاء الاصطناعي التوليدي من أكاديمية سدايا.",
-    "en": "Passed SDAIA Academy's Developing Generative AI Solutions program."
-   }
-  },
-  {
-   "date": "2026-12",
-   "text": {
-    "ar": "قبول تبيان في المعرض السعودي الخليجي للاختراعات 2027.",
-    "en": "Tibyan accepted into the Saudi Gulf Inventions Exhibition 2027."
-   }
-  },
-  {
-   "date": "2026-12-08",
-   "text": {
-    "ar": "القبول في برنامج التخصص في الأمن السيبراني من أكاديمية كاوست.",
-    "en": "Accepted into KAUST Academy's Cybersecurity Specialization Program."
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "text": {
-    "ar": "التأهل لبرمجان التأمين 2026 من هيئة التأمين.",
-    "en": "Qualified for the Insurance Authority's 2026 hackathon."
-   }
+    ]
   }
- ],
- "repos": [
-  "miras",
-  "misnad",
-  "darb-fares-assistant",
-  "SDAIA-GenAl-Project"
- ],
- "repoNotes": {
-  "miras": {
-   "ar": "نظام إدارة شكاوى المستفيدين، نسخة تجريبية تعمل في المتصفح",
-   "en": "Complaints management system, demo running in the browser"
-  },
-  "misnad": {
-   "ar": "محرك اكتتاب ونموذج أولي لبرمجان التأمين 2026",
-   "en": "Underwriting engine prototype, Insurance Hackathon 2026"
-  },
-  "darb-fares-assistant": {
-   "ar": "مساعد أجرة واسترداد: RAG ووكيل وقرار بالكود",
-   "en": "Fares and refunds assistant: RAG, agent and coded decisions"
-  },
-  "SDAIA-GenAl-Project": {
-   "ar": "مختبر RAG بـ LangChain من أكاديمية سدايا",
-   "en": "LangChain RAG lab from SDAIA Academy"
-  }
- },
- "voices": {
-  "api": "https://script.google.com/macros/s/AKfycbw5SV_dx9vJz5cild0pwA65MZQLO5h_I-ZWvmhli6fmte2PhDZXJfmgDYcGEOSzYMSV/exec"
- },
- "awards": [
-  {
-   "big": {
-    "ar": "أفضل 125",
-    "en": "Top 125"
-   },
-   "line": {
-    "ar": "من أكثر من 80,000 متقدم، بمشروع نَدى",
-    "en": "of 80,000+ applicants, with Nada"
-   },
-   "org": {
-    "ar": "الهاكاثون الهندسي IECE 2026، الهيئة السعودية للمهندسين",
-    "en": "IECE 2026 Engineering Hackathon, Saudi Council of Engineers"
-   },
-   "date": "2026-10",
-   "project": "nada",
-   "bg": "#F2B632",
-   "ink": "#1B1404"
-  },
-  {
-   "big": {
-    "ar": "متأهل للنهائيات",
-    "en": "Finalist"
-   },
-   "line": {
-    "ar": "معرض ومسابقة «سيف» للأمن والابتكار، بمشروع ظِلّ",
-    "en": "SAIF, the Security and Innovation Fair, with Zill"
-   },
-   "org": {
-    "ar": "الرياض",
-    "en": "Riyadh"
-   },
-   "date": "2026-11",
-   "project": "zill",
-   "bg": "#FFFFFF",
-   "ink": "#151013"
-  },
-  {
-   "big": {
-    "ar": "شكر وتقدير",
-    "en": "Certificate of Appreciation"
-   },
-   "line": {
-    "ar": "عن الإسهام في حلول هاكاثون الابتكار الرقمي",
-    "en": "For contributing solutions at the Digital Innovation Hackathon"
-   },
-   "org": {
-    "ar": "وزارة الحرس الوطني",
-    "en": "Ministry of National Guard"
-   },
-   "date": "2026-09",
-   "image": "guard-thanks.webp",
-   "bg": "#0077AC",
-   "ink": "#FFFFFF"
-  },
-  {
-   "big": {
-    "ar": "وسام العضو المميز",
-    "en": "Distinguished Member medal"
-   },
-   "line": {
-    "ar": "عن شهر سبتمبر",
-    "en": "For the month of September"
-   },
-   "org": {
-    "ar": "فريق رسالة الجامعة",
-    "en": "Risalat Al-Jameah team"
-   },
-   "date": "2025-09",
-   "bg": "#F0536B",
-   "ink": "#24040B"
-  },
-  {
-   "big": {
-    "ar": "العضو المتميز",
-    "en": "Outstanding Member"
-   },
-   "line": {
-    "ar": "عن شهر يناير",
-    "en": "For the month of January"
-   },
-   "org": {
-    "ar": "وحدة العمل التطوعي، جامعة الملك سعود",
-    "en": "Volunteer Work Unit, King Saud University"
-   },
-   "bg": "#F0E2C8",
-   "ink": "#151013"
-  },
-  {
-   "big": {
-    "ar": "تقدير العميد",
-    "en": "Dean’s appreciation"
-   },
-   "line": {
-    "ar": "شهادتا شكر وتقدير عن الفصلين الأول والثاني 1447هـ",
-    "en": "Two certificates of appreciation, for both terms of 1447 AH"
-   },
-   "org": {
-    "ar": "عمادة شؤون الطلاب، جامعة الملك سعود",
-    "en": "Deanship of Student Affairs, King Saud University"
-   },
-   "image": "dean-s1.webp",
-   "bg": "#8E0F27",
-   "ink": "#FFFFFF"
-  }
- ],
- "hackathons": [
-  {
-   "id": "tuwaiq",
-   "name": {
-    "ar": "تحدي طويق السيبراني",
-    "en": "Tuwaiq Cyber Challenge"
-   },
-   "date": "2026-12",
-   "bg": "#FFFFFF",
-   "ink": "#151013"
-  },
-  {
-   "id": "ia",
-   "name": {
-    "ar": "برمجان التأمين 2026",
-    "en": "Insurance Hackathon 2026"
-   },
-   "date": "2026-12",
-   "project": "misnad",
-   "bg": "#FFFFFF",
-   "ink": "#151013"
-  },
-  {
-   "id": "athar",
-   "name": {
-    "ar": "مختبر الأثر",
-    "en": "Athar Lab"
-   },
-   "date": "2026-11",
-   "project": "mirsah",
-   "albums": [
-    "athar"
-   ],
-   "bg": "#01463A",
-   "ink": "#FFFFFF"
-  },
-  {
-   "id": "saif",
-   "name": {
-    "ar": "سيف، معرض الأمن والابتكار",
-    "en": "SAIF, Security and Innovation Fair"
-   },
-   "date": "2026-11",
-   "project": "zill",
-   "bg": "#1D4036",
-   "ink": "#FFFFFF"
-  },
-  {
-   "id": "ei",
-   "name": {
-    "ar": "هاكاثون بناء أنظمة الذكاء الاصطناعي",
-    "en": "AI Systems Building Hackathon"
-   },
-   "date": "2026-11",
-   "project": "tibyan",
-   "albums": [
-    "ksuai"
-   ],
-   "bg": "#FFFFFF",
-   "ink": "#151013"
-  },
-  {
-   "id": "elm",
-   "name": {
-    "ar": "نادي علم الطلابي",
-    "en": "Elm Student Club"
-   },
-   "date": "2026-11",
-   "project": "mawrid",
-   "albums": [
-    "elm"
-   ],
-   "bg": "#FFFFFF",
-   "ink": "#151013"
-  },
-  {
-   "id": "iece",
-   "name": {
-    "ar": "الهاكاثون الهندسي IECE 2026",
-    "en": "IECE 2026 Engineering Hackathon"
-   },
-   "date": "2026-10",
-   "project": "nada",
-   "bg": "#14122B",
-   "ink": "#FFFFFF"
-  },
-  {
-   "id": "healthon",
-   "name": {
-    "ar": "هيلثون 2026",
-    "en": "Healthon 2026"
-   },
-   "date": "2026-10",
-   "project": "tibyan",
-   "albums": [
-    "healthon"
-   ],
-   "bg": "#FFFFFF",
-   "ink": "#151013"
-  },
-  {
-   "id": "guard",
-   "name": {
-    "ar": "هاكاثون الحرس الوطني",
-    "en": "National Guard Hackathon"
-   },
-   "date": "2026-09",
-   "project": "najat",
-   "albums": [
-    "guard"
-   ],
-   "bg": "#FFFFFF",
-   "ink": "#151013"
-  },
-  {
-   "id": "absher",
-   "name": {
-    "ar": "تحدي أبشر",
-    "en": "Absherthon"
-   },
-   "date": "2023-03",
-   "project": "momen",
-   "bg": "#FFFFFF",
-   "ink": "#151013"
-  }
- ],
- "albums": {
-  "athar": {
-   "title": {
-    "ar": "مرساة في مختبر الأثر",
-    "en": "Mirsah at Athar Lab"
-   },
-   "photos": [
-    [
-     "m-athar-1",
-     684,
-     911,
-     "عرض مرساة على المسرح",
-     "Pitching Mirsah on stage"
-    ],
-    [
-     "m-athar-2",
-     1323,
-     744,
-     "الفريق يوم العرض الختامي",
-     "The team on final pitch day"
-    ],
-    [
-     "m-athar-3",
-     480,
-     853,
-     "واجهة مختبر الأثر",
-     "The Athar Lab welcome wall"
-    ],
-    [
-     "m-athar-4",
-     513,
-     911,
-     "القاعة في اليوم الأول",
-     "The hall on day one"
-    ]
-   ]
-  },
-  "ksuai": {
-   "title": {
-    "ar": "المركز الثاني، هاكاثون البناء",
-    "en": "Second place, AI Systems Building Hackathon"
-   },
-   "photos": [
-    [
-     "m-ksuai-1",
-     1280,
-     720,
-     "لحظة التتويج بالمركز الثاني",
-     "Receiving second place"
-    ],
-    [
-     "m-ksuai-2",
-     1280,
-     720,
-     "فريق تبيان مع الجائزة",
-     "The Tibyan team with the prize"
-    ],
-    [
-     "m-ksuai-3",
-     513,
-     911,
-     "بعد التتويج",
-     "Right after the ceremony"
-    ],
-    [
-     "m-ksuai-4",
-     487,
-     866,
-     "من مقر الهاكاثون",
-     "Inside the venue"
-    ]
-   ]
-  },
-  "healthon": {
-   "title": {
-    "ar": "تبيان في هيلثون 2026",
-    "en": "Tibyan at Healthon 2026"
-   },
-   "photos": [
-    [
-     "m-healthon-1",
-     480,
-     640,
-     "فريق تبيان في ختام هيلثون",
-     "The Tibyan team at the Healthon finale"
-    ],
-    [
-     "m-healthon-2",
-     480,
-     853,
-     "أمام شعار هيلثون",
-     "By the Healthon sign"
-    ],
-    [
-     "m-healthon-3",
-     480,
-     853,
-     "بهو جامعة الملك سعود",
-     "The main hall at King Saud University"
-    ],
-    [
-     "m-healthon-4",
-     480,
-     853,
-     "في مقر الهاكاثون",
-     "At the venue"
-    ]
-   ]
-  },
-  "guard": {
-   "title": {
-    "ar": "نجاة في هاكاثون الحرس الوطني",
-    "en": "Najat at the National Guard Hackathon"
-   },
-   "photos": [
-    [
-     "m-guard-1",
-     1280,
-     720,
-     "التتويج بالمركز الثالث",
-     "Third place on stage"
-    ],
-    [
-     "m-guard-2",
-     1280,
-     720,
-     "فريق نجاة مع الجائزة",
-     "The Najat team with the award"
-    ],
-    [
-     "m-guard-3",
-     480,
-     853,
-     "المركز الثالث في مسار الأنظمة الذكية",
-     "Third place, smart systems track"
-    ],
-    [
-     "m-guard-4",
-     480,
-     853,
-     "الحفل الختامي",
-     "The closing ceremony"
-    ],
-    [
-     "m-guard-5",
-     684,
-     911,
-     "على مسرح الحفل",
-     "On the ceremony stage"
-    ]
-   ]
-  },
-  "elm": {
-   "title": {
-    "ar": "مَورد مع نادي علم",
-    "en": "Mawrid with the Elm student club"
-   },
-   "photos": [
-    [
-     "m-elm-1",
-     927,
-     744,
-     "لقاء تحليل الأعمال في علم",
-     "Business analysis session at Elm"
-    ],
-    [
-     "m-elm-2",
-     384,
-     744,
-     "مقر شركة علم",
-     "Elm headquarters"
-    ]
-   ]
-  },
-  "tamkeen": {
-   "title": {
-    "ar": "برنامج تمكين",
-    "en": "Tamkeen program"
-   },
-   "photos": [
-    [
-     "m-tamkeen-1",
-     1280,
-     720,
-     "فريق العمل في ختام البرنامج",
-     "The crew at the closing"
-    ],
-    [
-     "m-tamkeen-2",
-     1280,
-     718,
-     "تعريف البرنامج",
-     "Program introduction"
-    ],
-    [
-     "m-tamkeen-3",
-     1280,
-     718,
-     "من جلسات المعسكر",
-     "A bootcamp session"
-    ],
-    [
-     "m-tamkeen-4",
-     455,
-     810,
-     "شاشة تمكين",
-     "The Tamkeen screen"
-    ],
-    [
-     "m-tamkeen-5",
-     455,
-     810,
-     "قاعة البرنامج",
-     "The program space"
-    ],
-    [
-     "m-tamkeen-6",
-     1280,
-     720,
-     "مقر «شارك»",
-     "The Sharik venue"
-    ]
-   ]
-  },
-  "khutwa": {
-   "title": {
-    "ar": "برنامج خطوة",
-    "en": "Khutwa program"
-   },
-   "photos": [
-    [
-     "m-khutwa-1",
-     392,
-     697,
-     "الحفل الختامي",
-     "The closing ceremony"
-    ],
-    [
-     "m-khutwa-2",
-     1280,
-     720,
-     "شاشة الحفل الختامي",
-     "On screen at the closing"
-    ],
-    [
-     "m-khutwa-3",
-     392,
-     697,
-     "محطات البرنامج",
-     "The program stops"
-    ],
-    [
-     "m-khutwa-4",
-     480,
-     640,
-     "كتيّب البرنامج",
-     "The program booklet"
-    ],
-    [
-     "m-khutwa-5",
-     1280,
-     720,
-     "من مقر البرنامج",
-     "At the venue"
-    ]
-   ]
-  },
-  "leap": {
-   "title": {
-    "ar": "LEAP 2026",
-    "en": "LEAP 2026"
-   },
-   "photos": [
-    [
-     "m-leap-1",
-     800,
-     450,
-     "مدخل المؤتمر",
-     "The conference entrance"
-    ],
-    [
-     "m-leap-2",
-     480,
-     640,
-     "جناح stc",
-     "The stc booth"
-    ],
-    [
-     "m-leap-3",
-     480,
-     853,
-     "من أروقة المعرض",
-     "On the exhibition floor"
-    ]
-   ]
-  },
-  "history": {
-   "title": {
-    "ar": "مؤتمر حوار الأمن والتاريخ",
-    "en": "Security and History Dialogue Conference"
-   },
-   "photos": [
-    [
-     "m-history-1",
-     480,
-     853,
-     "في المؤتمر",
-     "At the conference"
-    ],
-    [
-     "m-history-2",
-     480,
-     853,
-     "مسار الأمن والتاريخ",
-     "The security and history wall"
-    ],
-    [
-     "m-history-3",
-     480,
-     853,
-     "مدخل المؤتمر",
-     "The entrance"
-    ]
-   ]
-  },
-  "icdr": {
-   "title": {
-    "ar": "المؤتمر الدولي للإعاقة والتأهيل",
-    "en": "International Conference on Disability and Rehabilitation"
-   },
-   "photos": [
-    [
-     "m-icdr-1",
-     480,
-     853,
-     "مع المدرب ياسر الحزيمي",
-     "With trainer Yasser Al-Huzaimi"
-    ],
-    [
-     "m-icdr-2",
-     480,
-     853,
-     "البهو خلال المؤتمر",
-     "The hall during the conference"
-    ],
-    [
-     "m-icdr-3",
-     1280,
-     720,
-     "المنصة الرئيسية",
-     "The main stage"
-    ],
-    [
-     "m-icdr-4",
-     480,
-     853,
-     "من أجنحة المؤتمر",
-     "One of the exhibits"
-    ]
-   ]
-  },
-  "gcloud": {
-   "title": {
-    "ar": "معسكر Google Cloud في طويق",
-    "en": "Google Cloud bootcamp at Tuwaiq"
-   },
-   "photos": [
-    [
-     "m-gcloud-1",
-     480,
-     844,
-     "أكاديمية طويق",
-     "Tuwaiq Academy"
-    ],
-    [
-     "m-gcloud-2",
-     480,
-     853,
-     "أثناء التطبيق العملي",
-     "Hands-on session"
-    ],
-    [
-     "m-gcloud-3",
-     480,
-     853,
-     "مبنى الأكاديمية",
-     "The academy building"
-    ]
-   ]
-  },
-  "exabeam": {
-   "title": {
-    "ar": "جولة التوعية بالأمن السيبراني",
-    "en": "Cybersecurity Awareness Roadshow"
-   },
-   "photos": [
-    [
-     "m-exabeam-1",
-     1280,
-     720,
-     "مسار دخول سوق العمل",
-     "The path to getting hired"
-    ],
-    [
-     "m-exabeam-2",
-     780,
-     440,
-     "تحديات مراكز العمليات الأمنية",
-     "Top SOC challenges"
-    ],
-    [
-     "m-exabeam-3",
-     480,
-     853,
-     "افتتاح الورشة",
-     "The opening slide"
-    ]
-   ]
-  },
-  "law": {
-   "title": {
-    "ar": "يوم القانون بجامعة الملك سعود",
-    "en": "Law Day at King Saud University"
-   },
-   "photos": [
-    [
-     "m-law-1",
-     780,
-     440,
-     "البهو الرئيسي",
-     "The main hall"
-    ],
-    [
-     "m-law-2",
-     780,
-     440,
-     "مدخل الجامعة",
-     "The university entrance"
-    ],
-    [
-     "m-law-3",
-     392,
-     697,
-     "شاشة الفعالية",
-     "The event screen"
-    ]
-   ]
-  }
- },
- "events": [
-  "leap",
-  "history",
-  "icdr",
-  "tamkeen",
-  "khutwa",
-  "gcloud",
-  "exabeam",
-  "law"
- ]
 }
